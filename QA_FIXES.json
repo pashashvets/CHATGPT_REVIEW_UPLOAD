@@ -223,24 +223,24 @@
     {
       "id": "kas04_rowan1_a7b9ffc9",
       "proposed_russian": "[saga.cast.zana] оказался прав: теперь уязвимый призрак повис в воздухе, пойманный нашими лучами.",
-      "reason": "Zana — мужчина; заменить «оказалась права» на мужскую форму.",
-      "status": "proposed",
+      "reason": "Пользователь подтвердил предложенную формулировку после повторной проверки контекста.",
+      "status": "approved",
       "english": "[saga.cast.zana] proved correct...",
       "current_russian": null
     },
     {
       "id": "kas02_judith_zana_4ecb3a18",
       "proposed_russian": "Уверен, такую девушку я бы заметил.",
-      "reason": "Исправить неестественное согласование «кого-то такую»; speaker/Zana — мужчина.",
-      "status": "proposed",
+      "reason": "Пользователь подтвердил предложенную формулировку после повторной проверки контекста.",
+      "status": "approved",
       "english": "I'm pretty sure I'd have noticed someone like that.",
       "current_russian": null
     },
     {
       "id": "kas04_stall1_stall2b_bf52ad0a",
       "proposed_russian": "( Лучше зайти в другую примерочную и посмотреть, что мне оставила [saga.cast.lily]. )",
-      "reason": "Lily — женщина; исправить род глагола.",
-      "status": "proposed",
+      "reason": "Пользователь подтвердил предложенную формулировку после повторной проверки контекста.",
+      "status": "approved",
       "english": "what [Lily] left me",
       "current_russian": null
     },
@@ -271,8 +271,8 @@
     {
       "id": "ivy_toy_shop_intro1_cfbc71c8",
       "proposed_russian": "Мы также можем предложить сеанс массажа всего тела в одном из наших отдельных кабинетов.",
-      "reason": "«Private rooms» здесь означает отдельные/приватные кабинеты, а не «комнаты отдыха».",
-      "status": "proposed",
+      "reason": "Пользователь подтвердил предложенную формулировку после повторной проверки контекста.",
+      "status": "approved",
       "english": "We can also offer a full body massage session in one of our private rooms.",
       "current_russian": "Мы также можем предложить сеанс массажа всего тела в одной из наших комнат отдыха."
     },
@@ -319,8 +319,8 @@
     {
       "id": "kas04_shop3_stall1a_de808e3c",
       "proposed_russian": "Ладно, как хочешь.",
-      "reason": "Fine. Whatever передаёт раздражённое/пренебрежительное согласие; «Хорошо, как скажешь» звучит заметно мягче.",
-      "status": "proposed",
+      "reason": "Пользователь подтвердил предложенную формулировку после повторной проверки контекста.",
+      "status": "approved",
       "english": "Fine. Whatever.",
       "current_russian": "Хорошо, как скажешь."
     },
