@@ -1003,6 +1003,14 @@
       "status": "proposed",
       "english": "This is {i}really{/i} bad.",
       "current_russian": "Всё {i}really{/i} плохо."
+    },
+    {
+      "id": "kas05_vent1_judith1_56a9e5eb",
+      "proposed_russian": "Ты случайно не видела, в какую сторону она пошла?",
+      "reason": "Anon обращается к Judith, женщине. В русском переводе ошибочно использована мужская форма «видел».",
+      "status": "proposed",
+      "english": "Did you happen to see which direction she went?",
+      "current_russian": "Ты случайно не видел, в какую сторону она пошла?"
     }
   ]
 }
