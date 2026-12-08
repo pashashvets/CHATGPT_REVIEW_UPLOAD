@@ -603,6 +603,54 @@
       "status": "proposed",
       "english": "She kissed me, man... Like, she {i}really{/i} kissed me...",
       "current_russian": "Она поцеловала меня, чувак... Типа, {i}на самом деле{/i} поцеловала..."
+    },
+    {
+      "id": "kas04_shop1_e4eaedb7",
+      "proposed_russian": "Меня и одержимой сделала, и унизила!",
+      "reason": "Possessed and humiliated — это два действия, которые призрак совершил с Lily; отвлечённое «Одержимость и унижение!» звучит как название явлений и теряет личный смысл.",
+      "status": "proposed",
+      "english": "Possessed and humiliated!",
+      "current_russian": "Одержимость и унижение!"
+    },
+    {
+      "id": "kas04_shop1_fd2b9b71",
+      "proposed_russian": "Ты же сказала взять по одному для каждой из нас.",
+      "reason": "Zana обращается к Lily (женщине); в переводе использована мужская форма «сказал».",
+      "status": "proposed",
+      "english": "You said to get one for each of us.",
+      "current_russian": "Ты же сказал взять по одному для каждого из нас."
+    },
+    {
+      "id": "kas04_shop1_5ef44ee2",
+      "proposed_russian": "Кто, блин, такая [saga.cast.judith]?",
+      "reason": "Нужны запятые при вводном ругательном междометии «блин»; текущая пунктуация выглядит небрежно.",
+      "status": "proposed",
+      "english": "Who the hell is [saga.cast.judith]?",
+      "current_russian": "Кто блин такая [saga.cast.judith]?"
+    },
+    {
+      "id": "kas04_shop3_fb475689",
+      "proposed_russian": "Ты подняла рольставни в Cosmic Cumics? Приём.",
+      "reason": "Shutters у входа в магазин — скорее рольставни/защитные жалюзи, а не ставни в бытовом смысле.",
+      "status": "proposed",
+      "english": "Did you open the shutters for Cosmic Cumics? Over.",
+      "current_russian": "Ты открыла ставни в Cosmic Cumics? Приём."
+    },
+    {
+      "id": "kas04_shop3_box_82a9d0ab",
+      "proposed_russian": "Вся техника, какая только есть, у нас имеется.",
+      "reason": "Текущая конструкция «Всякая техника, какая есть — всё у нас есть» перегружена и грамматически неуклюжа.",
+      "status": "proposed",
+      "english": "( All the gadgetry there is, we have. )",
+      "current_russian": "( Всякая техника, какая есть — всё у нас есть. )"
+    },
+    {
+      "id": "kas04_shop2_f0607773",
+      "proposed_russian": "Да уж, тебя-то не трогали против воли!",
+      "reason": "Violated в этой реплике — нарушение личных границ/нежелательное сексуальное прикосновение; «насиловал» слишком категорично и конкретно по сравнению с исходником.",
+      "status": "needs_context_confirmation",
+      "english": "You aren't the one who was violated.",
+      "current_russian": "Тебя-то никто не насиловал."
     }
   ]
 }
