@@ -955,6 +955,38 @@
       "status": "proposed",
       "english": "Well, you'd better go after her... We'll double-time to the security office. Over.",
       "current_russian": "Так, лучше поищи её... А мы бегом к охране. Прием."
+    },
+    {
+      "id": "kas04_shop3_stall1a_434e062f",
+      "proposed_russian": "Потому что [saga.cast.lily] куда-то смылась, и нам надо за ней отправиться.",
+      "reason": "В текущем варианте «нам надо за ней» отсутствует сказуемое, из-за чего реплика звучит незавершённо. Английское «go after her» означает отправиться следом за Lily.",
+      "status": "proposed",
+      "english": "Because [saga.cast.lily] took off and we gotta go after her.",
+      "current_russian": "Потому что [saga.cast.lily] куда-то смылась, и нам надо за ней."
+    },
+    {
+      "id": "kas04_counter_db7820d3",
+      "proposed_russian": "Не такие уж вы крутые, а?",
+      "reason": "Anon обращается к нескольким ожившим фигуркам (plural «you» / «bastards»). Текущий перевод использует единственное число «ты», хотя реплика адресована всей группе.",
+      "status": "proposed",
+      "english": "Not so tough now, are you?",
+      "current_russian": "Не такая уж ты крутая, а?"
+    },
+    {
+      "id": "kas04_counter_e9476b67",
+      "proposed_russian": "...Ты опять не обмочилась, случайно?",
+      "reason": "«Pee your pants» означает обмочиться/описаться. «Наложить в штаны» в русском означает испражниться, то есть перевод меняет физиологический смысл шутки.",
+      "status": "proposed",
+      "english": "... You didn't pee your pants again, did you?",
+      "current_russian": "...Ты опять в штаны наложила, да?"
+    },
+    {
+      "id": "kas04_counter_2a34bccc",
+      "proposed_russian": "Конечно, всё вышло совсем не так, как я представлял, но какая-то часть меня была рада, что уроки канкана в средней школе наконец-то пригодились.",
+      "reason": "«Paying dividends» здесь означает, что занятия наконец принесли пользу/пригодились. «Принесли свои плоды» допустимо, но в шутливом повествовании о школьном факультативе «пригодились» звучит естественнее.",
+      "status": "proposed",
+      "english": "It certainly wasn't how I'd imagined it, but a part of me was glad to see my junior-high can-can elective finally paying dividends.",
+      "current_russian": "Конечно, всё представлялось мне совсем иначе, но какая-то часть меня была рада, что занятия по канкану в средней школе наконец-то принесли свои плоды."
     }
   ]
 }
