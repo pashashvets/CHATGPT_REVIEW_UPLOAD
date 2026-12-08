@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **1040/1683** (source positions 1–1040).
-- Newly audited records counted: **1026/1683** (previously spot-discussed records excluded).
-- Remaining records not yet sequentially inspected: **643** (positions 1041–1683).
+- Sequential records inspected: **1120/1683** (source positions 1–1120).
+- Newly audited records counted: **1106/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **563** (positions 1121–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -1879,3 +1879,94 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - kas04_intro_83efd5f1
 - kas04_intro_776ead2e
 - kas04_intro_18100bee
+
+
+## Sequential QA — batch 8 (source positions 1041–1120)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs skipped: **0**.
+- Newly audited records: **80**.
+- New QA entries added: **4** proposals; none applied to source JSON.
+- Findings: clarify “some developments” as new developments in the ongoing situation; restore Lily's first-person complaint in “Possessed and humiliated!”; preserve the price/value implication in Zana's “they had better be”; improve the terminology for “neutrona wands”; and make Judith's “for Kassy” reply idiomatic.
+- The source JSON was not modified.
+
+### Batch 8 — newly audited IDs (source positions 1041–1120)
+- kas04_intro_a27a67f3
+- kas04_intro_81b264b8
+- kas04_intro_76b68a09
+- kas04_intro_776ac0ae
+- kas04_intro_e79638f6
+- kas04_intro_cb3119e9
+- kas04_intro_43dc09bd
+- kas04_intro_44b38997
+- kas04_shop1_264dabdf
+- kas04_shop1_0bc2a8be
+- kas04_shop1_01a5a971
+- kas04_shop1_2955ac21
+- kas04_shop1_3b746a67
+- kas04_shop1_2d06f819
+- kas04_shop1_8d04c1f0
+- kas04_shop1_e4eaedb7
+- kas04_shop1_eb96dea2
+- kas04_shop1_afc277c1
+- kas04_shop1_c0c52d4b
+- kas04_shop1_28601bbd
+- kas04_shop1_84c7f9e5
+- kas04_shop1_c6e27dc6
+- kas04_shop1_0ddf4abc
+- kas04_shop1_a4cd7d8a
+- kas04_shop1_35151137
+- kas04_shop1_5b4493d4
+- kas04_shop1_092d8042
+- kas04_shop1_8d1c021c
+- kas04_shop1_c2295347
+- kas04_shop1_c03a593d
+- kas04_shop1_e9cf144a
+- kas04_shop1_2e7ba137
+- kas04_shop1_5f3fd18d
+- kas04_shop1_d0f00513
+- kas04_shop1_04698552
+- kas04_shop1_a09cad11
+- kas04_shop1_79d0a66c
+- kas04_shop1_591345ea
+- kas04_shop1_46cba949
+- kas04_shop1_f2b8548a
+- kas04_shop1_81516e04
+- kas04_shop1_ad6f94e9
+- kas04_shop1_fd2b9b71
+- kas04_shop1_c30a24c1
+- kas04_shop1_fc41ceb2
+- kas04_shop1_8b921520
+- kas04_shop1_aad61359
+- kas04_shop1_5ef44ee2
+- kas04_shop1_7625fe96
+- kas04_shop1_c5e6ca76
+- kas04_shop1_144a09d7
+- kas04_shop1_443dc3df
+- kas04_shop1_f2b11114
+- kas04_shop1_e795c64a
+- kas04_shop1_56f219de
+- kas04_shop1_d5d2b46b
+- kas04_shop1_4e06dd71
+- kas04_shop1_5ff44125
+- kas04_shop1_rails_d917fc3b
+- kas04_shop1_rails_1542b00e
+- kas04_stall1_7fd16058
+- kas04_stall1_f0292eb6
+- kas04_stall1_c63de643
+- kas04_stall1_bail_977f0a7a
+- kas04_stall1_merge_23725b2e
+- kas04_stall1_box_cbebdf7e
+- kas04_stall1_box_bfc7ac0a
+- kas04_stall1_box_0fbcfc64
+- kas04_stall1_fence_f3950421
+- kas04_stall1_fence_9d7eebb5
+- kas04_stall1_judith1_a9a559a7
+- kas04_stall1_judith1_bee23773
+- kas04_stall1_judith1_7193ca4a
+- kas04_stall1_judith1_f76eb292
+- kas04_stall1_judith1_bfa1750e
+- kas04_stall1_judith1_5ab36c83
+- kas04_stall1_judith1_0d366a1a
+- kas04_stall1_judith1_f5278b93
+- kas04_stall1_judith1_595c4a6c
+- kas04_stall1_judith1_4cb35f04
