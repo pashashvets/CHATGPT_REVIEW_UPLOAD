@@ -923,6 +923,38 @@
       "status": "proposed",
       "english": "That was... just me feeling down about myself because that asshole from Comicon stood me up.",
       "current_russian": "Это было... просто я загонялась из-за того, что тот мудак с Комикона меня кинул."
+    },
+    {
+      "id": "kas04_shop2_6f698ccb",
+      "proposed_russian": "Да ничего... Уверен, они вполне настоящие и уж точно не подделка.",
+      "reason": "«Legit» здесь означает настоящие/подлинные, а не «легальные» в смысле законности. Шутка в том, что Anon сомневается в подлинности сомнительного оборудования с eGay.",
+      "status": "proposed",
+      "english": "No, nothing... I'm sure they're completely legit and definitely not a scam.",
+      "current_russian": "Да ничего... Уверен, они полностью легальные и уж точно не разводняк."
+    },
+    {
+      "id": "kas04_shop2_d8e1dd32",
+      "proposed_russian": "Да, я пойду в комнату охраны и буду следить за камерами вместе с [saga.cast.rowan]...",
+      "reason": "«Security office» — помещение/кабинет охраны, а не «служба безопасности» как организация. Текущая формулировка звучит так, будто Кэсси отправляется в отдел/службу.",
+      "status": "proposed",
+      "english": "Yeah, I'm gonna head to the security office and watch the cameras with [saga.cast.rowan]...",
+      "current_russian": "Да, я отправлюсь в службу безопасности и буду следить за камерами вместе с [saga.cast.rowan]..."
+    },
+    {
+      "id": "kas04_shop2_85f1e85e",
+      "proposed_russian": "Слушай, а привидение тебя знатно достало, да?",
+      "reason": "«Got under your skin» — идиома о том, что кто-то сильно задел, вывел из себя или не даёт покоя. «Напугало» сужает смысл только до страха.",
+      "status": "proposed",
+      "english": "Man, that ghost really got under your skin, huh?",
+      "current_russian": "Слушай, а привидение тебя знатно напугало, да?"
+    },
+    {
+      "id": "kas04_shop2_fe898b2d",
+      "proposed_russian": "Так, тебе лучше броситься за ней... А мы тем временем поспешим в комнату охраны. Приём.",
+      "reason": "«Go after her» означает отправиться следом/догнать Lily, а не просто искать её. «Поищи её» ослабляет срочность и меняет действие.",
+      "status": "proposed",
+      "english": "Well, you'd better go after her... We'll double-time to the security office. Over.",
+      "current_russian": "Так, лучше поищи её... А мы бегом к охране. Прием."
     }
   ]
 }
