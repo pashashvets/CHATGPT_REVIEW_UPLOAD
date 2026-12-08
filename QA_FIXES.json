@@ -1035,6 +1035,14 @@
       "status": "proposed",
       "english": "... ME!!!",
       "current_russian": "...МНЕ!!!"
+    },
+    {
+      "id": "kas01_intro_718907d1",
+      "proposed_russian": "Но теперь я поставила ее раскладывать товары на полках, и она вроде справляется.",
+      "reason": "Пользовательская редакция: естественнее звучит с добавленным «она» перед «вроде справляется».",
+      "status": "approved",
+      "english": "But I've got her stocking shelves now and she seems to be doing okay.",
+      "current_russian": "Но теперь я поставила ее раскладывать товары на полках, и вроде справляется."
     }
   ]
 }
