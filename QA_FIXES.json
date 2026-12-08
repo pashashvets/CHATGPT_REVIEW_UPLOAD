@@ -1043,6 +1043,14 @@
       "status": "approved",
       "english": "But I've got her stocking shelves now and she seems to be doing okay.",
       "current_russian": "Но теперь я поставила ее раскладывать товары на полках, и вроде справляется."
+    },
+    {
+      "id": "kas05_kassy1_075f3be4",
+      "proposed_russian": "Привет, [saga.cast.kassy].",
+      "reason": "Проверен контекст сцены: это приветствие при встрече, а не оклик «Эй, Кэсси». Пользователь утвердил вариант с пунктуацией по нормам русского языка.",
+      "status": "approved",
+      "english": "Hey, [saga.cast.kassy].",
+      "current_russian": "Привет [saga.cast.kassy]!"
     }
   ]
 }
