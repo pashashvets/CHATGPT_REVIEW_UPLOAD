@@ -256,7 +256,7 @@
       "id": "kas05_kassy2_9234fd23",
       "proposed_russian": "ИЗЛЕЙ ЭТУ ЧЁРТОВУ ЭССЕНЦИЮ В МОЮ МОКРУЮ ФАНТОМНУЮ ЗОНУ ПРЯМО СЕЙЧАС!!",
       "reason": "«Суперматрица» выглядит как смысловая ошибка для essence. «Эссенция» — предварительный вариант; проверить по терминологии игры и контексту.",
-      "status": "needs_context_confirmation",
+      "status": "approved",
       "english": "UNLOAD THAT FUCKING ESSENCE INTO MY DRIPPING WET PHANTOM ZONE RIGHT NOW!!",
       "current_russian": null
     },
@@ -408,7 +408,7 @@
       "id": "kas01_shop2_7a368d88",
       "proposed_russian": "А вдруг оно ни то ни другое?",
       "reason": "Текущий вариант «не относится к полу» звучит слишком формально и неестественно для разговорной реплики.",
-      "status": "proposed",
+      "status": "approved",
       "english": "What if it's neither?",
       "current_russian": "А что, если оно вообще не относится к полу?"
     },
@@ -416,7 +416,7 @@
       "id": "kas02_intro_kassy1_12157070",
       "proposed_russian": "Есть мир живых, в котором существуем мы...",
       "reason": "В метафизическом контексте «plane» означает отдельный мир/план бытия; «план живых» воспринимается как схема или план действий.",
-      "status": "proposed",
+      "status": "approved",
       "english": "There's the plane of the living, where we exist...",
       "current_russian": "Есть план живых, где существуем мы..."
     },
@@ -424,7 +424,7 @@
       "id": "kas02_intro_kassy1_ff452554",
       "proposed_russian": "...А есть мир мёртвых, где обитают духи в ожидании перерождения.",
       "reason": "Согласование с предыдущей репликой: здесь также имеется в виду мир/план бытия, а не «план мёртвых».",
-      "status": "proposed",
+      "status": "approved",
       "english": "... And then there's the plane of the dead, where spirits reside, waiting for their rebirth.",
       "current_russian": "...А есть план мертвых, где обитают духи в ожидании своего перерождения."
     },
@@ -448,7 +448,7 @@
       "id": "kas02_judith_lily1_fd79cd47",
       "proposed_russian": "Да, мне нужно только закрыть магазин и быстренько переодеться.",
       "reason": "Close up в контексте магазина — закрыть магазин/закончить работу, а не «закрыться» самому.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Yeah, I just need to close up and change real quick.",
       "current_russian": "Да, мне нужно просто закрыться и быстренько переодеться."
     },
@@ -456,7 +456,7 @@
       "id": "kas02_judith_titomi_fa8ce933",
       "proposed_russian": "Ты не видел рыжеволосую девушку в очках с толстой оправой?",
       "reason": "«Толстые очки» по-русски скорее описывает толстые линзы; английское thick glasses обычно указывает на массивную оправу.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Have you seen a red-headed girl with thick glasses?",
       "current_russian": "Ты не видел рыжеволосую девушку в толстых очках?"
     },
@@ -464,7 +464,7 @@
       "id": "kas02_judith_vee_03e966e4",
       "proposed_russian": "Извини.",
       "reason": "«Сожалею» звучит чрезмерно официально и неестественно как короткое извинение в разговорном диалоге.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Sorry.",
       "current_russian": "Сожалею."
     },
@@ -480,7 +480,7 @@
       "id": "kas02_kassy_81a45969",
       "proposed_russian": "Ты же понимаешь, что теперь ты мне крупно задолжала?",
       "reason": "Owe me big time — сильно задолжать/быть обязанной; «по гроб жизни» чрезмерно усиливает реплику.",
-      "status": "proposed",
+      "status": "approved",
       "english": "You realize you owe me big time after all this?",
       "current_russian": "Ты же понимаешь, что теперь ты мне по гроб жизни обязана?"
     },
@@ -488,7 +488,7 @@
       "id": "kas02_kassy_264d21d8",
       "proposed_russian": "[saga.cast.zana], [saga.cast.judith] и я положим пальцы на уголки указки, а я задам призраку вопрос.",
       "reason": "В текущем переводе «и я положим» грамматически невозможно. Перестроено перечисление субъектов, чтобы сохранить исходный смысл.",
-      "status": "proposed",
+      "status": "approved",
       "english": "[saga.cast.zana], [saga.cast.judith], and I will place our fingers on the corners of the planchette and I'll ask the ghost a question.",
       "current_russian": "[saga.cast.zana], [saga.cast.judith], и я положим пальцы на уголки указки, а я задам призраку вопрос."
     },
@@ -504,7 +504,7 @@
       "id": "kas02_kassy_0715c05f",
       "proposed_russian": "Куда подевалась указка?",
       "reason": "Здесь planchette — подвижная указка спиритической доски; «указатель» менее точен и нарушает выбранную терминологию.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Where did the planchette go?",
       "current_russian": "Куда подевался указатель?"
     },
