@@ -443,6 +443,94 @@
       "status": "needs_context_confirmation",
       "english": "Be honest, how excited are you right now?",
       "current_russian": "Если честно, насколько ты сейчас возбуждена?"
+    },
+    {
+      "id": "kas02_judith_lily1_fd79cd47",
+      "proposed_russian": "Да, мне нужно только закрыть магазин и быстренько переодеться.",
+      "reason": "Close up в контексте магазина — закрыть магазин/закончить работу, а не «закрыться» самому.",
+      "status": "proposed",
+      "english": "Yeah, I just need to close up and change real quick.",
+      "current_russian": "Да, мне нужно просто закрыться и быстренько переодеться."
+    },
+    {
+      "id": "kas02_judith_titomi_fa8ce933",
+      "proposed_russian": "Ты не видел рыжеволосую девушку в очках с толстой оправой?",
+      "reason": "«Толстые очки» по-русски скорее описывает толстые линзы; английское thick glasses обычно указывает на массивную оправу.",
+      "status": "proposed",
+      "english": "Have you seen a red-headed girl with thick glasses?",
+      "current_russian": "Ты не видел рыжеволосую девушку в толстых очках?"
+    },
+    {
+      "id": "kas02_judith_vee_03e966e4",
+      "proposed_russian": "Извини.",
+      "reason": "«Сожалею» звучит чрезмерно официально и неестественно как короткое извинение в разговорном диалоге.",
+      "status": "proposed",
+      "english": "Sorry.",
+      "current_russian": "Сожалею."
+    },
+    {
+      "id": "kas02_kassy_20baa1ee",
+      "proposed_russian": "[saga.cast.lily], я хочу, чтобы ты снимала всё в стиле старых фильмов, снятых как найденная запись!",
+      "reason": "Found footage — жанр псевдодокументального кино; «фильмы про найденную плёнку» передаёт термин неточно.",
+      "status": "proposed",
+      "english": "[saga.cast.lily], I want you to record everything like those old found footage movies!",
+      "current_russian": "[saga.cast.lily], я хочу, чтобы ты снимала всё как в тех старых фильмах про найденную плёнку!"
+    },
+    {
+      "id": "kas02_kassy_81a45969",
+      "proposed_russian": "Ты же понимаешь, что теперь ты мне крупно задолжала?",
+      "reason": "Owe me big time — сильно задолжать/быть обязанной; «по гроб жизни» чрезмерно усиливает реплику.",
+      "status": "proposed",
+      "english": "You realize you owe me big time after all this?",
+      "current_russian": "Ты же понимаешь, что теперь ты мне по гроб жизни обязана?"
+    },
+    {
+      "id": "kas02_kassy_264d21d8",
+      "proposed_russian": "[saga.cast.zana], [saga.cast.judith] и я положим пальцы на уголки указки, а я задам призраку вопрос.",
+      "reason": "В текущем переводе «и я положим» грамматически невозможно. Перестроено перечисление субъектов, чтобы сохранить исходный смысл.",
+      "status": "proposed",
+      "english": "[saga.cast.zana], [saga.cast.judith], and I will place our fingers on the corners of the planchette and I'll ask the ghost a question.",
+      "current_russian": "[saga.cast.zana], [saga.cast.judith], и я положим пальцы на уголки указки, а я задам призраку вопрос."
+    },
+    {
+      "id": "kas02_kassy_e623f950",
+      "proposed_russian": "Я же говорил, это горячая девчонка.",
+      "reason": "Zana — мужчина; в переводе ошибочно использована женская форма «говорила».",
+      "status": "proposed",
+      "english": "I told you already, it's a hot girl.",
+      "current_russian": "Я же говорила, это горячая девчонка."
+    },
+    {
+      "id": "kas02_kassy_0715c05f",
+      "proposed_russian": "Куда подевалась указка?",
+      "reason": "Здесь planchette — подвижная указка спиритической доски; «указатель» менее точен и нарушает выбранную терминологию.",
+      "status": "proposed",
+      "english": "Where did the planchette go?",
+      "current_russian": "Куда подевался указатель?"
+    },
+    {
+      "id": "kas02_kassy_ea224d1c",
+      "proposed_russian": "Мы покажем тебе такое!",
+      "reason": "Реплика отсылает к известной фразе из Hellraiser; текущий перевод «кое-что припасено» теряет угрозу и узнаваемую формулировку.",
+      "status": "proposed",
+      "english": "We have such sights to show you!",
+      "current_russian": "У нас для тебя кое-что припасено!"
+    },
+    {
+      "id": "kas02_kassy_a4ea8a2e",
+      "proposed_russian": "Если ты думаешь, что я после всего этого жуткого общения с призраками пойду домой одна, ты с ума сошёл!",
+      "reason": "Spooky ghost stuff — не «страшные истории», а всё происходящее с призраками; перевод сужает смысл до рассказов.",
+      "status": "proposed",
+      "english": "If you think I'm walking home by myself after all this spooky ghost stuff, you're crazy!",
+      "current_russian": "Если думаешь, что я пойду домой одна после всех этих страшных историй с призраками, ты с ума сошёл!"
+    },
+    {
+      "id": "kas02_kassy_f42840a7",
+      "proposed_russian": "Не мог бы ты принести метлу из подсобки, пока я достану чистящие средства?",
+      "reason": "From the back в магазине означает заднюю комнату/подсобку, а не задний двор.",
+      "status": "proposed",
+      "english": "Could you grab the broom from the back while I fetch some cleaning stuff?",
+      "current_russian": "Не мог бы ты принести швабру с заднего двора, пока я достаю чистящие средства?"
     }
   ]
 }
