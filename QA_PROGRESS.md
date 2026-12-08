@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **1200/1683** (source positions 1–1200).
-- Newly audited records counted: **1178/1683** (previously spot-discussed records excluded).
-- Remaining records not yet sequentially inspected: **483** (positions 1201–1683).
+- Sequential records inspected: **1280/1683** (source positions 1–1280).
+- Newly audited records counted: **1258/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **403** (positions 1281–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -2053,3 +2053,94 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - kas04_shop2_6227e733
 - kas04_shop2_cea8a911
 - kas04_shop2_ffa9f873
+
+
+## Sequential QA — batch 10 (source positions 1201–1280)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs skipped: **0**.
+- Newly audited records: **80**.
+- New QA entries added: **4** proposals; none applied to source JSON.
+- Findings: “legit” means genuine/authentic rather than legally permitted; “security office” is a physical room; “got under your skin” is broader than simply frightening someone; and “go after her” means pursue/follow her rather than search for her.
+- The source JSON was not modified.
+
+### Batch 10 — newly audited IDs (source positions 1201–1280)
+- kas04_shop2_0e8efa10
+- kas04_shop2_2dff5b67
+- kas04_shop2_069b2bc8
+- kas04_shop2_e31d387e
+- kas04_shop2_06a5df7f
+- kas04_shop2_d1df648f
+- kas04_shop2_06c89183
+- kas04_shop2_d6474ec8
+- kas04_shop2_6f698ccb
+- kas04_shop2_adb4efd7
+- kas04_shop2_b7e98a75
+- kas04_shop2_0382a3af
+- kas04_shop2_c812303c
+- kas04_shop2_c1a48858
+- kas04_shop2_6520f753
+- kas04_shop2_570d0b8b
+- kas04_shop2_83fd2e6f
+- kas04_shop2_4ea5e3b4
+- kas04_shop2_d8e1dd32
+- kas04_shop2_7eee58ed
+- kas04_shop2_adc42e7d
+- kas04_shop2_d62d8087
+- kas04_shop2_afe3f3fa
+- kas04_shop2_5fb080ae
+- kas04_shop2_c39a204d
+- kas04_shop2_6140553e
+- kas04_shop2_1d6bf34c
+- kas04_shop2_04724cbe
+- kas04_shop2_7a339a53
+- kas04_shop2_4a98289a
+- kas04_shop2_37360db7
+- kas04_shop2_664381f2
+- kas04_shop2_f2017cf4
+- kas04_shop2_235ddf1b
+- kas04_shop2_03e00578
+- kas04_shop2_68d04f7d
+- kas04_shop2_d650b2f9
+- kas04_shop2_4597a3a2
+- kas04_shop2_7c4d3603
+- kas04_shop2_6a2c538e
+- kas04_shop2_ffa88f4d
+- kas04_shop2_13791d62
+- kas04_shop2_34525deb
+- kas04_shop2_100d735a
+- kas04_shop2_5679d987
+- kas04_shop2_ac73634d
+- kas04_shop2_7ecb08c9
+- kas04_shop2_85f1e85e
+- kas04_shop2_f2e26ffe
+- kas04_shop2_ac6037e0
+- kas04_shop2_0722298a
+- kas04_shop2_f0607773
+- kas04_shop2_e3c26f6c
+- kas04_shop2_af96335e
+- kas04_shop2_e600b346
+- kas04_shop2_5adbb772
+- kas04_shop2_b320b6e0
+- kas04_shop2_2c2d0e66
+- kas04_shop2_1f440505
+- kas04_shop2_8a0484db
+- kas04_shop2_e703a953
+- kas04_shop2_6589f998
+- kas04_shop2_e3adee19
+- kas04_shop2_fe898b2d
+- kas04_shop2_e8968cb1
+- kas04_shop2_65d3ca31
+- kas04_shop2_box_48b338be
+- kas04_shop2_box_7ac27083
+- kas04_shop2_fence_431d51a3
+- kas04_shop2_fence_30ce8ffd
+- kas04_shop3_25951e93
+- kas04_shop3_2bb436ae
+- kas04_shop3_fb475689
+- kas04_shop3_08fc6068
+- kas04_shop3_1a01a6b6
+- kas04_shop3_2754c529
+- kas04_shop3_05529fba
+- kas04_shop3_13b84057
+- kas04_shop3_ca88f5c7
+- kas04_shop3_9ad0b642
