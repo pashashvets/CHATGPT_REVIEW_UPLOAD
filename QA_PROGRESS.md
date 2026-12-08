@@ -1976,7 +1976,7 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - Source records inspected in order: **80**.
 - Previously spot-discussed IDs excluded from the new-audit count: **8**.
 - Newly audited records: **72**.
-- New QA entries added: **6** proposals; none applied to source JSON.
+- New QA entries added: **4** proposals; none applied to source JSON.
 - Findings include incorrect feminine agreement for Zana (male), an added purchase implication in the bra-section instruction, the idiom “on a dare”, the meaning of “stood me up”, incorrect grammatical gender for «трико», and mixed singular/plural address in «посмотрите на тебя».
 - The source JSON was not modified.
 
