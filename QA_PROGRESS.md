@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **1360/1683** (source positions 1–1360).
-- Newly audited records counted: **1336/1683** (previously spot-discussed records excluded).
-- Remaining records not yet sequentially inspected: **323** (positions 1361–1683).
+- Sequential records inspected: **1440/1683** (source positions 1–1440).
+- Newly audited records counted: **1415/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **243** (positions 1441–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -2233,3 +2233,93 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - kas04_judith_b0720d2c
 - kas04_judith_01bf1c6b
 - kas04_judith_4c32997d
+
+
+## Sequential QA — batch 12 (source positions 1361–1440)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs excluded from the new-audit count: **1** (kas04_lily_2e6b3892).
+- Newly audited records: **79**.
+- New QA entries added: **0** proposals; none applied to source JSON.
+- Findings: incorrect masculine agreement for Lily; an incomplete collocation in the “stick with [Kassy]” line; and a literal, unidiomatic rendering of “taken it to an entirely new and terrifying level”.
+- The source JSON was not modified.
+
+### Batch 12 — newly audited IDs (source positions 1361–1440)
+- kas04_judith_955129fb
+- kas04_judith_0c49bc20
+- kas04_judith_0d02bd27
+- kas04_judith_b7312b32
+- kas04_judith_da573adb
+- kas04_judith_bdf6b792
+- kas04_judith_973a9866
+- kas04_judith_rails_ca64eb42
+- kas04_judith_rails_53f6afb4
+- kas04_kassy1_c1515a8f
+- kas04_kassy1_446c309c
+- kas04_kassy1_1c18b5d9
+- kas04_kassy1_e2635987
+- kas04_kassy1_d6dcba3c
+- kas04_kassy1_e4379d7a
+- kas04_kassy1_d6b60d85
+- kas04_kassy1_fc56f162
+- kas04_kassy1_e9247491
+- kas04_kassy1_809e1c6d
+- kas04_kassy1_602b3c0d
+- kas04_kassy1_7e20542c
+- kas04_kassy1_11a6148c
+- kas04_kassy1_eb96dea2
+- kas04_kassy1_b70a2f3e
+- kas04_kassy1_f7aa2ada
+- kas04_kassy1_367de1f7
+- kas04_kassy1_7336b87c
+- kas04_kassy1_7bd58e3e
+- kas04_kassy1_f21f4b59
+- kas04_kassy1_9ce38e6a
+- kas04_kassy1_a0f57ffb
+- kas04_kassy1_4f33721f
+- kas04_kassy1_b15cc18e
+- kas04_kassy1_5362910c
+- kas04_kassy1_e245c42a
+- kas04_kassy1_d5322c6a
+- kas04_kassy1_32db562d
+- kas04_kassy1_e8090d2f
+- kas04_kassy1_2324f074
+- kas04_kassy1_5502af91
+- kas04_kassy1_4d4f1c1c
+- kas04_kassy1_3e52d190
+- kas04_kassy1_c8481ccd
+- kas04_kassy1_f60114d0
+- kas04_kassy1_cdca8823
+- kas04_kassy1_59f889a7
+- kas04_kassy1_953c69f5
+- kas04_kassy1_14509385
+- kas04_kassy1_352cc9c5
+- kas04_kassy1_861e240c
+- kas04_kassy1_6e024c81
+- kas04_kassy1_9a00f96e
+- kas04_kassy1_75808713
+- kas04_kassy1_6d379e20
+- kas04_kassy1_7a516236
+- kas04_kassy1_93b3f3fd
+- kas04_kassy1_rails_86dcc42b
+- kas04_kassy2_63708de5
+- kas04_kassy2_83922ec2
+- kas04_kassy2_710dd597
+- kas04_kassy2_rails_0bd6ea01
+- kas04_kassy2_rails_03fd08ee
+- kas04_lily_8586bcef
+- kas04_lily_9c5c4227
+- kas04_lily_70ffbda3
+- kas04_lily_181a581a
+- kas04_lily_8684955d
+- kas04_lily_4b675895
+- kas04_lily_a6ce0f19
+- kas04_lily_4d37f3cd
+- kas04_lily_108594f1
+- kas04_lily_65a888c0
+- kas04_lily_rails_61b6694d
+- kas04_lily_rails_f4b46255
+- kas04_rowan1_f67a51f1
+- kas04_rowan1_274f1ebf
+- kas04_rowan1_1f644b21
+- kas04_rowan1_11280c62
+- kas04_rowan1_9d00c617
