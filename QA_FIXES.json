@@ -616,7 +616,7 @@
       "id": "kas04_shop1_fd2b9b71",
       "proposed_russian": "Ты же сказала взять по одному для каждой из нас.",
       "reason": "Zana обращается к Lily (женщине); в переводе использована мужская форма «сказал».",
-      "status": "proposed",
+      "status": "approved",
       "english": "You said to get one for each of us.",
       "current_russian": "Ты же сказал взять по одному для каждого из нас."
     },
@@ -624,7 +624,7 @@
       "id": "kas04_shop1_5ef44ee2",
       "proposed_russian": "Кто, блин, такая [saga.cast.judith]?",
       "reason": "Нужны запятые при вводном ругательном междометии «блин»; текущая пунктуация выглядит небрежно.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Who the hell is [saga.cast.judith]?",
       "current_russian": "Кто блин такая [saga.cast.judith]?"
     },
@@ -632,7 +632,7 @@
       "id": "kas04_shop3_fb475689",
       "proposed_russian": "Ты подняла рольставни в Cosmic Cumics? Приём.",
       "reason": "Shutters у входа в магазин — скорее рольставни/защитные жалюзи, а не ставни в бытовом смысле.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Did you open the shutters for Cosmic Cumics? Over.",
       "current_russian": "Ты открыла ставни в Cosmic Cumics? Приём."
     },
@@ -640,7 +640,7 @@
       "id": "kas04_shop3_box_82a9d0ab",
       "proposed_russian": "Вся техника, какая только есть, у нас имеется.",
       "reason": "Текущая конструкция «Всякая техника, какая есть — всё у нас есть» перегружена и грамматически неуклюжа.",
-      "status": "proposed",
+      "status": "approved",
       "english": "( All the gadgetry there is, we have. )",
       "current_russian": "( Всякая техника, какая есть — всё у нас есть. )"
     },
@@ -664,7 +664,7 @@
       "id": "kas04_kassy1_75808713",
       "proposed_russian": "...Я думал, она шла прямо за мной.",
       "reason": "В исходнике говорится о движении следом; «она прямо за мной» без глагола звучит обрывочно и может означать только положение в пространстве.",
-      "status": "proposed",
+      "status": "approved",
       "english": "... I thought she was right behind me.",
       "current_russian": "...Я думал, она прямо за мной."
     },
@@ -680,7 +680,7 @@
       "id": "kas02_task2_6b419de5",
       "proposed_russian": "Зато она знает толк в массаже шеи!",
       "reason": "«Work the nape of the neck» в данном контексте — хорошо массировать заднюю часть шеи. «Массаж затылка» звучит анатомически и стилистически неестественно.",
-      "status": "proposed",
+      "status": "approved",
       "english": "What do you want me to say, she knew how to work the nape of the neck!",
       "current_russian": "И что ты хочешь этим сказать? Зато она знает толк в массаже затылка!"
     },
@@ -688,7 +688,7 @@
       "id": "kas02_task3_b716715e",
       "proposed_russian": "Хех, приятно, да?",
       "reason": "«A pleasure» здесь употреблено как разговорное «приятно/удовольствие». «Удовольствие» без сказуемого звучит неестественно в коротком поддразнивании.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Heh, a pleasure, huh?",
       "current_russian": "Хех, удовольствие, да?"
     },
@@ -712,7 +712,7 @@
       "id": "kas04_kassy2_rails_03fd08ee",
       "proposed_russian": "( ... Мне стоит держаться рядом с [saga.cast.kassy]. )",
       "reason": "По-русски «держаться [кого-то]» без предлога здесь некорректно; смысл — не разделяться с Kassy/оставаться рядом.",
-      "status": "proposed",
+      "status": "approved",
       "english": "( ... I should stick with [saga.cast.kassy]. )",
       "current_russian": "( ... Мне стоит держаться [saga.cast.kassy]. )"
     },
@@ -720,7 +720,7 @@
       "id": "kas04_rowan1_9d00c617",
       "proposed_russian": "Что ж, призрак вывел это на совершенно новый и пугающий уровень.",
       "reason": "«Возвёл его в ... абсолют» — неестественная калька; английское выражение означает вывести явление на новый уровень.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Well, the ghost had taken it to an entirely new and terrifying level.",
       "current_russian": "Что ж, призрак возвёл его в совершенно новый, пугающий абсолют."
     },
@@ -784,7 +784,7 @@
       "id": "kas05_kassy2_10e3f149",
       "proposed_russian": "И не говори, сестрёнка!",
       "reason": "You're tellin' me, sister! — идиома согласия «ещё бы/и не говори»; «сеструха» добавляет оттенок грубости, которого не требует sister.",
-      "status": "proposed",
+      "status": "approved",
       "english": "You're tellin' me, sister!",
       "current_russian": "И не говори, сеструха!"
     },
@@ -792,7 +792,7 @@
       "id": "kas02_task3_a69b4b93",
       "proposed_russian": "Ну, конечно...",
       "reason": "«I mean» здесь — запинка/слово-паразит перед неловким согласием, а не «в смысле». «В смысле, определённо» звучит как переспрос или уточнение и неестественно.",
-      "status": "proposed",
+      "status": "approved",
       "english": "I mean, definitely...",
       "current_russian": "В смысле, определенно..."
     },
@@ -800,7 +800,7 @@
       "id": "kas03_hall1_a9f9ff83",
       "proposed_russian": "Среди толпы людей, бегущих из кинотеатра, один мужчина стоял особняком.",
       "reason": "«Был подобен острову» — буквальная калька английской метафоры «one man was an island» и звучит тяжеловесно. Предлагается более естественно передать его изолированность; нужно сохранить связь со следующей строкой про «остров».",
-      "status": "needs_context_confirmation",
+      "status": "approved",
       "english": "Amongst the throng of people fleeing the cinema, one man was an island.",
       "current_russian": "Среди толпы людей, бегущих из кинотеатра, один человек был подобен острову."
     },
