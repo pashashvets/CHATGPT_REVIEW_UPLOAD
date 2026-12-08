@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "purpose": "Предложения по исправлению перевода. Ничего из этого файла автоматически не применено к CHATGPT_REVIEW_ALL.json.",
+  "source_file": "CHATGPT_REVIEW_ALL.json",
+  "total_source_records": 1683,
+  "entries": [
+    {
+      "id": "kas02_shop_0d07a305",
+      "proposed_russian": "Уф, ладно.",
+      "reason": "«Зашибись» передаёт скорее одобрение/восторг, а не раздражённое уступчивое «Ugh, fine».",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas02_kassy_cbe7ae72",
+      "proposed_russian": "Д-думаю, да.",
+      "reason": "Точнее передаёт неуверенное «Y-yeah, I think so»; текущая версия «всё нормально» меняет смысл.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas04_kassy1_e1c67359",
+      "proposed_russian": "Д-думаю, да.",
+      "reason": "Точнее передаёт неуверенное «Y-yeah, I think so»; текущая версия «всё нормально» меняет смысл.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas02_judith_adccf83f",
+      "proposed_russian": null,
+      "reason": "В переводе, по предыдущей проверке, использован мужской род для Kassy. Kassy — женщина; подобрать точную форму после повторного чтения всей реплики.",
+      "status": "needs_exact_text",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas02_judith_4c60ca6f",
+      "proposed_russian": "видела",
+      "reason": "Убрать редакторскую форму «видел(-а)»; speaker — женщина.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas02_kassy_398722e8",
+      "proposed_russian": null,
+      "reason": "Внутри Ren’Py-тега осталось английское слово last; заменить на «прошлый» с учётом полного контекста и согласования.",
+      "status": "needs_exact_text",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas02_kassy_9b185bd7",
+      "proposed_russian": "Тогда говори «доска духов».",
+      "reason": "Сохранить термин, который уже употреблён в диалоге; реплика связана с отказом называть предмет Ouija board.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas02_kassy_0d3a9e2a",
+      "proposed_russian": "указку",
+      "reason": "Для planchette использовать единый термин «указка»; ранее в том же диалоге он уже встречался.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas02_task1_80926489",
+      "proposed_russian": null,
+      "reason": "Добавить пробел после плейсхолдера [saga.cast.lily], если он отсутствует в текущей строке.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas03_shop_a1c7bb85",
+      "proposed_russian": "Я этим раньше не занималась.",
+      "reason": "Speaker — Kassy, женщина. Избежать мужской формы в варианте «Я в этом новичок»; предложенная формулировка естественна и сохраняет смысл.",
+      "status": "proposed",
+      "english": "I'm new at this.",
+      "current_russian": null
+    },
+    {
+      "id": "kas03_shop_merge_777569ca",
+      "proposed_russian": "сначала в [saga.cast.lily] вселяется призрак",
+      "reason": "Исправить неверное управление/смысл в описании одержимости; проверить, как фраза встроена в полное предложение.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas04_shop3_stall1b_eab753bd",
+      "proposed_russian": "пойти за [saga.cast.lily]",
+      "reason": "Текущий вариант «заняться [Lily]» создаёт нежелательную сексуальную двусмысленность; точный глагол зависит от действия в сцене.",
+      "status": "needs_context_confirmation",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas04_counter_53c7696d",
+      "proposed_russian": "мелкие ублюдки",
+      "reason": "Более естественный порядок слов для обращения you tiny bastards.",
+      "status": "proposed",
+      "english": "you tiny bastards",
+      "current_russian": null
+    },
+    {
+      "id": "kas04_stall1_judith1_c8b530f7",
+      "proposed_russian": "шмотки, которые раздобыл [saga.cast.zana]",
+      "reason": "Zana — мужчина; сохранить мужское согласование.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas04_stall1_judith1_727e49ca",
+      "proposed_russian": "шмотки, которые раздобыл [saga.cast.zana]",
+      "reason": "Zana — мужчина; сохранить мужское согласование.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas04_stall1_judith1_e77ffe5b",
+      "proposed_russian": "Разве [saga.cast.kassy] не продаёт их здесь, в магазине?",
+      "reason": "Исправить согласование: Kassy — женщина и является подлежащим.",
+      "status": "proposed",
+      "english": "Doesn't [Kassy] sell them here at the store?",
+      "current_russian": null
+    },
+    {
+      "id": "kas04_stall1_stall2a_ac10f259",
+      "proposed_russian": "Ты прекрасно понимаешь, что я имею в виду!",
+      "reason": "Убрать неестественную конструкцию «сама прекрасно понимаешь в каком».",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas04_stall1_stall2a_e12ae4a9",
+      "proposed_russian": "Эй, да он отлично смотрелся в этом трико!",
+      "reason": "«Трико» — существительное среднего рода; исправить согласование и сделать фразу естественнее.",
+      "status": "proposed",
+      "english": "Hey, he filled out that unitard!",
+      "current_russian": null
+    },
+    {
+      "id": "kas04_lily_2e6b3892",
+      "proposed_russian": "Я думала, она с тобой?",
+      "reason": "Lily — женщина; исправить мужской род в реплике.",
+      "status": "proposed",
+      "english": "I thought she was with you?",
+      "current_russian": null
+    },
+    {
+      "id": "kas04_rowan1_4b24ffd3",
+      "proposed_russian": "Я же говорил!",
+      "reason": "Zana — мужчина; исправить женский род.",
+      "status": "proposed",
+      "english": "I told you!",
+      "current_russian": null
+    },
+    {
+      "id": "kas05_kassy2_da184c5e",
+      "proposed_russian": "Ты выглядишь... п-по-другому.",
+      "reason": "Более естественная конструкция, чем «выглядишь другой».",
+      "status": "proposed",
+      "english": "You look... d-different.",
+      "current_russian": null
+    },
+    {
+      "id": "kas05_stock_81d18d38",
+      "proposed_russian": "…[saga.cast.judith], там же была надпись «НЕ ТРОГАТЬ!» — не просто так!",
+      "reason": "В текущем переводе, по предыдущей проверке, реплика осталась на английском. Перевести, сохранив эмоциональный акцент.",
+      "status": "needs_exact_text",
+      "english": "... [saga.cast.judith], there was a DO NOT TOUCH sign and everything!",
+      "current_russian": null
+    },
+    {
+      "id": "kas05_kassy2_fbb339f4",
+      "proposed_russian": "Т-ты имеешь в виду?..",
+      "reason": "Точнее передаёт недосказанный вопрос «Y-you mean?»; «Т-ты серьёзно?» меняет смысл.",
+      "status": "proposed",
+      "english": "Y-you mean?",
+      "current_russian": null
+    },
+    {
+      "id": "kas03_hall2_fc0d09fc",
+      "proposed_russian": "Э-эй",
+      "reason": "Исправить опечатку «Э-эи».",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas03_hall2_6dba530c",
+      "proposed_russian": "Я имею в виду, {i}ты{/i} очень симпатичная.",
+      "reason": "Курсив в оригинале выделяет you; перенести тег на соответствующее место, не меняя сам тег.",
+      "status": "proposed",
+      "english": "I mean, {i}you{/i} are very pretty.",
+      "current_russian": null
+    },
+    {
+      "id": "kas04_shop2_05203b28",
+      "proposed_russian": "Ого, ну ты посмотри!",
+      "reason": "Естественнее передаёт разговорное Wow, look at you.",
+      "status": "proposed",
+      "english": "Wow, look at you...",
+      "current_russian": null
+    },
+    {
+      "id": "kas04_counter_8d700225",
+      "proposed_russian": "[saga.cast.zana] некоторое время назад сообщил мне по рации о каких-то странных звуках из Pink...",
+      "reason": "Добавить отсутствующий пробел после плейсхолдера и сохранить мужское согласование для Zana.",
+      "status": "proposed",
+      "english": null,
+      "current_russian": null
+    },
+    {
+      "id": "kas04_rowan1_a7b9ffc9",
+      "proposed_russian": "[saga.cast.zana] оказался прав.",
+      "reason": "Zana — мужчина; заменить «оказалась права» на мужскую форму.",
+      "status": "proposed",
+      "english": "[saga.cast.zana] proved correct...",
+      "current_russian": null
+    },
+    {
+      "id": "kas02_judith_zana_4ecb3a18",
+      "proposed_russian": "Уверен, я бы заметил такую девушку.",
+      "reason": "Исправить неестественное согласование «кого-то такую»; speaker/Zana — мужчина.",
+      "status": "proposed",
+      "english": "I'm pretty sure I'd have noticed someone like that.",
+      "current_russian": null
+    },
+    {
+      "id": "kas04_stall1_stall2b_bf52ad0a",
+      "proposed_russian": "что мне оставила [saga.cast.lily]",
+      "reason": "Lily — женщина; исправить род глагола.",
+      "status": "proposed",
+      "english": "what [Lily] left me",
+      "current_russian": null
+    },
+    {
+      "id": "kas04_shop2_2b576649",
+      "proposed_russian": "Извини.",
+      "reason": "Неформальное обращение к Zana; «Извините» не соответствует тону диалога.",
+      "status": "proposed",
+      "english": "Sorry.",
+      "current_russian": null
+    },
+    {
+      "id": "kas05_kassy2_9234fd23",
+      "proposed_russian": "ИЗЛЕЙ ЭТУ ЧЁРТОВУ ЭССЕНЦИЮ В МОЮ МОКРУЮ ФАНТОМНУЮ ЗОНУ ПРЯМО СЕЙЧАС!!",
+      "reason": "«Суперматрица» выглядит как смысловая ошибка для essence. «Эссенция» — предварительный вариант; проверить по терминологии игры и контексту.",
+      "status": "needs_context_confirmation",
+      "english": "UNLOAD THAT FUCKING ESSENCE INTO MY DRIPPING WET PHANTOM ZONE RIGHT NOW!!",
+      "current_russian": null
+    },
+    {
+      "id": "kas02_judith_lily1_6e9bce3b",
+      "proposed_russian": "Что такое?",
+      "reason": "Предварительная замена для What's up?; проверить по соседним репликам, поскольку «Что хочешь?» тоже может быть контекстно оправдано.",
+      "status": "needs_context_confirmation",
+      "english": "What's up?",
+      "current_russian": null
+    }
+  ]
+}
