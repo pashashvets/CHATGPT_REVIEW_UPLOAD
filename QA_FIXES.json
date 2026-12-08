@@ -859,6 +859,38 @@
       "status": "proposed",
       "english": "C'mon, with all the cosplaying, you should be used to having different color skin by now.",
       "current_russian": "Да ладно, учитывая все твои косплеи, ты уже должна привыкнуть к коже разного цвета."
+    },
+    {
+      "id": "kas04_intro_a27a67f3",
+      "proposed_russian": "Появились кое-какие новости.",
+      "reason": "«There've been some developments» — появились новые обстоятельства/сдвиги в деле о призраке. «Кое-что произошло» звучит как отдельное событие и теряет оттенок развития ситуации.",
+      "status": "proposed",
+      "english": "There's been some developments.",
+      "current_russian": "Кое-что произошло."
+    },
+    {
+      "id": "kas04_shop1_79d0a66c",
+      "proposed_russian": "Надеюсь, они того стоят...",
+      "reason": "«They had better be» — Зана надеется, что покупки оправдают цену, поскольку он потратил все сбережения. «Ещё бы, блин...» передаёт раздражение, но теряет смысл «пусть уж они будут хорошими/стоят своих денег».",
+      "status": "proposed",
+      "english": "Yeah, they had better be...",
+      "current_russian": "Еще бы, блин..."
+    },
+    {
+      "id": "kas04_shop1_f2b8548a",
+      "proposed_russian": "Да, четыре протонных ранца с нейтронными жезлами и одна {i}очень{/i} дорогая мюонная ловушка.",
+      "reason": "«Neutrona wands» — фантастическое оборудование из отсылки к охоте за привидениями; «нейтронные палки» звучит слишком бытово и комично не по замыслу. «Жезлы» лучше подходит к специализированному устройству. Ren’Py-выделение сохранено.",
+      "status": "proposed",
+      "english": "Yeah, four proton packs fixed with neutrona wands and one {i}very{/i} expensive muon trap.",
+      "current_russian": "Да, четыре протонных ранца с нейтронными палками и {i}очень{/i} дорогая мюонная ловушка."
+    },
+    {
+      "id": "kas04_stall1_judith1_7193ca4a",
+      "proposed_russian": "Ну, я здесь ради [saga.cast.kassy].",
+      "reason": "«You know, for [Kassy]» — обрывистое пояснение, что Judith пришла ради/по делу Кэсси. «Знаешь, для Кэсси» звучит как калька и неестественно в ответ на «Что ты тут делаешь?».",
+      "status": "proposed",
+      "english": "You know, for [saga.cast.kassy].",
+      "current_russian": "Знаешь, для [saga.cast.kassy]."
     }
   ]
 }
