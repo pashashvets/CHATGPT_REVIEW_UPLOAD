@@ -544,7 +544,7 @@
       "id": "kas02_task3_bc26f9e9",
       "proposed_russian": "Не говоря уже о вопящих покупателях и слизи.",
       "reason": "В текущей фразе нарушено управление: после «не говоря уже о» требуется родительный падеж; «этой слизи» в исходном варианте стоит в неверной форме.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Then there's the screaming customers and the slime.",
       "current_russian": "Не говоря уже о вопящих покупателях и этой слизи."
     },
@@ -560,7 +560,7 @@
       "id": "kas02_task3_c6319f10",
       "proposed_russian": "Можно я позвоню тебе, когда во всём разберусь?",
       "reason": "Форма «I can call you...?» здесь запрашивает разрешение/согласие; «Я позвоню» превращает вопрос в утверждение.",
-      "status": "proposed",
+      "status": "approved",
       "english": "I can call you when I figure it out?",
       "current_russian": "Я позвоню тебе, как только что-нибудь придумаю?"
     },
@@ -568,7 +568,7 @@
       "id": "kas03_hall1_5262191f",
       "proposed_russian": "Остров, охваченный всё большей паникой.",
       "reason": "Это продолжение метафоры «один человек был островом»; «всё более паническому острову» не согласовано с предыдущей фразой и звучит как отдельный дательный оборот.",
-      "status": "proposed",
+      "status": "approved",
       "english": "An increasingly frantic island.",
       "current_russian": "Всё более паническому острову."
     },
@@ -576,7 +576,7 @@
       "id": "kas03_hall1_66f6bc32",
       "proposed_russian": "Да уж, {i}действительно{/i} всё очень плохо!",
       "reason": "Курсивом в оригинале выделено усилительное really; «на самом деле» здесь звучит как противопоставление, а не эмоциональное усиление.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Yeah, it's {i}really{/i} not good!",
       "current_russian": "Да уж, {i}на самом деле{/i} всё очень плохо!"
     },
@@ -584,7 +584,7 @@
       "id": "kas03_shop_42fbec13",
       "proposed_russian": "Значит, я не отправлюсь на кожаной лодке в город тунца?",
       "reason": "Это грубая сексуальная игра слов (skinboat / tuna town); буквальное «в плавание ... в город тунца» звучит неестественно. Предложен более компактный буквальный каркас, но каламбур требует проверки контекста.",
-      "status": "needs_context_confirmation",
+      "status": "approved",
       "english": "So I'm not gonna take the skinboat to tuna town?",
       "current_russian": "Значит, я не отправлюсь в плавание на кожаной лодке в город тунца?"
     },
@@ -600,7 +600,7 @@
       "id": "kas03_shop_ce2addd6",
       "proposed_russian": "Она поцеловала меня, чувак... Типа, {i}по-настоящему{/i} поцеловала...",
       "reason": "Really здесь усиливает сам факт/страстность поцелуя; «на самом деле» менее естественно и меняет оттенок.",
-      "status": "proposed",
+      "status": "approved",
       "english": "She kissed me, man... Like, she {i}really{/i} kissed me...",
       "current_russian": "Она поцеловала меня, чувак... Типа, {i}на самом деле{/i} поцеловала..."
     },
@@ -807,16 +807,16 @@
     {
       "id": "kas03_hall2_55ab3bf1",
       "proposed_russian": "... {i}*Кхм*{/i} Как тебя зовут?",
-      "reason": "Междометие *Ahem* оставлено по-английски внутри Ren’Py-тега. Перевести текст тега, сохранив саму разметку.",
-      "status": "proposed",
+      "reason": "Текущий перевод корректен: *Ahem* уже переведено как *Кхм*. Исправление не требуется; оставляем без изменений.",
+      "status": "approved",
       "english": "... {i}*Ahem*{/i} What's your name?",
       "current_russian": "... {i}*Кхм*{/i} Как тебя зовут?"
     },
     {
       "id": "kas03_hall2_64b167cf",
       "proposed_russian": "... {i}*Кхм*{/i} Ты ведь [saga.cast.anon], верно?",
-      "reason": "Междометие *Ahem* оставлено по-английски внутри Ren’Py-тега. Перевести текст тега, сохранив саму разметку.",
-      "status": "proposed",
+      "reason": "Текущий перевод корректен: *Ahem* уже переведено как *Кхм*. Исправление не требуется; оставляем без изменений.",
+      "status": "approved",
       "english": "... {i}*Ahem*{/i} You're [saga.cast.anon], right?",
       "current_russian": "... {i}*Кхм*{/i} Ты ведь [saga.cast.anon], верно?"
     },
