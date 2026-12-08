@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **1280/1683** (source positions 1–1280).
-- Newly audited records counted: **1258/1683** (previously spot-discussed records excluded).
-- Remaining records not yet sequentially inspected: **403** (positions 1281–1683).
+- Sequential records inspected: **1360/1683** (source positions 1–1360).
+- Newly audited records counted: **1336/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **323** (positions 1361–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -2144,3 +2144,92 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - kas04_shop3_13b84057
 - kas04_shop3_ca88f5c7
 - kas04_shop3_9ad0b642
+
+
+## Sequential QA — batch 11 (source positions 1281–1360)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs excluded from the new-audit count: **2** (kas04_shop3_stall1b_eab753bd, kas04_counter_53c7696d).
+- Newly audited records: **78**.
+- New QA entries added: **4** proposals; none applied to source JSON.
+- Findings: incomplete syntax in “we gotta go after her”; singular agreement where Anon addresses multiple figurines; mistranslation of “pee your pants” as defecation rather than urination; missing space after a Ren’Py character placeholder; and a stylistic improvement for the can-can narration.
+- The source JSON was not modified.
+
+### Batch 11 — newly audited IDs (source positions 1281–1360)
+- kas04_shop3_box_82a9d0ab
+- kas04_shop3_box_0aa0e85a
+- kas04_shop3_box_5c837892
+- kas04_shop3_fence_5d0102e7
+- kas04_shop3_fence_c5285687
+- kas04_shop3_stall1a_d8f75837
+- kas04_shop3_stall1a_434e062f
+- kas04_shop3_stall1a_b4fba41d
+- kas04_shop3_stall1a_dbed6fd5
+- kas04_shop3_stall1a_ef8bd4d7
+- kas04_shop3_stall1a_cd728213
+- kas04_shop3_stall1b_e8411c9c
+- kas04_shop3_stall1b_18da38fb
+- kas04_shop3_stall1b_b24689b4
+- kas04_shop3_stall1b_653dc48c
+- kas04_counter_7a5edb26
+- kas04_counter_1992fc55
+- kas04_counter_2a34bccc
+- kas04_counter_545003cf
+- kas04_counter_db7820d3
+- kas04_counter_e7f8aea2
+- kas04_counter_1e97f654
+- kas04_counter_acb5186b
+- kas04_counter_e9476b67
+- kas04_counter_178f5206
+- kas04_counter_276297a5
+- kas04_counter_2a4daead
+- kas04_counter_3440bbcc
+- kas04_counter_5eef9d0b
+- kas04_counter_bcd8de88
+- kas04_counter_8732dfc8
+- kas04_counter_a0c1a8cd
+- kas04_counter_423a6f40
+- kas04_counter_5f357454
+- kas04_counter_8d700225
+- kas04_counter_91832eec
+- kas04_counter_2b862990
+- kas04_counter_73665e7f
+- kas04_counter_4984c290
+- kas04_counter_3e93636a
+- kas04_counter_18cfc947
+- kas04_counter_5382470c
+- kas04_counter_944b4a4a
+- kas04_counter_978a5ab8
+- kas04_counter_a0b0efaf
+- kas04_counter_rails_b51cec89
+- kas04_counter_rails_a0abd817
+- kas04_shop4_fence_a91d5d48
+- kas04_shop4_fence_fc2a74ce
+- kas04_shop4_lily_757c46e7
+- kas04_shop4_lily_311a786a
+- kas04_shop4_lily_2b45591d
+- kas04_shop4_lily_fed2e812
+- kas04_shop4_lily_bfe57bf1
+- kas04_shop5_06d193d5
+- kas04_shop5_fence_204524b5
+- kas04_judith_86379384
+- kas04_judith_55baa5c8
+- kas04_judith_295e76e0
+- kas04_judith_0a102a92
+- kas04_judith_b6258b4e
+- kas04_judith_bfea722e
+- kas04_judith_7cd0dc46
+- kas04_judith_7d56877c
+- kas04_judith_9570f4d8
+- kas04_judith_96c04505
+- kas04_judith_630e1a20
+- kas04_judith_eab7d674
+- kas04_judith_163e59d9
+- kas04_judith_cf376f4a
+- kas04_judith_42fce09a
+- kas04_judith_78a1be2d
+- kas04_judith_3f9557c0
+- kas04_judith_de737c6d
+- kas04_judith_0faee167
+- kas04_judith_b0720d2c
+- kas04_judith_01bf1c6b
+- kas04_judith_4c32997d
