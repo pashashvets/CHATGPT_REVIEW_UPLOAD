@@ -832,7 +832,7 @@
       "id": "kas03_hall2_a0e8d7bd",
       "proposed_russian": "Постарайся в будущем держаться обеими ногами на земле, ладно?",
       "reason": "«Keep both feet on the ground» одновременно обычный совет и буквальная шутка после того, как Rowan парила. «Не теряй почву под ногами» сохраняет идиому, но теряет буквальный каламбур с обеими ногами.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Just try and keep both feet on the ground in future, huh?",
       "current_russian": "Смотри в будущем не теряй почву под ногами, ладно?"
     },
@@ -840,7 +840,7 @@
       "id": "kas03_shop_aafa6062",
       "proposed_russian": "Эй, [saga.cast.lily]... почему какая-то девушка возле моего кинотеатра жалуется, что ты пристаёшь к её парню?",
       "reason": "Zana обращается к Lily. В русском переводе «ты приставал» стоит мужской род, хотя Lily — женщина. Английское «molesting» относится к Lily, а не к Zana.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Hey, [saga.cast.lily]... why is there a girl outside my theater complaining about you molesting her boyfriend?",
       "current_russian": "Эй, [saga.cast.lily]... почему возле моего театра какая-то девчонка жалуется, что ты приставал к ее парню?"
     },
@@ -856,7 +856,7 @@
       "id": "kas03_shop_03bdbf06",
       "proposed_russian": "Да ладно, с твоими косплеями ты уже должна привыкнуть к коже другого цвета.",
       "reason": "«Having different color skin» здесь означает окрашенную/изменённую кожу для косплея. «Коже разного цвета» звучит неестественно; «к коже другого цвета» точнее и плавнее.",
-      "status": "proposed",
+      "status": "approved",
       "english": "C'mon, with all the cosplaying, you should be used to having different color skin by now.",
       "current_russian": "Да ладно, учитывая все твои косплеи, ты уже должна привыкнуть к коже разного цвета."
     },
@@ -864,7 +864,7 @@
       "id": "kas04_intro_a27a67f3",
       "proposed_russian": "Появились кое-какие новости.",
       "reason": "«There've been some developments» — появились новые обстоятельства/сдвиги в деле о призраке. «Кое-что произошло» звучит как отдельное событие и теряет оттенок развития ситуации.",
-      "status": "proposed",
+      "status": "approved",
       "english": "There's been some developments.",
       "current_russian": "Кое-что произошло."
     },
@@ -872,7 +872,7 @@
       "id": "kas04_shop1_79d0a66c",
       "proposed_russian": "Надеюсь, они того стоят...",
       "reason": "«They had better be» — Зана надеется, что покупки оправдают цену, поскольку он потратил все сбережения. «Ещё бы, блин...» передаёт раздражение, но теряет смысл «пусть уж они будут хорошими/стоят своих денег».",
-      "status": "proposed",
+      "status": "approved",
       "english": "Yeah, they had better be...",
       "current_russian": "Еще бы, блин..."
     },
@@ -880,7 +880,7 @@
       "id": "kas04_shop1_f2b8548a",
       "proposed_russian": "Да, четыре протонных ранца с нейтронными жезлами и одна {i}очень{/i} дорогая мюонная ловушка.",
       "reason": "«Neutrona wands» — фантастическое оборудование из отсылки к охоте за привидениями; «нейтронные палки» звучит слишком бытово и комично не по замыслу. «Жезлы» лучше подходит к специализированному устройству. Ren’Py-выделение сохранено.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Yeah, four proton packs fixed with neutrona wands and one {i}very{/i} expensive muon trap.",
       "current_russian": "Да, четыре протонных ранца с нейтронными палками и {i}очень{/i} дорогая мюонная ловушка."
     },
@@ -888,7 +888,7 @@
       "id": "kas04_stall1_judith1_7193ca4a",
       "proposed_russian": "Ну, я здесь ради [saga.cast.kassy].",
       "reason": "«You know, for [Kassy]» — обрывистое пояснение, что Judith пришла ради/по делу Кэсси. «Знаешь, для Кэсси» звучит как калька и неестественно в ответ на «Что ты тут делаешь?».",
-      "status": "proposed",
+      "status": "approved",
       "english": "You know, for [saga.cast.kassy].",
       "current_russian": "Знаешь, для [saga.cast.kassy]."
     },
@@ -896,7 +896,7 @@
       "id": "kas04_stall1_judith1_3fbe2654",
       "proposed_russian": "Заканчивай тут, а потом возьми бюстгальтер в отделе нижнего белья.",
       "reason": "«Go grab one from the bra section» — взять бюстгальтер в соответствующем отделе, а не «дуй ... за покупкой»: последняя формулировка добавляет факт покупки, которого в оригинале нет.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Finish up what you're doing here and then go grab one from the bra section.",
       "current_russian": "Заканчивай здесь и дуй в секцию бюстгальтеров за покупкой."
     },
@@ -904,7 +904,7 @@
       "id": "kas04_stall1_stall2a_058f2ffa",
       "proposed_russian": "...Он же не виноват, что призрак поцеловал его, воспользовавшись твоим телом.",
       "reason": "«Using your body» — «воспользовавшись твоим телом» звучит естественнее, чем инструментальное «твоим телом» в текущей фразе, и яснее подчёркивает, что призрак управлял Lily.",
-      "status": "proposed",
+      "status": "approved",
       "english": "... It's not his fault the ghost kissed him using your body.",
       "current_russian": "...Он же не виноват, что призрак поцеловал его твоим телом."
     },
@@ -912,7 +912,7 @@
       "id": "kas04_stall1_stall2a_21bdad44",
       "proposed_russian": "Ну, в первый раз мы поцеловались на спор...",
       "reason": "«Was on a dare» означает, что поцелуй произошёл на спор/по чьему-то вызову, а не что они сами «поспорили». Предлагается естественная формулировка с сохранением смысла.",
-      "status": "proposed",
+      "status": "approved",
       "english": "Well the first time was on a dare...",
       "current_russian": "Ну, в первый раз мы поспорили..."
     },
@@ -920,7 +920,7 @@
       "id": "kas04_stall1_stall2a_df4a6c25",
       "proposed_russian": "Это было... просто я тогда чувствовала себя паршиво из-за того, что тот мудак с Комикона не пришёл на свидание.",
       "reason": "«Stood me up» означает неявку на свидание, а не просто «кинул». Текущий вариант теряет конкретную ситуацию, которая объясняет, почему Lily была расстроена.",
-      "status": "proposed",
+      "status": "approved",
       "english": "That was... just me feeling down about myself because that asshole from Comicon stood me up.",
       "current_russian": "Это было... просто я загонялась из-за того, что тот мудак с Комикона меня кинул."
     },
@@ -928,7 +928,7 @@
       "id": "kas04_shop2_6f698ccb",
       "proposed_russian": "Да ничего... Уверен, они вполне настоящие и уж точно не подделка.",
       "reason": "«Legit» здесь означает настоящие/подлинные, а не «легальные» в смысле законности. Шутка в том, что Anon сомневается в подлинности сомнительного оборудования с eGay.",
-      "status": "proposed",
+      "status": "approved",
       "english": "No, nothing... I'm sure they're completely legit and definitely not a scam.",
       "current_russian": "Да ничего... Уверен, они полностью легальные и уж точно не разводняк."
     },
