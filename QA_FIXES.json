@@ -787,6 +787,22 @@
       "status": "proposed",
       "english": "You're tellin' me, sister!",
       "current_russian": "И не говори, сеструха!"
+    },
+    {
+      "id": "kas02_task3_a69b4b93",
+      "proposed_russian": "Ну, конечно...",
+      "reason": "«I mean» здесь — запинка/слово-паразит перед неловким согласием, а не «в смысле». «В смысле, определённо» звучит как переспрос или уточнение и неестественно.",
+      "status": "proposed",
+      "english": "I mean, definitely...",
+      "current_russian": "В смысле, определенно..."
+    },
+    {
+      "id": "kas03_hall1_a9f9ff83",
+      "proposed_russian": "Среди толпы людей, бегущих из кинотеатра, один мужчина стоял особняком.",
+      "reason": "«Был подобен острову» — буквальная калька английской метафоры «one man was an island» и звучит тяжеловесно. Предлагается более естественно передать его изолированность; нужно сохранить связь со следующей строкой про «остров».",
+      "status": "needs_context_confirmation",
+      "english": "Amongst the throng of people fleeing the cinema, one man was an island.",
+      "current_russian": "Среди толпы людей, бегущих из кинотеатра, один человек был подобен острову."
     }
   ]
 }
