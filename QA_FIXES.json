@@ -606,9 +606,9 @@
     },
     {
       "id": "kas04_shop1_e4eaedb7",
-      "proposed_russian": "Меня и одержимой сделала, и унизила!",
-      "reason": "Possessed and humiliated — это два действия, которые призрак совершил с Lily; отвлечённое «Одержимость и унижение!» звучит как название явлений и теряет личный смысл.",
-      "status": "proposed",
+      "proposed_russian": "В меня вселились, а потом ещё и унизили!",
+      "reason": "Утверждено пользователем после проверки контекста: Lily говорит о том, что пережила одержимость и унижение.",
+      "status": "approved",
       "english": "Possessed and humiliated!",
       "current_russian": "Одержимость и унижение!"
     },
@@ -654,9 +654,9 @@
     },
     {
       "id": "kas04_kassy1_f60114d0",
-      "proposed_russian": "Держи, помоги мне с этим ранцем.",
-      "reason": "Pack в этой сцене — proton pack/оборудование для охоты на привидений; «свёрток» обозначает упакованный предмет и не подходит к экипировке.",
-      "status": "proposed",
+      "proposed_russian": "Держи, помоги мне с этим.",
+      "reason": "Утверждена нейтральная формулировка: не уточняем, что именно обозначено словом pack, поскольку контекст не позволяет надёжно определить предмет.",
+      "status": "approved",
       "english": "Here, give me a hand with this pack.",
       "current_russian": "Держи, помоги мне с этим свертком."
     },
@@ -672,7 +672,7 @@
       "id": "kas02_task2_19d951d4",
       "proposed_russian": "... И очень, очень приятно.",
       "reason": "В этой последовательности речь идёт об ощущениях от призрачного контакта; «очень, очень здорово» звучит как общая оценка и хуже передаёт физическое удовольствие.",
-      "status": "proposed",
+      "status": "approved",
       "english": "... And really, really good.",
       "current_russian": "...И очень, очень здорово."
     },
@@ -693,18 +693,18 @@
       "current_russian": "Хех, удовольствие, да?"
     },
     {
-      "id": "kas02_task3_7e82ebe7",
+      "id": "kas02_task3_e163103b",
       "proposed_russian": "... [saga.cast.judith] многого добилась благодаря тебе...",
-      "reason": "«Come a long way» здесь означает заметно продвинуться/многого добиться; буквальное «прошла такой большой путь» звучит калькированно.",
-      "status": "proposed",
+      "reason": "ID исправлен по исходному CHATGPT_REVIEW_ALL.json. Come a long way здесь означает, что Judith многого добилась благодаря Kassy; буквальная калька заменена естественной формулировкой.",
+      "status": "approved",
       "english": "... [saga.cast.judith] has really come a long way thanks to you...",
       "current_russian": "...[saga.cast.judith] прошла такой большой путь благодаря тебе..."
     },
     {
-      "id": "kas02_task3_e163103b",
-      "proposed_russian": "... И моя хозяйка дома от тебя в восторге...",
-      "reason": "«Landlady» означает хозяйку/арендодательницу, а не мать. Но поскольку Debbie — мачеха Anon и бытовая ситуация может объяснять адаптацию, точную формулировку нужно сверить с контекстом сцены.",
-      "status": "needs_context_confirmation",
+      "id": "kas02_task3_e1c881ed",
+      "proposed_russian": "...И моя мама от тебя в восторге...",
+      "reason": "ID исправлен по исходному CHATGPT_REVIEW_ALL.json. Текущий перевод оставлен без изменений: речь о Debbie, и по согласованному правилу её обозначаем как «мама», а не «хозяйка дома».",
+      "status": "approved",
       "english": "... And my landlady really likes you...",
       "current_russian": "...И моя мама от тебя в восторге..."
     },
@@ -728,7 +728,7 @@
       "id": "kas04_rowan2_efdce7b6",
       "proposed_russian": "( Так, с [saga.cast.judith] всё улажено, а [saga.cast.kassy] присмотрит за ней сегодня вечером. )",
       "reason": "Squared away означает, что с Judith всё устроено/обеспечено; «разобрались» может звучать так, будто её проблему решили или от неё избавились.",
-      "status": "proposed",
+      "status": "approved",
       "english": "( Alright, we got [saga.cast.judith] squared away and [saga.cast.kassy] is looking after her tonight. )",
       "current_russian": "( Так, с [saga.cast.judith] мы разобрались, а [saga.cast.kassy] присмотрит за ней сегодня вечером. )"
     },
@@ -736,7 +736,7 @@
       "id": "kas05_vent1_8dff72fa",
       "proposed_russian": "( Ух, оттуда всегда так что-то сочилось? )",
       "reason": "В текущем переводе появилась лишняя самопоправка и грамматически сломанная конструкция «сочиться всё капало...». В оригинале простой вопрос о том, всегда ли оттуда сочится вещество.",
-      "status": "proposed",
+      "status": "approved",
       "english": "( Uhh, was there always stuff oozing out of there like this? )",
       "current_russian": "( Тьфу ты, оттуда всегда так сочиться всё капало... то есть, всегда так сочилось? )"
     },
@@ -744,31 +744,31 @@
       "id": "kas05_kassy2_b43d697c",
       "proposed_russian": "Очень надеюсь, что это не какой-то подвох.",
       "reason": "Trick в этой ситуации означает обман/ловушку, а не шутку; «не шутка» меняет смысл реплики.",
-      "status": "proposed",
+      "status": "approved",
       "english": "I really hope this isn't a trick.",
       "current_russian": "Очень надеюсь, что это не шутка."
     },
     {
       "id": "kas05_kassy2_1297419b",
-      "proposed_russian": "Загоняй глубже!",
-      "reason": "В контексте сцены это повелительная реплика о движении внутрь; «Глубже его!» звучит как неполная и грамматически неестественная фраза.",
-      "status": "proposed",
+      "proposed_russian": "Глубже его!",
+      "reason": "Проверен сексуальный контекст; по прямому указанию пользователя сохраняем перевод Gemini без изменений.",
+      "status": "approved",
       "english": "Drive it deeper!",
       "current_russian": "Глубже его!"
     },
     {
       "id": "kas05_kassy2_15dfd201",
-      "proposed_russian": "Разнеси меня в клочья!!",
-      "reason": "Pound me to pieces — гиперболическая сексуальная реплика; текущий вариант «Трахай меня изо всех сил» передаёт общий смысл, но теряет образ и усиление «to pieces».",
-      "status": "proposed",
+      "proposed_russian": "Трахай меня изо всех сил!!",
+      "reason": "Проверен сексуальный контекст; по прямому указанию пользователя сохраняем перевод Gemini без изменений.",
+      "status": "approved",
       "english": "Pound me to pieces!!",
       "current_russian": "Трахай меня изо всех сил!!"
     },
     {
       "id": "kas05_kassy2_408dac79",
-      "proposed_russian": "Жахни по мне!",
-      "reason": "Blast me — в контексте Ghostbusters-лексики это просьба выстрелить/разрядить энергию; «Залей меня» звучит как буквальное наливание жидкости.",
-      "status": "needs_context_confirmation",
+      "proposed_russian": "Залей меня!",
+      "reason": "Проверен сексуальный контекст; по прямому указанию пользователя сохраняем перевод Gemini без изменений.",
+      "status": "approved",
       "english": "Blast me!",
       "current_russian": "Залей меня!"
     },
@@ -776,7 +776,7 @@
       "id": "kas05_kassy2_de5cf5b7",
       "proposed_russian": "...столько не кончала...",
       "reason": "В связке с предыдущей и следующей репликами получается «Я никогда... столько не кончала... за всю свою жизнь!»; текущая форма «Столько кончала» не передаёт отрицательно-сравнительную конструкцию.",
-      "status": "proposed",
+      "status": "approved",
       "english": "... Cum so much...",
       "current_russian": "...Столько кончала..."
     },
