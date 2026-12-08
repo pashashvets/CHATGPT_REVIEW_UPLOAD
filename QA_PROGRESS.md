@@ -8,10 +8,10 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **1600/1683** (source positions 1–1600).
-- Newly audited records counted: **1571/1683** (previously spot-discussed records excluded).
-- Remaining records not yet sequentially inspected: **83** (positions 1601–1683).
-- Source JSON remains read-only. No corrections have been applied to the source.
+- Sequential records inspected: **1683/1683** (source positions 1–1683).
+- Newly audited records counted: **1651/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **0**.
+- Sequential linguistic QA pass is complete. The source JSON remains read-only; no corrections have been applied to it or to any .rpy file.
 
 ## Review rules
 1. Compare each Russian line with its English source and nearby dialogue/narration.
@@ -2501,3 +2501,96 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - kas05_kassy2_11e4fcc4
 - kas05_kassy2_f6cbbee6
 - kas05_kassy2_2719f3a8
+
+
+## Sequential QA — batch 15 (source positions 1601–1683; final batch)
+- Source records inspected in order: **83**.
+- Previously spot-discussed IDs excluded from the new-audit count: **3** (kas05_kassy2_da184c5e, kas05_kassy2_fbb339f4, kas05_kassy2_9234fd23).
+- Newly audited records: **80**.
+- New QA entries added: **3** proposals; none applied to source JSON.
+- Findings: several fragments in the split phrase “GIVE IT... TO... ME!!!” need coordinated Russian word order, and “Drive it deeper!” needs an explicit imperative verb.
+- All 1683 source positions have now been inspected sequentially. This completes the first linguistic QA pass, not user approval or application of proposed edits.
+- The source JSON was not modified.
+
+### Batch 15 — newly audited IDs (source positions 1601–1683)
+- kas05_kassy2_4a8608e5
+- kas05_kassy2_2c1d38a4
+- kas05_kassy2_2561f3f8
+- kas05_kassy2_ae58fb40
+- kas05_kassy2_e43bf34a
+- kas05_kassy2_d30ab50d
+- kas05_kassy2_4ba67831
+- kas05_kassy2_852346a4
+- kas05_kassy2_68d825b3
+- kas05_kassy2_3a867fa2
+- kas05_kassy2_b8c68d46
+- kas05_kassy2_3872a1fe
+- kas05_kassy2_9fb2884c
+- kas05_kassy2_b43d697c
+- kas05_kassy2_9cf12b4b
+- kas05_kassy2_9109e001
+- kas05_kassy2_225d783e
+- kas05_kassy2_f8f016c1
+- kas05_kassy2_f9ff67a3
+- kas05_kassy2_2c606ff8
+- kas05_kassy2_3c0e0ca9
+- kas05_kassy2_20386a58
+- kas05_kassy2_700214a4
+- kas05_kassy2_e7ff8cbe
+- kas05_kassy2_d38d96be
+- kas05_kassy2_b1c0a31e
+- kas05_kassy2_6206fd88
+- kas05_kassy2_c6546d34
+- kas05_kassy2_3b105afd
+- kas05_kassy2_3329f8af
+- kas05_kassy2_961158e0
+- kas05_kassy2_b6e4ca0e
+- kas05_kassy2_2a42451f
+- kas05_kassy2_f5265e13
+- kas05_kassy2_9ab2e228
+- kas05_kassy2_1d7900bd
+- kas05_kassy2_59a03779
+- kas05_kassy2_1297419b
+- kas05_kassy2_15dfd201
+- kas05_kassy2_94bee265
+- kas05_kassy2_a3528ae9
+- kas05_kassy2_5113eee9
+- kas05_kassy2_0f8023c0
+- kas05_kassy2_bf1b73d3
+- kas05_kassy2_2a5e2e26
+- kas05_kassy2_7f735822
+- kas05_kassy2_34ef299f
+- kas05_kassy2_f313794c
+- kas05_kassy2_ba382acd
+- kas05_kassy2_408dac79
+- kas05_kassy2_4130983c
+- kas05_kassy2_22971ace
+- kas05_kassy2_c15f21f2
+- kas05_kassy2_b4766f36
+- kas05_kassy2_87ca8ae0
+- kas05_kassy2_96d198a8
+- kas05_kassy2_101f09f3
+- kas05_kassy2_1d889ccc
+- kas05_kassy2_de5cf5b7
+- kas05_kassy2_6b136abc
+- kas05_kassy2_10e3f149
+- kas05_kassy2_34941bb1
+- kas05_kassy2_11591602
+- kas05_kassy2_ec1521a3
+- kas05_kassy2_8f867913
+- kas05_kassy2_f09a9edf
+- kas05_kassy2_ab873a2c
+- kas05_kassy2_5200169b
+- kas05_kassy2_824c91de
+- kas05_kassy2_886cae92
+- kas05_kassy2_rails_e2b8fb19
+- mar_couch_noon2a_fd31c763
+- mel04_office4b_f85de1f4
+- mel06_kevin_merge1_6cb9b70d
+- sushi_shop_dark_e6913e51
+- toy_shop_lock_dff08a75
+- zana_cinema_lobby_intro1_99aa4c0e
+- zana_cinema_lobby_intro1_3d0c1a59
+- zana_cinema_lobby_intro1_313aee36
+- zana_cinema_lobby_intro2_9ce38f7b
+- zana_cinema_lobby_intro2_2b34cb4e
