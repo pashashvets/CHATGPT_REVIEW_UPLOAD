@@ -909,22 +909,6 @@
       "current_russian": "...Он же не виноват, что призрак поцеловал его твоим телом."
     },
     {
-      "id": "kas04_stall1_stall2a_8760cc36",
-      "proposed_russian": "Все же видят, что ты к нему неравнодушна.",
-      "reason": "Текущий перевод точно передаёт смысл; замечаний не требуется.",
-      "status": "proposed",
-      "english": "Everyone can see you have a thing for him.",
-      "current_russian": "Каждый видит, что ты к нему неравнодушна."
-    },
-    {
-      "id": "kas04_stall1_stall2a_227805cf",
-      "proposed_russian": "Я не [saga.cast.judith].",
-      "reason": "Текущий перевод точен и естественен. Не требуется исправление.",
-      "status": "proposed",
-      "english": "I'm not [saga.cast.judith].",
-      "current_russian": "Я не [saga.cast.judith]."
-    },
-    {
       "id": "kas04_stall1_stall2a_21bdad44",
       "proposed_russian": "Ну, в первый раз мы поцеловались на спор...",
       "reason": "«Was on a dare» означает, что поцелуй произошёл на спор/по чьему-то вызову, а не что они сами «поспорили». Предлагается естественная формулировка с сохранением смысла.",
