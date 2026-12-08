@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **1520/1683** (source positions 1–1520).
-- Newly audited records counted: **1494/1683** (previously spot-discussed records excluded).
-- Remaining records not yet sequentially inspected: **163** (positions 1521–1683).
+- Sequential records inspected: **1600/1683** (source positions 1–1600).
+- Newly audited records counted: **1571/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **83** (positions 1601–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -2413,3 +2413,91 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - kas05_setup_trap_9c59ba88
 - kas05_setup_trap_95f3564c
 - kas05_setup_trap_ae51ab8f
+
+
+## Sequential QA — batch 14 (source positions 1521–1600)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs excluded from the new-audit count: **3** (kas05_stock_81d18d38, kas05_stock_64fe6105, kas05_kassy2_da184c5e).
+- Newly audited records: **77**.
+- New QA entries added: **1** proposals; none applied to source JSON.
+- Findings: an entire warning sign remained untranslated; one vent-description line was badly corrupted by duplicated/restarted wording; and a masculine past-tense form was used while addressing Judith.
+- The source JSON was not modified.
+
+### Batch 14 — newly audited IDs (source positions 1521–1600)
+- kas05_kassy1_bfc11fdc
+- kas05_kassy1_dc04135d
+- kas05_kassy1_f5f84903
+- kas05_kassy1_90c582cd
+- kas05_kassy1_c018afc1
+- kas05_kassy1_0053e737
+- kas05_kassy1_3e5a181d
+- kas05_kassy1_d2d20b6d
+- kas05_kassy1_ac376c9e
+- kas05_kassy1_74b307aa
+- kas05_stock_8fdfe2c4
+- kas05_stock_cf55ce45
+- kas05_stock_ee62cb28
+- kas05_stock_daa7367a
+- kas05_stock_561d7079
+- kas05_stock_c71ea737
+- kas05_stock_ffdc5534
+- kas05_stock_36296258
+- kas05_stock_3c4d0a93
+- kas05_stock_32e5a465
+- kas05_stock_3a7768a0
+- kas05_stock_9574e9d0
+- kas05_stock_3d8c5907
+- kas05_stock_9f30efda
+- kas05_stock_4e3689ae
+- kas05_stock_f7aae91e
+- kas05_stock_291eb128
+- kas05_stock_94b980c8
+- kas05_stock_672b345e
+- kas05_stock_c1944187
+- kas05_stock_515f170a
+- kas05_stock_9052268d
+- kas05_stock_216eecb5
+- kas05_stock_8f15baed
+- kas05_stock_6762b6f8
+- kas05_stock_7380177e
+- kas05_stock_5f4d6fb3
+- kas05_stock_5e1a11b4
+- kas05_stock_a0f67b52
+- kas05_stock_c0ef90d0
+- kas05_stock_rails_30002f1c
+- kas05_stock_rails_911bf2f3
+- kas05_vent1_8dff72fa
+- kas05_vent1_fe710838
+- kas05_vent1_704dc66f
+- kas05_vent1_aa9ebcf9
+- kas05_vent1_605b4f39
+- kas05_vent1_daaa6686
+- kas05_vent1_2f882d92
+- kas05_vent1_bail_9d60a3c2
+- kas05_vent1_bail_b4c8c4cb
+- kas05_vent1_bail_ccfcac95
+- kas05_vent1_fence_575cd1aa
+- kas05_vent1_judith1_a3117bb2
+- kas05_vent1_judith1_c7fafcb4
+- kas05_vent1_judith1_99059844
+- kas05_vent1_judith1_b3ca7deb
+- kas05_vent1_judith1_1394b9d9
+- kas05_vent1_judith1_8a4c0e55
+- kas05_vent1_judith1_32ca410e
+- kas05_vent1_judith1_56a9e5eb
+- kas05_vent1_judith1_2b320d60
+- kas05_vent1_judith1_3c088ca0
+- kas05_vent1_judith1_547b292d
+- kas05_vent1_judith1_e7ad97fa
+- kas05_vent1_judith1_98820a81
+- kas05_vent1_judith1_15fa902b
+- kas05_vent1_judith2_419c4a43
+- kas05_vent1_judith2_9756936c
+- kas05_vent1_judith2_b4130911
+- kas05_kassy2_ea47f295
+- kas05_kassy2_731a52ce
+- kas05_kassy2_02f5d325
+- kas05_kassy2_8d58d607
+- kas05_kassy2_11e4fcc4
+- kas05_kassy2_f6cbbee6
+- kas05_kassy2_2719f3a8
