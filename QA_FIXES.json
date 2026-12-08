@@ -891,6 +891,54 @@
       "status": "proposed",
       "english": "You know, for [saga.cast.kassy].",
       "current_russian": "Знаешь, для [saga.cast.kassy]."
+    },
+    {
+      "id": "kas04_stall1_judith1_3fbe2654",
+      "proposed_russian": "Заканчивай тут, а потом возьми бюстгальтер в отделе нижнего белья.",
+      "reason": "«Go grab one from the bra section» — взять бюстгальтер в соответствующем отделе, а не «дуй ... за покупкой»: последняя формулировка добавляет факт покупки, которого в оригинале нет.",
+      "status": "proposed",
+      "english": "Finish up what you're doing here and then go grab one from the bra section.",
+      "current_russian": "Заканчивай здесь и дуй в секцию бюстгальтеров за покупкой."
+    },
+    {
+      "id": "kas04_stall1_stall2a_058f2ffa",
+      "proposed_russian": "...Он же не виноват, что призрак поцеловал его, воспользовавшись твоим телом.",
+      "reason": "«Using your body» — «воспользовавшись твоим телом» звучит естественнее, чем инструментальное «твоим телом» в текущей фразе, и яснее подчёркивает, что призрак управлял Lily.",
+      "status": "proposed",
+      "english": "... It's not his fault the ghost kissed him using your body.",
+      "current_russian": "...Он же не виноват, что призрак поцеловал его твоим телом."
+    },
+    {
+      "id": "kas04_stall1_stall2a_8760cc36",
+      "proposed_russian": "Все же видят, что ты к нему неравнодушна.",
+      "reason": "Текущий перевод точно передаёт смысл; замечаний не требуется.",
+      "status": "proposed",
+      "english": "Everyone can see you have a thing for him.",
+      "current_russian": "Каждый видит, что ты к нему неравнодушна."
+    },
+    {
+      "id": "kas04_stall1_stall2a_227805cf",
+      "proposed_russian": "Я не [saga.cast.judith].",
+      "reason": "Текущий перевод точен и естественен. Не требуется исправление.",
+      "status": "proposed",
+      "english": "I'm not [saga.cast.judith].",
+      "current_russian": "Я не [saga.cast.judith]."
+    },
+    {
+      "id": "kas04_stall1_stall2a_21bdad44",
+      "proposed_russian": "Ну, в первый раз мы поцеловались на спор...",
+      "reason": "«Was on a dare» означает, что поцелуй произошёл на спор/по чьему-то вызову, а не что они сами «поспорили». Предлагается естественная формулировка с сохранением смысла.",
+      "status": "proposed",
+      "english": "Well the first time was on a dare...",
+      "current_russian": "Ну, в первый раз мы поспорили..."
+    },
+    {
+      "id": "kas04_stall1_stall2a_df4a6c25",
+      "proposed_russian": "Это было... просто я тогда чувствовала себя паршиво из-за того, что тот мудак с Комикона не пришёл на свидание.",
+      "reason": "«Stood me up» означает неявку на свидание, а не просто «кинул». Текущий вариант теряет конкретную ситуацию, которая объясняет, почему Lily была расстроена.",
+      "status": "proposed",
+      "english": "That was... just me feeling down about myself because that asshole from Comicon stood me up.",
+      "current_russian": "Это было... просто я загонялась из-за того, что тот мудак с Комикона меня кинул."
     }
   ]
 }
