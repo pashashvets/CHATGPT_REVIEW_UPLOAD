@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **1120/1683** (source positions 1–1120).
-- Newly audited records counted: **1106/1683** (previously spot-discussed records excluded).
-- Remaining records not yet sequentially inspected: **563** (positions 1121–1683).
+- Sequential records inspected: **1200/1683** (source positions 1–1200).
+- Newly audited records counted: **1178/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **483** (positions 1201–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -1970,3 +1970,86 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - kas04_stall1_judith1_f5278b93
 - kas04_stall1_judith1_595c4a6c
 - kas04_stall1_judith1_4cb35f04
+
+
+## Sequential QA — batch 9 (source positions 1121–1200)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs excluded from the new-audit count: **8**.
+- Newly audited records: **72**.
+- New QA entries added: **6** proposals; none applied to source JSON.
+- Findings include incorrect feminine agreement for Zana (male), an added purchase implication in the bra-section instruction, the idiom “on a dare”, the meaning of “stood me up”, incorrect grammatical gender for «трико», and mixed singular/plural address in «посмотрите на тебя».
+- The source JSON was not modified.
+
+### Batch 9 — newly audited IDs (source positions 1121–1200)
+- kas04_stall1_judith1_b1bcb949
+- kas04_stall1_judith1_0d4c82f4
+- kas04_stall1_judith1_8c568712
+- kas04_stall1_judith1_e19e67c5
+- kas04_stall1_judith1_8067446c
+- kas04_stall1_judith1_3e1c5576
+- kas04_stall1_judith1_e8292593
+- kas04_stall1_judith1_0fdecb9b
+- kas04_stall1_judith1_979fec3b
+- kas04_stall1_judith1_249c4940
+- kas04_stall1_judith1_4b1db837
+- kas04_stall1_judith1_d95d1cac
+- kas04_stall1_judith1_3f8c596c
+- kas04_stall1_judith1_537023ba
+- kas04_stall1_judith1_83f69234
+- kas04_stall1_judith1_5849a20e
+- kas04_stall1_judith1_668789a2
+- kas04_stall1_judith1_f872bd85
+- kas04_stall1_judith1_79ea08a8
+- kas04_stall1_judith1_bb87a489
+- kas04_stall1_judith1_3fbe2654
+- kas04_stall1_judith1_3e9f138f
+- kas04_stall1_judith1_871ae2a3
+- kas04_stall1_judith1_03e15394
+- kas04_stall1_judith2_f810a588
+- kas04_stall1_judith2_a5949040
+- kas04_stall1_judith2_4b27c4f7
+- kas04_stall1_judith2_7b7e8e44
+- kas04_stall1_judith2_f29756bc
+- kas04_stall1_judith2_d27fd61c
+- kas04_stall1_judith2_d8f50d3e
+- kas04_stall1_stall2a_86446176
+- kas04_stall1_stall2a_532bdf9b
+- kas04_stall1_stall2a_191ed662
+- kas04_stall1_stall2a_058f2ffa
+- kas04_stall1_stall2a_161efe26
+- kas04_stall1_stall2a_8760cc36
+- kas04_stall1_stall2a_2c10899d
+- kas04_stall1_stall2a_c69429d1
+- kas04_stall1_stall2a_e634c40d
+- kas04_stall1_stall2a_32c0d314
+- kas04_stall1_stall2a_125b58ee
+- kas04_stall1_stall2a_03010fd4
+- kas04_stall1_stall2a_944052b7
+- kas04_stall1_stall2a_227805cf
+- kas04_stall1_stall2a_546d88b4
+- kas04_stall1_stall2a_262f4688
+- kas04_stall1_stall2a_9207891e
+- kas04_stall1_stall2a_41f03e00
+- kas04_stall1_stall2a_48c281eb
+- kas04_stall1_stall2a_e65310e7
+- kas04_stall1_stall2a_e90e898d
+- kas04_stall1_stall2a_57625047
+- kas04_stall1_stall2a_1832f65d
+- kas04_stall1_stall2a_756db7b0
+- kas04_stall1_stall2a_21bdad44
+- kas04_stall1_stall2a_e3957cc8
+- kas04_stall1_stall2a_df4a6c25
+- kas04_stall1_stall2a_4a619779
+- kas04_stall1_stall2a_41a314e9
+- kas04_stall1_stall2a_3fab27c7
+- kas04_stall1_zana_4e207712
+- kas04_shop2_69ea6692
+- kas04_shop2_8b8729d3
+- kas04_shop2_baf64f47
+- kas04_shop2_e7439182
+- kas04_shop2_fd912222
+- kas04_shop2_f78487ac
+- kas04_shop2_c276a6bf
+- kas04_shop2_6227e733
+- kas04_shop2_cea8a911
+- kas04_shop2_ffa9f873
