@@ -803,6 +803,46 @@
       "status": "needs_context_confirmation",
       "english": "Amongst the throng of people fleeing the cinema, one man was an island.",
       "current_russian": "Среди толпы людей, бегущих из кинотеатра, один человек был подобен острову."
+    },
+    {
+      "id": "kas03_hall2_55ab3bf1",
+      "proposed_russian": "... {i}*Кхм*{/i} Как тебя зовут?",
+      "reason": "Междометие *Ahem* оставлено по-английски внутри Ren’Py-тега. Перевести текст тега, сохранив саму разметку.",
+      "status": "proposed",
+      "english": "... {i}*Ahem*{/i} What's your name?",
+      "current_russian": "... {i}*Кхм*{/i} Как тебя зовут?"
+    },
+    {
+      "id": "kas03_hall2_64b167cf",
+      "proposed_russian": "... {i}*Кхм*{/i} Ты ведь [saga.cast.anon], верно?",
+      "reason": "Междометие *Ahem* оставлено по-английски внутри Ren’Py-тега. Перевести текст тега, сохранив саму разметку.",
+      "status": "proposed",
+      "english": "... {i}*Ahem*{/i} You're [saga.cast.anon], right?",
+      "current_russian": "... {i}*Кхм*{/i} Ты ведь [saga.cast.anon], верно?"
+    },
+    {
+      "id": "kas03_hall2_22fffed2",
+      "proposed_russian": null,
+      "reason": "В оригинале «they're very-» — обрыв фразы перед комплиментом. Русское «они очень-» может быть намеренным, если местоимение относится к ступням Rowan, но нужен контекст, чтобы выбрать естественное продолжение.",
+      "status": "needs_context_confirmation",
+      "english": "Heh, not at all... they're very-",
+      "current_russian": "Хех, вовсе нет... они очень-"
+    },
+    {
+      "id": "kas03_hall2_a0e8d7bd",
+      "proposed_russian": "Постарайся в будущем держаться обеими ногами на земле, ладно?",
+      "reason": "«Keep both feet on the ground» одновременно обычный совет и буквальная шутка после того, как Rowan парила. «Не теряй почву под ногами» сохраняет идиому, но теряет буквальный каламбур с обеими ногами.",
+      "status": "proposed",
+      "english": "Just try and keep both feet on the ground in future, huh?",
+      "current_russian": "Смотри в будущем не теряй почву под ногами, ладно?"
+    },
+    {
+      "id": "kas03_shop_aafa6062",
+      "proposed_russian": "Эй, [saga.cast.lily]... почему какая-то девушка возле моего кинотеатра жалуется, что ты пристаёшь к её парню?",
+      "reason": "Zana обращается к Lily. В русском переводе «ты приставал» стоит мужской род, хотя Lily — женщина. Английское «molesting» относится к Lily, а не к Zana.",
+      "status": "proposed",
+      "english": "Hey, [saga.cast.lily]... why is there a girl outside my theater complaining about you molesting her boyfriend?",
+      "current_russian": "Эй, [saga.cast.lily]... почему возле моего театра какая-то девчонка жалуется, что ты приставал к ее парню?"
     }
   ]
 }
