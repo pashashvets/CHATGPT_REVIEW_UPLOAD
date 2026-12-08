@@ -8,7 +8,7 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing the earlier automated checks. This is not a linguistic review and does not certify translation quality.
-- Sequential manual linguistic review: **1647/1683** new records audited across source positions **1–1683**, in order.
+- Sequential manual linguistic review: **1646/1683** new records audited across source positions **1–1683**, in order.
 - Previously spot-discussed records deliberately not re-audited in this pass: **37**. They remain excluded from the sequential-audit count; the source log does not establish formal approval for all of them.
 - Remaining to achieve a literal 1683/1683 sequential audit: **37 previously spot-discussed records**, intentionally not repeated under the user's instruction.
 - The source JSON remains read-only. All suggestions are logged in `QA_FIXES.json`; no game `.rpy` files were changed.
