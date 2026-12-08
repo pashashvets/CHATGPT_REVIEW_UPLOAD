@@ -707,6 +707,30 @@
       "status": "needs_context_confirmation",
       "english": "... And my landlady really likes you...",
       "current_russian": "...И моя мама от тебя в восторге..."
+    },
+    {
+      "id": "kas04_kassy2_rails_03fd08ee",
+      "proposed_russian": "( ... Мне стоит держаться рядом с [saga.cast.kassy]. )",
+      "reason": "По-русски «держаться [кого-то]» без предлога здесь некорректно; смысл — не разделяться с Kassy/оставаться рядом.",
+      "status": "proposed",
+      "english": "( ... I should stick with [saga.cast.kassy]. )",
+      "current_russian": "( ... Мне стоит держаться [saga.cast.kassy]. )"
+    },
+    {
+      "id": "kas04_rowan1_9d00c617",
+      "proposed_russian": "Что ж, призрак вывел это на совершенно новый и пугающий уровень.",
+      "reason": "«Возвёл его в ... абсолют» — неестественная калька; английское выражение означает вывести явление на новый уровень.",
+      "status": "proposed",
+      "english": "Well, the ghost had taken it to an entirely new and terrifying level.",
+      "current_russian": "Что ж, призрак возвёл его в совершенно новый, пугающий абсолют."
+    },
+    {
+      "id": "kas04_rowan2_efdce7b6",
+      "proposed_russian": "( Так, с [saga.cast.judith] всё улажено, а [saga.cast.kassy] присмотрит за ней сегодня вечером. )",
+      "reason": "Squared away означает, что с Judith всё устроено/обеспечено; «разобрались» может звучать так, будто её проблему решили или от неё избавились.",
+      "status": "proposed",
+      "english": "( Alright, we got [saga.cast.judith] squared away and [saga.cast.kassy] is looking after her tonight. )",
+      "current_russian": "( Так, с [saga.cast.judith] мы разобрались, а [saga.cast.kassy] присмотрит за ней сегодня вечером. )"
     }
   ]
 }
