@@ -7,11 +7,11 @@
 - The source JSON is being treated as read-only during QA. Proposed corrections belong in `QA_FIXES.json`.
 
 ## Progress snapshot
-- Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **880/1683** (source positions 1–880).
-- Newly audited records counted: **869/1683** (positions 1–120: 116; 121–420: 298; 421–720: 295; 721–800: 80; 801–880: 80). Previously spot-discussed records are excluded from the new-audit count.
-- Remaining records not yet sequentially inspected: **803** (positions 881–1683).
-- Source JSON remains read-only. No corrections have been applied to the source.
+- Structural / placeholder precheck: **1683/1683** records were reported as passing the earlier automated checks. This is not a linguistic review and does not certify translation quality.
+- Sequential manual linguistic review: **1647/1683** new records audited across source positions **1–1683**, in order.
+- Previously spot-discussed records deliberately not re-audited in this pass: **37**. They remain excluded from the sequential-audit count; the source log does not establish formal approval for all of them.
+- Remaining to achieve a literal 1683/1683 sequential audit: **37 previously spot-discussed records**, intentionally not repeated under the user's instruction.
+- The source JSON remains read-only. All suggestions are logged in `QA_FIXES.json`; no game `.rpy` files were changed.
 
 ## Review rules
 1. Compare each Russian line with its English source and nearby dialogue/narration.
