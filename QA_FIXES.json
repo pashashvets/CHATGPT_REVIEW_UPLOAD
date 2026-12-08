@@ -331,6 +331,118 @@
       "status": "needs_context_confirmation",
       "english": "Is that-",
       "current_russian": "чо, бл-"
+    },
+    {
+      "id": "kas01_intro_759b174d",
+      "proposed_russian": "Наверное, мне стоит так и поступить, да?",
+      "reason": "В оригинале речь о том, что герой, вероятно, должен это сделать; «стоило поступить» переносит действие в прошлое.",
+      "status": "proposed",
+      "english": "I should probably do that, huh?",
+      "current_russian": "Наверное, мне так и стоило поступить, да?"
+    },
+    {
+      "id": "kas01_intro_a471650b",
+      "proposed_russian": "{i}*Вздох*{/i} Только не опять.",
+      "reason": "Текущий порядок слов звучит неестественно; короткая реплика лучше передаётся как «Только не опять».",
+      "status": "proposed",
+      "english": "{i}*Sigh*{/i} Not this again.",
+      "current_russian": "{i}*Вздох*{/i} Только не это опять."
+    },
+    {
+      "id": "kas01_apparel_38ef7152",
+      "proposed_russian": "О НЕТ, НИ ЗА ЧТО!",
+      "reason": "«OH, HELL NO!» — категорический отказ/возмущение; «О нет, к чёрту!» неестественно и смещает смысл.",
+      "status": "proposed",
+      "english": "OH, HELL NO!",
+      "current_russian": "О НЕТ, К ЧЕРТУ!"
+    },
+    {
+      "id": "kas01_apparel_rails_6833c40e",
+      "proposed_russian": "( Этот вопль звучал очень испуганно, надо вернуться. )",
+      "reason": "«Звучал довольно панически» — неестественная калька; естественнее сказать, что вопль звучал испуганно.",
+      "status": "proposed",
+      "english": "( That wail sounded pretty panicked, I should get back there. )",
+      "current_russian": "( Этот вопль звучал довольно панически, надо заглянуть туда. )"
+    },
+    {
+      "id": "kas01_shop2_27b4f4bd",
+      "proposed_russian": "Она просто подлетела к нему, а потом... вжух!",
+      "reason": "Призрак движется по воздуху; «подплыла» обычно ассоциируется с движением в воде.",
+      "status": "proposed",
+      "english": "It just sorta floated up towards it and then... whooosh!",
+      "current_russian": "Она просто подплыла к ней, а потом... вжух!"
+    },
+    {
+      "id": "kas01_shop2_21e83ceb",
+      "proposed_russian": "Эта штука не вызовет у меня рак или что-нибудь в этом роде... нет?",
+      "reason": "Текущая фраза понятна, но «да?» в конце звучит как подтверждение; английское «is it?» здесь выражает тревожное ожидание опровержения.",
+      "status": "proposed",
+      "english": "This stuff isn't gonna, like, give me cancer or something... is it?",
+      "current_russian": "Эта штука не вызовет у меня, типа, рак или что-то в этом роде... да?"
+    },
+    {
+      "id": "kas01_shop2_2ab7ce55",
+      "proposed_russian": "Я слишком много сил вложила в развитие своего канала и не собираюсь становиться косплеершей для любителей фетиша на ноги.",
+      "reason": "Текущая конструкция «девчонкой с фетишем на ножки из косплеев» грамматически и смыслово неуклюжа: речь о стримерше, которая не хочет превращать канал в контент для фетиша на ноги.",
+      "status": "proposed",
+      "english": "I've worked way too hard on building my channel, I'm not going to become the cosplay foot fetish girl.",
+      "current_russian": "Я слишком много работала над раскруткой своего канала, я не собираюсь становиться той девчонкой с фетишем на ножки из косплеев."
+    },
+    {
+      "id": "kas01_shop2_80c88352",
+      "proposed_russian": "Эй, я же чистил его на прошлой неделе!",
+      "reason": "Говорит Zana, который установлен как мужчина; в переводе ошибочно использована женская форма «чистила».",
+      "status": "proposed",
+      "english": "Hey, I cleaned it out last week!",
+      "current_russian": "Эй, я же чистила его на прошлой неделе!"
+    },
+    {
+      "id": "kas01_shop2_3a78f384",
+      "proposed_russian": "Мы даже не знаем, призрак это мальчика или девочки.",
+      "reason": "Текущая конструкция «привидение мальчика это или девочки» звучит неестественно; предложен более ясный порядок слов.",
+      "status": "proposed",
+      "english": "We don't even know if it's a boy ghost or a girl ghost.",
+      "current_russian": "Мы даже не знаем, привидение мальчика это или девочки."
+    },
+    {
+      "id": "kas01_shop2_7a368d88",
+      "proposed_russian": "А вдруг оно ни то ни другое?",
+      "reason": "Текущий вариант «не относится к полу» звучит слишком формально и неестественно для разговорной реплики.",
+      "status": "proposed",
+      "english": "What if it's neither?",
+      "current_russian": "А что, если оно вообще не относится к полу?"
+    },
+    {
+      "id": "kas02_intro_kassy1_12157070",
+      "proposed_russian": "Есть мир живых, в котором существуем мы...",
+      "reason": "В метафизическом контексте «plane» означает отдельный мир/план бытия; «план живых» воспринимается как схема или план действий.",
+      "status": "proposed",
+      "english": "There's the plane of the living, where we exist...",
+      "current_russian": "Есть план живых, где существуем мы..."
+    },
+    {
+      "id": "kas02_intro_kassy1_ff452554",
+      "proposed_russian": "...А есть мир мёртвых, где обитают духи в ожидании перерождения.",
+      "reason": "Согласование с предыдущей репликой: здесь также имеется в виду мир/план бытия, а не «план мёртвых».",
+      "status": "proposed",
+      "english": "... And then there's the plane of the dead, where spirits reside, waiting for their rebirth.",
+      "current_russian": "...А есть план мертвых, где обитают духи в ожидании своего перерождения."
+    },
+    {
+      "id": "kas02_intro_kassy1_ea401bba",
+      "proposed_russian": "Дело не в {i}желании{/i}, [saga.cast.anon].",
+      "reason": "В оригинале выделено курсивом только слово «want»; текущий перевод выделяет другую часть фразы и не сохраняет смысловой акцент.",
+      "status": "proposed",
+      "english": "It's not about {i}want{/i}, [saga.cast.anon].",
+      "current_russian": "Дело не в {i}том, чего оно {/i}хочет, [saga.cast.anon]."
+    },
+    {
+      "id": "kas02_shop_03962d01",
+      "proposed_russian": "Если честно, насколько ты сейчас взволнована?",
+      "reason": "«Excited» здесь относится к предстоящему событию; «возбуждена» в русском может получить нежелательный сексуальный оттенок. Требует сверки с интонацией сцены.",
+      "status": "needs_context_confirmation",
+      "english": "Be honest, how excited are you right now?",
+      "current_russian": "Если честно, насколько ты сейчас возбуждена?"
     }
   ]
 }
