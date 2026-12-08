@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **960/1683** (source positions 1–960).
-- Newly audited records counted: **948/1683** (positions 1–120: 116; 121–420: 298; 421–720: 295; 721–800: 80; 801–880: 80; 881–960: 79). Previously spot-discussed records are excluded from the new-audit count.
-- Remaining records not yet sequentially inspected: **723** (positions 961–1683).
+- Sequential records inspected: **1040/1683** (source positions 1–1040).
+- Newly audited records counted: **1026/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **643** (positions 1041–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -1790,3 +1790,92 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 
 
 
+
+
+## Sequential QA — batch 7 (source positions 961–1040)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs excluded from the new-audit count: **2** (kas03_shop_merge_777569ca, kas03_shop_merge_d317e976).
+- Newly audited records: **78**.
+- New QA entries added: **2** (1 proposals and 1 context-confirmation notes; none applied to source JSON).
+- Findings: the literal “skinboat to tuna town” translation loses the crude sexual innuendo; “give me a break” was mistranslated as “I'm here for the first time”; wording around cosplay skin color and the emphatic “really kissed me” needs naturalization. One short response (“Were they?”) remains context-dependent.
+- The source JSON was not modified.
+
+### Batch 7 — newly audited IDs (source positions 961–1040)
+- kas03_shop_d8f50d3e
+- kas03_shop_ab3a312e
+- kas03_shop_29a8ecbe
+- kas03_shop_f8f932b9
+- kas03_shop_b8cecdf3
+- kas03_shop_b95f7b16
+- kas03_shop_38abfc6b
+- kas03_shop_742a9770
+- kas03_shop_b7af9229
+- kas03_shop_be5803af
+- kas03_shop_97ddc46d
+- kas03_shop_5bf7c47d
+- kas03_shop_767a3641
+- kas03_shop_ec988bef
+- kas03_shop_8fd3e1f0
+- kas03_shop_d992f716
+- kas03_shop_8a708d19
+- kas03_shop_aaed8ad1
+- kas03_shop_05ca9ada
+- kas03_shop_d5bd027c
+- kas03_shop_ab7e9db0
+- kas03_shop_4bf6d29e
+- kas03_shop_7aa61e1d
+- kas03_shop_9e222021
+- kas03_shop_8c0d487d
+- kas03_shop_f2dce95f
+- kas03_shop_fa4c7de0
+- kas03_shop_859ee456
+- kas03_shop_ce1e03cf
+- kas03_shop_b01e5262
+- kas03_shop_42fbec13
+- kas03_shop_e09aa5d1
+- kas03_shop_1293753e
+- kas03_shop_d4c7a2d5
+- kas03_shop_d5698039
+- kas03_shop_06877647
+- kas03_shop_ec51317d
+- kas03_shop_1ac836f8
+- kas03_shop_8b1b58c5
+- kas03_shop_cc8dbb92
+- kas03_shop_a1c7bb85
+- kas03_shop_4faf69e1
+- kas03_shop_3dc03103
+- kas03_shop_2ebf2cd7
+- kas03_shop_44d4344f
+- kas03_shop_48764e18
+- kas03_shop_eba28e10
+- kas03_shop_7b49dcfe
+- kas03_shop_83c03f4f
+- kas03_shop_13f7bc4e
+- kas03_shop_7f633938
+- kas03_shop_03bdbf06
+- kas03_shop_253b171d
+- kas03_shop_4d94bbb7
+- kas03_shop_89343bc2
+- kas03_shop_1afd6e75
+- kas03_shop_9fc7cabb
+- kas03_shop_ce2addd6
+- kas03_shop_59d84bb2
+- kas03_shop_c8935ce0
+- kas03_shop_0b834200
+- kas03_shop_d8f50d3e_1
+- kas03_shop_d46b9a03
+- kas03_shop_merge_2b5ec72d
+- kas03_shop_merge_e962ca11
+- kas03_shop_alt_21fba6be
+- kas03_shop_alt_2ae16cf0
+- kas03_shop_alt_826ec201
+- kas03_shop_alt_1f5a62c4
+- kas03_reset_kassy_84f562bc
+- kas03_reset_kassy_54c2241e
+- kas03_reset_kassy_8f90e0d8
+- kas03_reset_kassy_5600a1b9
+- kas04_intro_83fe0fc1
+- kas04_intro_c2159096
+- kas04_intro_83efd5f1
+- kas04_intro_776ead2e
+- kas04_intro_18100bee
