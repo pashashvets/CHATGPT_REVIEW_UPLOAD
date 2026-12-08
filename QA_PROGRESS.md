@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **800/1683** (source positions 1–800).
-- Newly audited records counted: **789/1683** (positions 1–120: 116; 121–420: 298; 421–720: 295; 721–800: 80). Previously spot-discussed records are excluded from the new-audit count.
-- Remaining records not yet sequentially inspected: **883** (positions 801–1683).
+- Sequential records inspected: **880/1683** (source positions 1–880).
+- Newly audited records counted: **869/1683** (positions 1–120: 116; 121–420: 298; 421–720: 295; 721–800: 80; 801–880: 80). Previously spot-discussed records are excluded from the new-audit count.
+- Remaining records not yet sequentially inspected: **803** (positions 881–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -1875,3 +1875,94 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - `zana_cinema_lobby_intro1_313aee36`
 - `zana_cinema_lobby_intro2_9ce38f7b`
 - `zana_cinema_lobby_intro2_2b34cb4e`
+
+
+## Sequential QA — batch 5 (source positions 801–880)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs skipped: **0**.
+- Newly audited records: **80**.
+- New QA entries: **2** (1 proposals and 1 context-confirmation notes; none applied to source JSON).
+- Findings: preserve the question/request nuance in “I can call you when I figure it out?”, replace the unnatural “В смысле, определённо”, correct the Ren’Py line’s “Э-эи” typo to “Э-эй”, and fix the emphasis/meaning of “really not good”. The connected “island” metaphor across two narration records also needs a context-aware rewrite.
+- The source JSON was not modified.
+
+### Batch 5 — newly audited IDs (source positions 801–880)
+- `kas02_task3_1d760d9d`
+- `kas02_task3_50a73711`
+- `kas02_task3_0cca9e93`
+- `kas02_task3_712ae7e0`
+- `kas02_task3_5df4faba`
+- `kas02_task3_4237ac9f`
+- `kas02_task3_44445b3c`
+- `kas02_task3_79bad9d3`
+- `kas02_task3_0a01c03b`
+- `kas02_task3_c6319f10`
+- `kas02_task3_a69b4b93`
+- `kas02_task3_4be27834`
+- `kas02_task3_3fb7ea5c`
+- `kas02_task3_2a9f05ef`
+- `kas02_task3_4d4f7b87`
+- `kas02_task3_9f5ce147`
+- `kas02_task3_f3a8eb98`
+- `kas02_task3_1b4b1dd5`
+- `kas02_task3_39c1fddd`
+- `kas02_task3_fence_d578496a`
+- `kas02_task3_fence_253572c5`
+- `kas03_setup_kassy_3b3a0b19`
+- `kas03_setup_kassy_dc8b1a77`
+- `kas03_setup_kassy_b344ae43`
+- `kas03_setup_kassy_ac3fe220`
+- `kas03_wait_kassy_1add4689`
+- `kas03_wait_kassy_97a35781`
+- `kas03_wait_kassy_86f0d13a`
+- `kas03_wait_kassy_bb4f49b7`
+- `kas03_hall1_e686616a`
+- `kas03_hall1_088a9633`
+- `kas03_hall1_a9f9ff83`
+- `kas03_hall1_5262191f`
+- `kas03_hall1_10bdc878`
+- `kas03_hall1_445aaedf`
+- `kas03_hall1_e54ebf02`
+- `kas03_hall1_3e88915c`
+- `kas03_hall1_d5f2f9fe`
+- `kas03_hall1_257d3c40`
+- `kas03_hall1_1fa335dd`
+- `kas03_hall1_3298ef53`
+- `kas03_hall1_84b07e89`
+- `kas03_hall1_9c26ca56`
+- `kas03_hall1_66f6bc32`
+- `kas03_hall1_9df465d9`
+- `kas03_hall1_4c337e25`
+- `kas03_hall1_8eb7a738`
+- `kas03_hall1_cd728213`
+- `kas03_hall1_31724b3c`
+- `kas03_hall1_85f9395e`
+- `kas03_hall2_59206c94`
+- `kas03_hall2_8ce0c834`
+- `kas03_hall2_0edf8eb1`
+- `kas03_hall2_6177b7ca`
+- `kas03_hall2_0e68674c`
+- `kas03_hall2_4b781fe1`
+- `kas03_hall2_4349378e`
+- `kas03_hall2_f006ee34`
+- `kas03_hall2_fc0d09fc`
+- `kas03_hall2_24e23e15`
+- `kas03_hall2_7f84f712`
+- `kas03_hall2_7d773bb1`
+- `kas03_hall2_7640e4c7`
+- `kas03_hall2_88e979f3`
+- `kas03_hall2_9a80f793`
+- `kas03_hall2_ef921b11`
+- `kas03_hall2_7f1a62a8`
+- `kas03_hall2_b33c0d8f`
+- `kas03_hall2_f1a02fd5`
+- `kas03_hall2_9d942291`
+- `kas03_hall2_1d1e5a4d`
+- `kas03_hall2_d9bc3d92`
+- `kas03_hall2_3d3b2053`
+- `kas03_hall2_f610ebc4`
+- `kas03_hall2_046309b3`
+- `kas03_hall2_7759fe23`
+- `kas03_hall2_c31a452d`
+- `kas03_hall2_ab5d3b6a`
+- `kas03_hall2_40e9ef0b`
+- `kas03_hall2_688e601b`
