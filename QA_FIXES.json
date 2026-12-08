@@ -667,6 +667,46 @@
       "status": "proposed",
       "english": "... I thought she was right behind me.",
       "current_russian": "...Я думал, она прямо за мной."
+    },
+    {
+      "id": "kas02_task2_19d951d4",
+      "proposed_russian": "... И очень, очень приятно.",
+      "reason": "В этой последовательности речь идёт об ощущениях от призрачного контакта; «очень, очень здорово» звучит как общая оценка и хуже передаёт физическое удовольствие.",
+      "status": "proposed",
+      "english": "... And really, really good.",
+      "current_russian": "...И очень, очень здорово."
+    },
+    {
+      "id": "kas02_task2_6b419de5",
+      "proposed_russian": "Зато она знает толк в массаже шеи!",
+      "reason": "«Work the nape of the neck» в данном контексте — хорошо массировать заднюю часть шеи. «Массаж затылка» звучит анатомически и стилистически неестественно.",
+      "status": "proposed",
+      "english": "What do you want me to say, she knew how to work the nape of the neck!",
+      "current_russian": "И что ты хочешь этим сказать? Зато она знает толк в массаже затылка!"
+    },
+    {
+      "id": "kas02_task3_b716715e",
+      "proposed_russian": "Хех, приятно, да?",
+      "reason": "«A pleasure» здесь употреблено как разговорное «приятно/удовольствие». «Удовольствие» без сказуемого звучит неестественно в коротком поддразнивании.",
+      "status": "proposed",
+      "english": "Heh, a pleasure, huh?",
+      "current_russian": "Хех, удовольствие, да?"
+    },
+    {
+      "id": "kas02_task3_7e82ebe7",
+      "proposed_russian": "... [saga.cast.judith] многого добилась благодаря тебе...",
+      "reason": "«Come a long way» здесь означает заметно продвинуться/многого добиться; буквальное «прошла такой большой путь» звучит калькированно.",
+      "status": "proposed",
+      "english": "... [saga.cast.judith] has really come a long way thanks to you...",
+      "current_russian": "...[saga.cast.judith] прошла такой большой путь благодаря тебе..."
+    },
+    {
+      "id": "kas02_task3_e163103b",
+      "proposed_russian": "... И моя хозяйка дома от тебя в восторге...",
+      "reason": "«Landlady» означает хозяйку/арендодательницу, а не мать. Но поскольку Debbie — мачеха Anon и бытовая ситуация может объяснять адаптацию, точную формулировку нужно сверить с контекстом сцены.",
+      "status": "needs_context_confirmation",
+      "english": "... And my landlady really likes you...",
+      "current_russian": "...И моя мама от тебя в восторге..."
     }
   ]
 }
