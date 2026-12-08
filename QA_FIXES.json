@@ -843,6 +843,22 @@
       "status": "proposed",
       "english": "Hey, [saga.cast.lily]... why is there a girl outside my theater complaining about you molesting her boyfriend?",
       "current_russian": "Эй, [saga.cast.lily]... почему возле моего театра какая-то девчонка жалуется, что ты приставал к ее парню?"
+    },
+    {
+      "id": "kas03_shop_be5803af",
+      "proposed_russian": null,
+      "reason": "Ответ «Were they?» отсылает к упомянутым глазам, но без дополнительного контекста неясно, какой признак подразумевается. «Правда?» может работать как переспрос, но требует проверки сцены.",
+      "status": "needs_context_confirmation",
+      "english": "Were they?",
+      "current_russian": "Правда?"
+    },
+    {
+      "id": "kas03_shop_03bdbf06",
+      "proposed_russian": "Да ладно, с твоими косплеями ты уже должна привыкнуть к коже другого цвета.",
+      "reason": "«Having different color skin» здесь означает окрашенную/изменённую кожу для косплея. «Коже разного цвета» звучит неестественно; «к коже другого цвета» точнее и плавнее.",
+      "status": "proposed",
+      "english": "C'mon, with all the cosplaying, you should be used to having different color skin by now.",
+      "current_russian": "Да ладно, учитывая все твои косплеи, ты уже должна привыкнуть к коже разного цвета."
     }
   ]
 }
