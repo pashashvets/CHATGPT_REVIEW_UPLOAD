@@ -651,6 +651,22 @@
       "status": "needs_context_confirmation",
       "english": "You aren't the one who was violated.",
       "current_russian": "Тебя-то никто не насиловал."
+    },
+    {
+      "id": "kas04_kassy1_f60114d0",
+      "proposed_russian": "Держи, помоги мне с этим ранцем.",
+      "reason": "Pack в этой сцене — proton pack/оборудование для охоты на привидений; «свёрток» обозначает упакованный предмет и не подходит к экипировке.",
+      "status": "proposed",
+      "english": "Here, give me a hand with this pack.",
+      "current_russian": "Держи, помоги мне с этим свертком."
+    },
+    {
+      "id": "kas04_kassy1_75808713",
+      "proposed_russian": "...Я думал, она шла прямо за мной.",
+      "reason": "В исходнике говорится о движении следом; «она прямо за мной» без глагола звучит обрывочно и может означать только положение в пространстве.",
+      "status": "proposed",
+      "english": "... I thought she was right behind me.",
+      "current_russian": "...Я думал, она прямо за мной."
     }
   ]
 }
