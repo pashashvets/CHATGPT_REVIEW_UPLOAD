@@ -200,7 +200,7 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - Source records inspected in order: **300** (positions 121–420).
 - Previously logged/spot-discussed records skipped from the new audit count: **2** (kas02_judith_adccf83f, kas02_judith_4c60ca6f).
 - Newly audited records: **298**.
-- New QA entries added to `QA_FIXES.json`: **14** (13 proposals/context notes; none applied to source JSON).
+- New QA entries added to `QA_FIXES.json`: **14** (13 proposals and 1 context-confirmation note; none applied to source JSON).
 - Notable confirmed consistency issue: Zana is male, so `kas01_shop2_80c88352` must not use the feminine form «чистила».
 - Ren'Py italics were checked in the marked phrase; the proposed correction retains the tag and restores emphasis to the equivalent of the English word `want`.
 
