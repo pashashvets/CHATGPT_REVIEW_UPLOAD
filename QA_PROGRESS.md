@@ -7,10 +7,11 @@
 - The source JSON is being treated as read-only during QA. Proposed corrections belong in `QA_FIXES.json`.
 
 ## Progress snapshot
-- Structural / placeholder precheck: **1683/1683** records were reported as passing the earlier automated checks. This is not a linguistic review and does not certify translation quality.
-- Fully completed manual review: **0/1683**. We have not yet completed a sequential, record-by-record manual pass.
-- Previously spot-discussed: approximately **30 records**. These were selected examples, not a contiguous batch, and must not be counted as fully audited.
-- Remaining full manual review: **1683 records**.
+- Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
+- Sequential records inspected: **800/1683** (source positions 1–800).
+- Newly audited records counted: **789/1683** (positions 1–120: 116; 121–420: 298; 421–720: 295; 721–800: 80). Previously spot-discussed records are excluded from the new-audit count.
+- Remaining records not yet sequentially inspected: **883** (positions 801–1683).
+- Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
 1. Compare each Russian line with its English source and nearby dialogue/narration.
@@ -1514,3 +1515,94 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - `kas04_kassy2_63708de5`
 - `kas04_kassy2_83922ec2`
 - `kas04_kassy2_710dd597`
+
+
+## Sequential QA — batch 4 (source positions 721–800)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs skipped: **0**.
+- Newly audited records: **80**.
+- New QA entries: **5** (4 proposals and 1 context-confirmation note; none applied to source JSON).
+- Findings: “really, really good” and “a pleasure” need more natural Russian; “work the nape of the neck” is better rendered as a neck massage; “come a long way” is better expressed as «многого добилась»; “landlady” is translated as «мама», which requires checking the scene context.
+- The source JSON was not modified.
+
+### Batch 4 — newly audited IDs (source positions 721–800)
+- `kas02_task1_fence_aeef26eb`
+- `kas02_task1_fence_23eebd95`
+- `kas02_task1_fence_b3958a74`
+- `kas02_task2_6ba57b9c`
+- `kas02_task2_da928b16`
+- `kas02_task2_cd6b2ba3`
+- `kas02_task2_306549fe`
+- `kas02_task2_c8155968`
+- `kas02_task2_0ffb3ccc`
+- `kas02_task2_b0ace93f`
+- `kas02_task2_508a4cd8`
+- `kas02_task2_e9859b5a`
+- `kas02_task2_d2a2e4d9`
+- `kas02_task2_24696395`
+- `kas02_task2_4154b07a`
+- `kas02_task2_3929e75e`
+- `kas02_task2_0519e1e5`
+- `kas02_task2_afde6643`
+- `kas02_task2_b990e5de`
+- `kas02_task2_19d951d4`
+- `kas02_task2_fa66568e`
+- `kas02_task2_6b419de5`
+- `kas02_task3_0bcb2f6a`
+- `kas02_task3_5502af91`
+- `kas02_task3_d4fc0561`
+- `kas02_task3_ff7bed73`
+- `kas02_task3_bc26f9e9`
+- `kas02_task3_bde0928c`
+- `kas02_task3_497dad53`
+- `kas02_task3_dadef903`
+- `kas02_task3_010d82a8`
+- `kas02_task3_27437bbb`
+- `kas02_task3_97e8fe9a`
+- `kas02_task3_58576731`
+- `kas02_task3_5b1ddb68`
+- `kas02_task3_052168a5`
+- `kas02_task3_758c49ab`
+- `kas02_task3_c74b7e86`
+- `kas02_task3_22c57423`
+- `kas02_task3_bc1ef607`
+- `kas02_task3_c1dacecb`
+- `kas02_task3_10817cda`
+- `kas02_task3_e3b5a70b`
+- `kas02_task3_ea0a8f60`
+- `kas02_task3_6a90bada`
+- `kas02_task3_537795e1`
+- `kas02_task3_71ec2030`
+- `kas02_task3_49fb9545`
+- `kas02_task3_655f44f9`
+- `kas02_task3_32ada5a4`
+- `kas02_task3_4aa795da`
+- `kas02_task3_80d1c46d`
+- `kas02_task3_1220f090`
+- `kas02_task3_e069b4ca`
+- `kas02_task3_59cc0e27`
+- `kas02_task3_b716715e`
+- `kas02_task3_0c3fe724`
+- `kas02_task3_d651b988`
+- `kas02_task3_c5d0b2f6`
+- `kas02_task3_afd52f8f`
+- `kas02_task3_694409c7`
+- `kas02_task3_6365d83a`
+- `kas02_task3_93ab1ad9`
+- `kas02_task3_07a30bd9`
+- `kas02_task3_fb0b5f02`
+- `kas02_task3_0d8e9239`
+- `kas02_task3_6a4bd7a8`
+- `kas02_task3_4c2ccd7e`
+- `kas02_task3_526d20a1`
+- `kas02_task3_e163103b`
+- `kas02_task3_7e82ebe7`
+- `kas02_task3_7646a5b8`
+- `kas02_task3_e1c881ed`
+- `kas02_task3_9866a603`
+- `kas02_task3_702413b5`
+- `kas02_task3_5cbb0bf3`
+- `kas02_task3_0b4428e7`
+- `kas02_task3_2dc56ef3`
+- `kas02_task3_c2808c5b`
+- `kas02_task3_86f10320`
