@@ -267,6 +267,70 @@
       "status": "needs_context_confirmation",
       "english": "What's up?",
       "current_russian": null
+    },
+    {
+      "id": "ivy_toy_shop_intro1_cfbc71c8",
+      "proposed_russian": "Мы также можем предложить сеанс массажа всего тела в одном из наших отдельных кабинетов.",
+      "reason": "«Private rooms» здесь означает отдельные/приватные кабинеты, а не «комнаты отдыха».",
+      "status": "proposed",
+      "english": "We can also offer a full body massage session in one of our private rooms.",
+      "current_russian": "Мы также можем предложить сеанс массажа всего тела в одной из наших комнат отдыха."
+    },
+    {
+      "id": "ivy_toy_shop_intro1_c4b14834",
+      "proposed_russian": "Наша массажистка использует различные натуральные методики расслабления, которые наверняка придутся тебе по вкусу.",
+      "reason": "Текущая конструкция «техники естественного расслабления тела» звучит неестественно. Предложен более гладкий вариант; оттенок «satisfy your needs» стоит сверить с тоном сцены.",
+      "status": "needs_context_confirmation",
+      "english": "Our masseuse uses a variety of natural body relaxation techniques that will surely satisfy your needs.",
+      "current_russian": "Наша массажистка использует различные техники естественного расслабления тела, которые наверняка удовлетворят твои потребности."
+    },
+    {
+      "id": "kas01_intro_960c0702",
+      "proposed_russian": "Ну и ловко ты придумал.",
+      "reason": "«Очень гладко» — буквальная калька с английского Very smooth; в ответ на попытку флирта естественнее передать иронию.",
+      "status": "proposed",
+      "english": "Very smooth.",
+      "current_russian": "Очень гладко."
+    },
+    {
+      "id": "kas01_intro_8c2598cc",
+      "proposed_russian": "Думаю, [saga.cast.judith], наверное, возится в подсобке...",
+      "reason": "«Puttering around» в этом бытовом контексте естественнее передать как «возится», а не «копошится»; это стилистическое улучшение.",
+      "status": "proposed",
+      "english": "{i}*Ahem*{/i} I think [saga.cast.judith] is probably puttering around in the back...",
+      "current_russian": "{i}*Кхм*{/i} Думаю, [saga.cast.judith], наверное, копошится в подсобке..."
+    },
+    {
+      "id": "kas02_broom_b584fe30",
+      "proposed_russian": "Я за тобой!",
+      "reason": "«Следую за тобой» звучит несколько книжно для короткой разговорной реплики Right behind you!; вариант «Я за тобой!» естественнее.",
+      "status": "proposed",
+      "english": "Right behind you!",
+      "current_russian": "Следую за тобой."
+    },
+    {
+      "id": "kas03_shop_d9a1f753",
+      "proposed_russian": "Эй, [saga.cast.kassy]?",
+      "reason": "В оригинале обращение оформлено вопросом; текущий перевод меняет его на приветствие с восклицанием. Выбор между «Эй» и «Привет» зависит от ситуации.",
+      "status": "needs_context_confirmation",
+      "english": "Hey, [saga.cast.kassy]?",
+      "current_russian": "Привет [saga.cast.kassy]!"
+    },
+    {
+      "id": "kas04_shop3_stall1a_de808e3c",
+      "proposed_russian": "Ладно, как хочешь.",
+      "reason": "Fine. Whatever передаёт раздражённое/пренебрежительное согласие; «Хорошо, как скажешь» звучит заметно мягче.",
+      "status": "proposed",
+      "english": "Fine. Whatever.",
+      "current_russian": "Хорошо, как скажешь."
+    },
+    {
+      "id": "kas05_stock_65e820b1",
+      "proposed_russian": "Это...",
+      "reason": "В исходнике «Is that-» нет ругательства. Текущее «чо, бл-» добавляет отсутствующую грубость и меняет начало фразы; точное продолжение зависит от следующей реплики.",
+      "status": "needs_context_confirmation",
+      "english": "Is that-",
+      "current_russian": "чо, бл-"
     }
   ]
 }
