@@ -8,9 +8,9 @@
 
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
-- Sequential records inspected: **1440/1683** (source positions 1–1440).
-- Newly audited records counted: **1415/1683** (previously spot-discussed records excluded).
-- Remaining records not yet sequentially inspected: **243** (positions 1441–1683).
+- Sequential records inspected: **1520/1683** (source positions 1–1520).
+- Newly audited records counted: **1494/1683** (previously spot-discussed records excluded).
+- Remaining records not yet sequentially inspected: **163** (positions 1521–1683).
 - Source JSON remains read-only. No corrections have been applied to the source.
 
 ## Review rules
@@ -2323,3 +2323,93 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - kas04_rowan1_1f644b21
 - kas04_rowan1_11280c62
 - kas04_rowan1_9d00c617
+
+
+## Sequential QA — batch 13 (source positions 1441–1520)
+- Source records inspected in order: **80**.
+- Previously spot-discussed IDs excluded from the new-audit count: **1** (kas04_rowan1_a7b9ffc9).
+- Newly audited records: **79**.
+- New QA entries added: **2** proposals; none applied to source JSON.
+- Findings: two untranslated English words remain inside Russian lines; masculine agreement is wrong for Zana in two lines.
+- The source JSON was not modified.
+
+### Batch 13 — newly audited IDs (source positions 1441–1520)
+- kas04_rowan1_af79e8f9
+- kas04_rowan1_3c6b0486
+- kas04_rowan1_fd131519
+- kas04_rowan1_734082e2
+- kas04_rowan1_1ef4b9de
+- kas04_rowan1_4b7a7352
+- kas04_rowan1_35c26de7
+- kas04_rowan1_6ee4b5cc
+- kas04_rowan1_336dbd02
+- kas04_rowan1_88e0dd92
+- kas04_rowan1_ce105f06
+- kas04_rowan1_d9a5c28c
+- kas04_rowan1_e62ad962
+- kas04_rowan1_22599408
+- kas04_rowan1_f15e7576
+- kas04_rowan1_b9ae77bd
+- kas04_rowan1_f6d70095
+- kas04_rowan1_9771ff2f
+- kas04_rowan1_576cd27d
+- kas04_rowan1_5726de4c
+- kas04_rowan1_4b24ffd3
+- kas04_rowan1_4f85a5ab
+- kas04_rowan1_rails_b00588b6
+- kas04_rowan1_rails_2e73e1ce
+- kas04_rowan2_efdce7b6
+- kas04_rowan2_lily_efcb6ab9
+- kas04_rowan2_lily_c5c96615
+- kas04_rowan2_lily_b29b8d4e
+- kas04_rowan2_lily_f8f2ae40
+- kas04_rowan2_lily_f01eeb4c
+- kas04_rowan2_lily_195cbc19
+- kas04_rowan2_lily_6d30a9a0
+- kas04_rowan2_lily_c2f6cbad
+- kas04_rowan2_lily_f5b90386
+- kas04_rowan2_lily_d670c821
+- kas04_rowan2_rails_513108ff
+- kas01_intro_wip_e888f80f
+- kas01_intro_wip_4121dcb1
+- kas01_intro_wip_04a8ada6
+- kas01_intro_wip_6c171ec7
+- kas04_shop4_quick_b022e7dc
+- kas04_shop4_quick_2954e0b9
+- kas04_shop4_quick_64f9e48c
+- kas04_shop4_quick_11dda43e
+- kas04_shop4_quick_d0dd8217
+- kas04_shop4_quick_1caa38dc
+- kas04_shop4_quick_c34caf35
+- kas04_shop4_quick_20174598
+- kas04_shop4_quick_86e530c8
+- kas04_shop4_quick_095237b7
+- kas04_shop4_quick_17010f5d
+- kas04_shop4_quick_447b9388
+- kas04_shop4_quick_f6dfdead
+- kas04_shop4_quick_b9a5687c
+- kas04_shop4_quick_c8160a81
+- kas05_setup_kassy1a_69ffe956
+- kas05_setup_kassy1a_b74e87f1
+- kas05_setup_kassy1a_58cd1cf3
+- kas05_setup_kassy1a_c840fc44
+- kas05_setup_kassy1a_a85b6e1c
+- kas05_setup_kassy1a_c91e3acc
+- kas05_setup_kassy1a_89adafee
+- kas05_setup_kassy1a_8093c61a
+- kas05_setup_kassy1b_72a80006
+- kas05_setup_kassy1b_a39ae9ff
+- kas05_setup_kassy1b_e6371353
+- kas05_setup_kassy1b_3f45d7d6
+- kas05_setup_kassy1b_68b658a2
+- kas05_setup_kassy1b_13e637c4
+- kas05_setup_kassy2_76096f60
+- kas05_setup_kassy2_63702c89
+- kas05_setup_kassy2_4f893bdf
+- kas05_setup_kassy2_f9f28c75
+- kas05_setup_kassy2_c7e1c942
+- kas05_setup_kassy2_e1084edf
+- kas05_setup_trap_77815007
+- kas05_setup_trap_9c59ba88
+- kas05_setup_trap_95f3564c
+- kas05_setup_trap_ae51ab8f
