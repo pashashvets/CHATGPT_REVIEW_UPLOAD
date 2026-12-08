@@ -67,10 +67,10 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - `kas05_stock_64fe6105`
 
 ## Next actions
-1. Resume from the beginning of the source JSON and review in ordered batches (target: 100–150 records per batch).
-2. Keep an explicit list of every ID completed in each batch; only then increment the fully reviewed count.
-3. Revisit the earlier spot-discussed records when their sequential batches are reached, so they receive the same standard of review.
-4. At the end, report confirmed corrections, unresolved questions, and the final audited count.
+- The sequential pass over source positions **1–1683** is complete for all records not in the previously spot-discussed list.
+- **37 previously spot-discussed records** remain deliberately outside the sequential audit, as instructed. Do not re-review them unless the user explicitly asks to reconcile or audit those earlier discussions.
+- Review suggestions remain proposals only. Do not apply them to `CHATGPT_REVIEW_ALL.json` or game `.rpy` files without explicit authorization.
+- If the user requests another QA pass, first fetch the latest repository versions and continue from this verified state.
 
 ## Sequential QA — batch 1 (source positions 1–120)
 - Source records inspected: **120**.
