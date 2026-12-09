@@ -8,7 +8,7 @@
       "id": "kas02_shop_0d07a305",
       "proposed_russian": "Уф, ладно.",
       "reason": "«Зашибись» передаёт скорее одобрение/восторг, а не раздражённое уступчивое «Ugh, fine».",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -16,7 +16,7 @@
       "id": "kas02_kassy_cbe7ae72",
       "proposed_russian": "Д-думаю, да.",
       "reason": "Точнее передаёт неуверенное «Y-yeah, I think so»; текущая версия «всё нормально» меняет смысл.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -24,7 +24,7 @@
       "id": "kas04_kassy1_e1c67359",
       "proposed_russian": "Д-думаю, да.",
       "reason": "Точнее передаёт неуверенное «Y-yeah, I think so»; текущая версия «всё нормально» меняет смысл.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -32,7 +32,7 @@
       "id": "kas02_judith_adccf83f",
       "proposed_russian": "[saga.cast.kassy] попросила меня позвать тебя кое на что.",
       "reason": "В переводе, по предыдущей проверке, использован мужской род для Kassy. Kassy — женщина; подобрать точную форму после повторного чтения всей реплики.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": null,
       "current_russian": null
     },
@@ -40,7 +40,7 @@
       "id": "kas02_judith_4c60ca6f",
       "proposed_russian": "видела",
       "reason": "Убрать редакторскую форму «видел(-а)»; speaker — женщина.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -48,7 +48,7 @@
       "id": "kas02_kassy_398722e8",
       "proposed_russian": "В прошлый раз мне понадобилось три душа, чтобы смыть краску!",
       "reason": "Внутри Ren’Py-тега осталось английское слово last; заменить на «прошлый» с учётом полного контекста и согласования.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": null,
       "current_russian": null
     },
@@ -56,7 +56,7 @@
       "id": "kas02_kassy_9b185bd7",
       "proposed_russian": "Тогда говори «доска духов».",
       "reason": "Сохранить термин, который уже употреблён в диалоге; реплика связана с отказом называть предмет Ouija board.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -64,7 +64,7 @@
       "id": "kas02_kassy_0d3a9e2a",
       "proposed_russian": "указку",
       "reason": "Для planchette использовать единый термин «указка»; ранее в том же диалоге он уже встречался.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -72,7 +72,7 @@
       "id": "kas02_task1_80926489",
       "proposed_russian": "[saga.cast.lily] ненавидит это.",
       "reason": "Добавить пробел после плейсхолдера [saga.cast.lily], если он отсутствует в текущей строке.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -80,7 +80,7 @@
       "id": "kas03_shop_a1c7bb85",
       "proposed_russian": "Я этим раньше не занималась.",
       "reason": "Speaker — Kassy, женщина. Избежать мужской формы в варианте «Я в этом новичок»; предложенная формулировка естественна и сохраняет смысл.",
-      "status": "approved",
+      "status": "proposed",
       "english": "I'm new at this.",
       "current_russian": null
     },
@@ -88,7 +88,7 @@
       "id": "kas03_shop_merge_777569ca",
       "proposed_russian": "( Чёрт... сначала в [saga.cast.lily] вселяется призрак... )",
       "reason": "Исправить неверное управление/смысл в описании одержимости; проверить, как фраза встроена в полное предложение.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -104,7 +104,7 @@
       "id": "kas04_counter_53c7696d",
       "proposed_russian": "мелкие ублюдки",
       "reason": "Более естественный порядок слов для обращения you tiny bastards.",
-      "status": "approved",
+      "status": "proposed",
       "english": "you tiny bastards",
       "current_russian": null
     },
@@ -112,7 +112,7 @@
       "id": "kas04_stall1_judith1_c8b530f7",
       "proposed_russian": "шмотки, которые раздобыл [saga.cast.zana]",
       "reason": "Zana — мужчина; сохранить мужское согласование.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -120,7 +120,7 @@
       "id": "kas04_stall1_judith1_727e49ca",
       "proposed_russian": "шмотки, которые раздобыл [saga.cast.zana]",
       "reason": "Zana — мужчина; сохранить мужское согласование.",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -128,7 +128,7 @@
       "id": "kas04_stall1_judith1_e77ffe5b",
       "proposed_russian": "Разве [saga.cast.kassy] не продаёт их здесь, в магазине?",
       "reason": "Исправить согласование: Kassy — женщина и является подлежащим.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Doesn't [Kassy] sell them here at the store?",
       "current_russian": null
     },
@@ -136,7 +136,7 @@
       "id": "kas04_stall1_stall2a_ac10f259",
       "proposed_russian": "Ты прекрасно понимаешь, что я имею в виду!",
       "reason": "Убрать неестественную конструкцию «сама прекрасно понимаешь в каком».",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -144,7 +144,7 @@
       "id": "kas04_stall1_stall2a_e12ae4a9",
       "proposed_russian": "Эй, да он отлично смотрелся в этом трико!",
       "reason": "«Трико» — существительное среднего рода; исправить согласование и сделать фразу естественнее.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Hey, he filled out that unitard!",
       "current_russian": null
     },
@@ -152,7 +152,7 @@
       "id": "kas04_lily_2e6b3892",
       "proposed_russian": "Я думала, она с тобой?",
       "reason": "Lily — женщина; исправить мужской род в реплике.",
-      "status": "approved",
+      "status": "proposed",
       "english": "I thought she was with you?",
       "current_russian": null
     },
@@ -160,7 +160,7 @@
       "id": "kas04_rowan1_4b24ffd3",
       "proposed_russian": "Я же говорил!",
       "reason": "Zana — мужчина; исправить женский род.",
-      "status": "approved",
+      "status": "proposed",
       "english": "I told you!",
       "current_russian": null
     },
@@ -168,7 +168,7 @@
       "id": "kas05_kassy2_da184c5e",
       "proposed_russian": "Ты выглядишь... п-по-другому.",
       "reason": "Более естественная конструкция, чем «выглядишь другой».",
-      "status": "approved",
+      "status": "proposed",
       "english": "You look... d-different.",
       "current_russian": null
     },
@@ -176,7 +176,7 @@
       "id": "kas05_stock_81d18d38",
       "proposed_russian": "…[saga.cast.judith], там же была надпись «НЕ ТРОГАТЬ!» — не просто так!",
       "reason": "В текущем переводе, по предыдущей проверке, реплика осталась на английском. Перевести, сохранив эмоциональный акцент.",
-      "status": "approved",
+      "status": "proposed",
       "english": "... [saga.cast.judith], there was a DO NOT TOUCH sign and everything!",
       "current_russian": null
     },
@@ -184,7 +184,7 @@
       "id": "kas05_kassy2_fbb339f4",
       "proposed_russian": "Т-ты имеешь в виду?..",
       "reason": "Точнее передаёт недосказанный вопрос «Y-you mean?»; «Т-ты серьёзно?» меняет смысл.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Y-you mean?",
       "current_russian": null
     },
@@ -192,7 +192,7 @@
       "id": "kas03_hall2_fc0d09fc",
       "proposed_russian": "Э-эй, ты что делаешь?!{nw=1.5}",
       "reason": "Исправить опечатку «Э-эи».",
-      "status": "approved",
+      "status": "proposed",
       "english": null,
       "current_russian": null
     },
@@ -200,7 +200,7 @@
       "id": "kas03_hall2_6dba530c",
       "proposed_russian": "Я имею в виду, {i}ты{/i} очень симпатичная.",
       "reason": "Курсив в оригинале выделяет you; перенести тег на соответствующее место, не меняя сам тег.",
-      "status": "approved",
+      "status": "proposed",
       "english": "I mean, {i}you{/i} are very pretty.",
       "current_russian": null
     },
@@ -256,7 +256,7 @@
       "id": "kas05_kassy2_9234fd23",
       "proposed_russian": "ИЗЛЕЙ ЭТУ ЧЁРТОВУ ЭССЕНЦИЮ В МОЮ МОКРУЮ ФАНТОМНУЮ ЗОНУ ПРЯМО СЕЙЧАС!!",
       "reason": "«Суперматрица» выглядит как смысловая ошибка для essence. «Эссенция» — предварительный вариант; проверить по терминологии игры и контексту.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "UNLOAD THAT FUCKING ESSENCE INTO MY DRIPPING WET PHANTOM ZONE RIGHT NOW!!",
       "current_russian": null
     },
@@ -408,7 +408,7 @@
       "id": "kas01_shop2_7a368d88",
       "proposed_russian": "А вдруг оно ни то ни другое?",
       "reason": "Текущий вариант «не относится к полу» звучит слишком формально и неестественно для разговорной реплики.",
-      "status": "approved",
+      "status": "proposed",
       "english": "What if it's neither?",
       "current_russian": "А что, если оно вообще не относится к полу?"
     },
@@ -416,7 +416,7 @@
       "id": "kas02_intro_kassy1_12157070",
       "proposed_russian": "Есть мир живых, в котором существуем мы...",
       "reason": "В метафизическом контексте «plane» означает отдельный мир/план бытия; «план живых» воспринимается как схема или план действий.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "There's the plane of the living, where we exist...",
       "current_russian": "Есть план живых, где существуем мы..."
     },
@@ -424,7 +424,7 @@
       "id": "kas02_intro_kassy1_ff452554",
       "proposed_russian": "...А есть мир мёртвых, где обитают духи в ожидании перерождения.",
       "reason": "Согласование с предыдущей репликой: здесь также имеется в виду мир/план бытия, а не «план мёртвых».",
-      "status": "approved",
+      "status": "proposed",
       "english": "... And then there's the plane of the dead, where spirits reside, waiting for their rebirth.",
       "current_russian": "...А есть план мертвых, где обитают духи в ожидании своего перерождения."
     },
@@ -448,7 +448,7 @@
       "id": "kas02_judith_lily1_fd79cd47",
       "proposed_russian": "Да, мне нужно только закрыть магазин и быстренько переодеться.",
       "reason": "Close up в контексте магазина — закрыть магазин/закончить работу, а не «закрыться» самому.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "Yeah, I just need to close up and change real quick.",
       "current_russian": "Да, мне нужно просто закрыться и быстренько переодеться."
     },
@@ -456,7 +456,7 @@
       "id": "kas02_judith_titomi_fa8ce933",
       "proposed_russian": "Ты не видел рыжеволосую девушку в очках с толстой оправой?",
       "reason": "«Толстые очки» по-русски скорее описывает толстые линзы; английское thick glasses обычно указывает на массивную оправу.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Have you seen a red-headed girl with thick glasses?",
       "current_russian": "Ты не видел рыжеволосую девушку в толстых очках?"
     },
@@ -464,7 +464,7 @@
       "id": "kas02_judith_vee_03e966e4",
       "proposed_russian": "Извини.",
       "reason": "«Сожалею» звучит чрезмерно официально и неестественно как короткое извинение в разговорном диалоге.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Sorry.",
       "current_russian": "Сожалею."
     },
@@ -480,7 +480,7 @@
       "id": "kas02_kassy_81a45969",
       "proposed_russian": "Ты же понимаешь, что теперь ты мне крупно задолжала?",
       "reason": "Owe me big time — сильно задолжать/быть обязанной; «по гроб жизни» чрезмерно усиливает реплику.",
-      "status": "approved",
+      "status": "proposed",
       "english": "You realize you owe me big time after all this?",
       "current_russian": "Ты же понимаешь, что теперь ты мне по гроб жизни обязана?"
     },
@@ -488,7 +488,7 @@
       "id": "kas02_kassy_264d21d8",
       "proposed_russian": "[saga.cast.zana], [saga.cast.judith] и я положим пальцы на уголки указки, а я задам призраку вопрос.",
       "reason": "В текущем переводе «и я положим» грамматически невозможно. Перестроено перечисление субъектов, чтобы сохранить исходный смысл.",
-      "status": "approved",
+      "status": "proposed",
       "english": "[saga.cast.zana], [saga.cast.judith], and I will place our fingers on the corners of the planchette and I'll ask the ghost a question.",
       "current_russian": "[saga.cast.zana], [saga.cast.judith], и я положим пальцы на уголки указки, а я задам призраку вопрос."
     },
@@ -504,7 +504,7 @@
       "id": "kas02_kassy_0715c05f",
       "proposed_russian": "Куда подевалась указка?",
       "reason": "Здесь planchette — подвижная указка спиритической доски; «указатель» менее точен и нарушает выбранную терминологию.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Where did the planchette go?",
       "current_russian": "Куда подевался указатель?"
     },
@@ -536,7 +536,7 @@
       "id": "kas02_task2_508a4cd8",
       "proposed_russian": "Ты не почувствовала, что твои границы нарушили?",
       "reason": "Контекст: призрак прикасался к Касси без её согласия; речь о нарушении личных/телесных границ, а не об изнасиловании.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "You didn't feel violated?",
       "current_russian": "Ты не почувствовала себя изнасилованной?"
     },
@@ -544,7 +544,7 @@
       "id": "kas02_task3_bc26f9e9",
       "proposed_russian": "Не говоря уже о вопящих покупателях и слизи.",
       "reason": "В текущей фразе нарушено управление: после «не говоря уже о» требуется родительный падеж; «этой слизи» в исходном варианте стоит в неверной форме.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Then there's the screaming customers and the slime.",
       "current_russian": "Не говоря уже о вопящих покупателях и этой слизи."
     },
@@ -560,7 +560,7 @@
       "id": "kas02_task3_c6319f10",
       "proposed_russian": "Можно я позвоню тебе, когда во всём разберусь?",
       "reason": "Форма «I can call you...?» здесь запрашивает разрешение/согласие; «Я позвоню» превращает вопрос в утверждение.",
-      "status": "approved",
+      "status": "proposed",
       "english": "I can call you when I figure it out?",
       "current_russian": "Я позвоню тебе, как только что-нибудь придумаю?"
     },
@@ -568,7 +568,7 @@
       "id": "kas03_hall1_5262191f",
       "proposed_russian": "Остров, охваченный всё большей паникой.",
       "reason": "Это продолжение метафоры «один человек был островом»; «всё более паническому острову» не согласовано с предыдущей фразой и звучит как отдельный дательный оборот.",
-      "status": "approved",
+      "status": "proposed",
       "english": "An increasingly frantic island.",
       "current_russian": "Всё более паническому острову."
     },
@@ -576,7 +576,7 @@
       "id": "kas03_hall1_66f6bc32",
       "proposed_russian": "Да уж, {i}действительно{/i} всё очень плохо!",
       "reason": "Курсивом в оригинале выделено усилительное really; «на самом деле» здесь звучит как противопоставление, а не эмоциональное усиление.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Yeah, it's {i}really{/i} not good!",
       "current_russian": "Да уж, {i}на самом деле{/i} всё очень плохо!"
     },
@@ -584,7 +584,7 @@
       "id": "kas03_shop_42fbec13",
       "proposed_russian": "Значит, я не отправлюсь на кожаной лодке в город тунца?",
       "reason": "Это грубая сексуальная игра слов (skinboat / tuna town); буквальное «в плавание ... в город тунца» звучит неестественно. Предложен более компактный буквальный каркас, но каламбур требует проверки контекста.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "So I'm not gonna take the skinboat to tuna town?",
       "current_russian": "Значит, я не отправлюсь в плавание на кожаной лодке в город тунца?"
     },
@@ -592,7 +592,7 @@
       "id": "kas03_shop_1293753e",
       "proposed_russian": "Когда я с тобой закончу, ты станешь призраком с анальной пробкой в заднице!",
       "reason": "Пользователь предложил более естественную разговорную формулировку; согласована с нормализацией пунктуации.",
-      "status": "approved",
+      "status": "proposed",
       "english": "You're gonna end up haunting a buttplug by the time I'm finished with you!",
       "current_russian": "Ты в конце концов будешь преследовать в качестве призрака анальную пробку, когда я с тобой закончу!"
     },
@@ -600,7 +600,7 @@
       "id": "kas03_shop_ce2addd6",
       "proposed_russian": "Она поцеловала меня, чувак... Типа, {i}по-настоящему{/i} поцеловала...",
       "reason": "Really здесь усиливает сам факт/страстность поцелуя; «на самом деле» менее естественно и меняет оттенок.",
-      "status": "approved",
+      "status": "proposed",
       "english": "She kissed me, man... Like, she {i}really{/i} kissed me...",
       "current_russian": "Она поцеловала меня, чувак... Типа, {i}на самом деле{/i} поцеловала..."
     },
@@ -608,7 +608,7 @@
       "id": "kas04_shop1_e4eaedb7",
       "proposed_russian": "В меня вселились, а потом ещё и унизили!",
       "reason": "Утверждено пользователем после проверки контекста: Lily говорит о том, что пережила одержимость и унижение.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "Possessed and humiliated!",
       "current_russian": "Одержимость и унижение!"
     },
@@ -616,7 +616,7 @@
       "id": "kas04_shop1_fd2b9b71",
       "proposed_russian": "Ты же сказала взять по одному для каждой из нас.",
       "reason": "Zana обращается к Lily (женщине); в переводе использована мужская форма «сказал».",
-      "status": "approved",
+      "status": "proposed",
       "english": "You said to get one for each of us.",
       "current_russian": "Ты же сказал взять по одному для каждого из нас."
     },
@@ -624,7 +624,7 @@
       "id": "kas04_shop1_5ef44ee2",
       "proposed_russian": "Кто, блин, такая [saga.cast.judith]?",
       "reason": "Нужны запятые при вводном ругательном междометии «блин»; текущая пунктуация выглядит небрежно.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Who the hell is [saga.cast.judith]?",
       "current_russian": "Кто блин такая [saga.cast.judith]?"
     },
@@ -632,7 +632,7 @@
       "id": "kas04_shop3_fb475689",
       "proposed_russian": "Ты подняла рольставни в Cosmic Cumics? Приём.",
       "reason": "Shutters у входа в магазин — скорее рольставни/защитные жалюзи, а не ставни в бытовом смысле.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Did you open the shutters for Cosmic Cumics? Over.",
       "current_russian": "Ты открыла ставни в Cosmic Cumics? Приём."
     },
@@ -640,7 +640,7 @@
       "id": "kas04_shop3_box_82a9d0ab",
       "proposed_russian": "Вся техника, какая только есть, у нас имеется.",
       "reason": "Текущая конструкция «Всякая техника, какая есть — всё у нас есть» перегружена и грамматически неуклюжа.",
-      "status": "approved",
+      "status": "proposed",
       "english": "( All the gadgetry there is, we have. )",
       "current_russian": "( Всякая техника, какая есть — всё у нас есть. )"
     },
@@ -648,7 +648,7 @@
       "id": "kas04_shop2_f0607773",
       "proposed_russian": "Не твоё тело использовали против твоей воли.",
       "reason": "Контекст сцены: призрак поцеловал Анона, используя тело Лили. Лили подчёркивает, что её тело использовали без её согласия; речь о нарушении телесных границ, а не об изнасиловании.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "You aren't the one who was violated.",
       "current_russian": "Тебя-то никто не насиловал."
     },
@@ -656,7 +656,7 @@
       "id": "kas04_kassy1_f60114d0",
       "proposed_russian": "Держи, помоги мне с этим.",
       "reason": "Утверждена нейтральная формулировка: не уточняем, что именно обозначено словом pack, поскольку контекст не позволяет надёжно определить предмет.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "Here, give me a hand with this pack.",
       "current_russian": "Держи, помоги мне с этим свертком."
     },
@@ -664,7 +664,7 @@
       "id": "kas04_kassy1_75808713",
       "proposed_russian": "...Я думал, она шла прямо за мной.",
       "reason": "В исходнике говорится о движении следом; «она прямо за мной» без глагола звучит обрывочно и может означать только положение в пространстве.",
-      "status": "approved",
+      "status": "proposed",
       "english": "... I thought she was right behind me.",
       "current_russian": "...Я думал, она прямо за мной."
     },
@@ -672,7 +672,7 @@
       "id": "kas02_task2_19d951d4",
       "proposed_russian": "... И очень, очень приятно.",
       "reason": "В этой последовательности речь идёт об ощущениях от призрачного контакта; «очень, очень здорово» звучит как общая оценка и хуже передаёт физическое удовольствие.",
-      "status": "approved",
+      "status": "proposed",
       "english": "... And really, really good.",
       "current_russian": "...И очень, очень здорово."
     },
@@ -680,7 +680,7 @@
       "id": "kas02_task2_6b419de5",
       "proposed_russian": "Зато она знает толк в массаже шеи!",
       "reason": "«Work the nape of the neck» в данном контексте — хорошо массировать заднюю часть шеи. «Массаж затылка» звучит анатомически и стилистически неестественно.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "What do you want me to say, she knew how to work the nape of the neck!",
       "current_russian": "И что ты хочешь этим сказать? Зато она знает толк в массаже затылка!"
     },
@@ -688,7 +688,7 @@
       "id": "kas02_task3_b716715e",
       "proposed_russian": "Хех, приятно, да?",
       "reason": "«A pleasure» здесь употреблено как разговорное «приятно/удовольствие». «Удовольствие» без сказуемого звучит неестественно в коротком поддразнивании.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Heh, a pleasure, huh?",
       "current_russian": "Хех, удовольствие, да?"
     },
@@ -696,7 +696,7 @@
       "id": "kas02_task3_e163103b",
       "proposed_russian": "... [saga.cast.judith] многого добилась благодаря тебе...",
       "reason": "ID исправлен по исходному CHATGPT_REVIEW_ALL.json. Come a long way здесь означает, что Judith многого добилась благодаря Kassy; буквальная калька заменена естественной формулировкой.",
-      "status": "approved",
+      "status": "proposed",
       "english": "... [saga.cast.judith] has really come a long way thanks to you...",
       "current_russian": "...[saga.cast.judith] прошла такой большой путь благодаря тебе..."
     },
@@ -704,7 +704,7 @@
       "id": "kas02_task3_e1c881ed",
       "proposed_russian": "...И моя мама от тебя в восторге...",
       "reason": "ID исправлен по исходному CHATGPT_REVIEW_ALL.json. Текущий перевод оставлен без изменений: речь о Debbie, и по согласованному правилу её обозначаем как «мама», а не «хозяйка дома».",
-      "status": "approved",
+      "status": "proposed",
       "english": "... And my landlady really likes you...",
       "current_russian": "...И моя мама от тебя в восторге..."
     },
@@ -712,7 +712,7 @@
       "id": "kas04_kassy2_rails_03fd08ee",
       "proposed_russian": "( ... Мне стоит держаться рядом с [saga.cast.kassy]. )",
       "reason": "По-русски «держаться [кого-то]» без предлога здесь некорректно; смысл — не разделяться с Kassy/оставаться рядом.",
-      "status": "approved",
+      "status": "proposed",
       "english": "( ... I should stick with [saga.cast.kassy]. )",
       "current_russian": "( ... Мне стоит держаться [saga.cast.kassy]. )"
     },
@@ -720,7 +720,7 @@
       "id": "kas04_rowan1_9d00c617",
       "proposed_russian": "Что ж, призрак вывел это на совершенно новый и пугающий уровень.",
       "reason": "«Возвёл его в ... абсолют» — неестественная калька; английское выражение означает вывести явление на новый уровень.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Well, the ghost had taken it to an entirely new and terrifying level.",
       "current_russian": "Что ж, призрак возвёл его в совершенно новый, пугающий абсолют."
     },
@@ -728,7 +728,7 @@
       "id": "kas04_rowan2_efdce7b6",
       "proposed_russian": "( Так, с [saga.cast.judith] всё улажено, а [saga.cast.kassy] присмотрит за ней сегодня вечером. )",
       "reason": "Squared away означает, что с Judith всё устроено/обеспечено; «разобрались» может звучать так, будто её проблему решили или от неё избавились.",
-      "status": "approved",
+      "status": "proposed",
       "english": "( Alright, we got [saga.cast.judith] squared away and [saga.cast.kassy] is looking after her tonight. )",
       "current_russian": "( Так, с [saga.cast.judith] мы разобрались, а [saga.cast.kassy] присмотрит за ней сегодня вечером. )"
     },
@@ -736,7 +736,7 @@
       "id": "kas05_vent1_8dff72fa",
       "proposed_russian": "( Ух, оттуда всегда так что-то сочилось? )",
       "reason": "В текущем переводе появилась лишняя самопоправка и грамматически сломанная конструкция «сочиться всё капало...». В оригинале простой вопрос о том, всегда ли оттуда сочится вещество.",
-      "status": "approved",
+      "status": "proposed",
       "english": "( Uhh, was there always stuff oozing out of there like this? )",
       "current_russian": "( Тьфу ты, оттуда всегда так сочиться всё капало... то есть, всегда так сочилось? )"
     },
@@ -744,7 +744,7 @@
       "id": "kas05_kassy2_b43d697c",
       "proposed_russian": "Очень надеюсь, что это не какой-то подвох.",
       "reason": "Trick в этой ситуации означает обман/ловушку, а не шутку; «не шутка» меняет смысл реплики.",
-      "status": "approved",
+      "status": "proposed",
       "english": "I really hope this isn't a trick.",
       "current_russian": "Очень надеюсь, что это не шутка."
     },
@@ -752,7 +752,7 @@
       "id": "kas05_kassy2_1297419b",
       "proposed_russian": "Глубже его!",
       "reason": "Проверен сексуальный контекст; по прямому указанию пользователя сохраняем перевод Gemini без изменений.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "Drive it deeper!",
       "current_russian": "Глубже его!"
     },
@@ -760,7 +760,7 @@
       "id": "kas05_kassy2_15dfd201",
       "proposed_russian": "Трахай меня изо всех сил!!",
       "reason": "Проверен сексуальный контекст; по прямому указанию пользователя сохраняем перевод Gemini без изменений.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "Pound me to pieces!!",
       "current_russian": "Трахай меня изо всех сил!!"
     },
@@ -768,7 +768,7 @@
       "id": "kas05_kassy2_408dac79",
       "proposed_russian": "Залей меня!",
       "reason": "Проверен сексуальный контекст; по прямому указанию пользователя сохраняем перевод Gemini без изменений.",
-      "status": "approved",
+      "status": "needs_context_confirmation",
       "english": "Blast me!",
       "current_russian": "Залей меня!"
     },
@@ -776,7 +776,7 @@
       "id": "kas05_kassy2_de5cf5b7",
       "proposed_russian": "...столько не кончала...",
       "reason": "В связке с предыдущей и следующей репликами получается «Я никогда... столько не кончала... за всю свою жизнь!»; текущая форма «Столько кончала» не передаёт отрицательно-сравнительную конструкцию.",
-      "status": "approved",
+      "status": "proposed",
       "english": "... Cum so much...",
       "current_russian": "...Столько кончала..."
     },
@@ -784,7 +784,7 @@
       "id": "kas05_kassy2_10e3f149",
       "proposed_russian": "И не говори, сестрёнка!",
       "reason": "You're tellin' me, sister! — идиома согласия «ещё бы/и не говори»; «сеструха» добавляет оттенок грубости, которого не требует sister.",
-      "status": "approved",
+      "status": "proposed",
       "english": "You're tellin' me, sister!",
       "current_russian": "И не говори, сеструха!"
     },
@@ -792,7 +792,7 @@
       "id": "kas02_task3_a69b4b93",
       "proposed_russian": "Ну, конечно...",
       "reason": "«I mean» здесь — запинка/слово-паразит перед неловким согласием, а не «в смысле». «В смысле, определённо» звучит как переспрос или уточнение и неестественно.",
-      "status": "approved",
+      "status": "proposed",
       "english": "I mean, definitely...",
       "current_russian": "В смысле, определенно..."
     },
@@ -800,7 +800,7 @@
       "id": "kas03_hall1_a9f9ff83",
       "proposed_russian": "Среди толпы людей, бегущих из кинотеатра, один мужчина стоял особняком.",
       "reason": "«Был подобен острову» — буквальная калька английской метафоры «one man was an island» и звучит тяжеловесно. Предлагается более естественно передать его изолированность; нужно сохранить связь со следующей строкой про «остров».",
-      "status": "approved",
+      "status": "proposed",
       "english": "Amongst the throng of people fleeing the cinema, one man was an island.",
       "current_russian": "Среди толпы людей, бегущих из кинотеатра, один человек был подобен острову."
     },
@@ -808,7 +808,7 @@
       "id": "kas03_hall2_55ab3bf1",
       "proposed_russian": "... {i}*Кхм*{/i} Как тебя зовут?",
       "reason": "Текущий перевод корректен: *Ahem* уже переведено как *Кхм*. Исправление не требуется; оставляем без изменений.",
-      "status": "approved",
+      "status": "proposed",
       "english": "... {i}*Ahem*{/i} What's your name?",
       "current_russian": "... {i}*Кхм*{/i} Как тебя зовут?"
     },
@@ -816,7 +816,7 @@
       "id": "kas03_hall2_64b167cf",
       "proposed_russian": "... {i}*Кхм*{/i} Ты ведь [saga.cast.anon], верно?",
       "reason": "Текущий перевод корректен: *Ahem* уже переведено как *Кхм*. Исправление не требуется; оставляем без изменений.",
-      "status": "approved",
+      "status": "proposed",
       "english": "... {i}*Ahem*{/i} You're [saga.cast.anon], right?",
       "current_russian": "... {i}*Кхм*{/i} Ты ведь [saga.cast.anon], верно?"
     },
@@ -832,7 +832,7 @@
       "id": "kas03_hall2_a0e8d7bd",
       "proposed_russian": "Постарайся в будущем держаться обеими ногами на земле, ладно?",
       "reason": "«Keep both feet on the ground» одновременно обычный совет и буквальная шутка после того, как Rowan парила. «Не теряй почву под ногами» сохраняет идиому, но теряет буквальный каламбур с обеими ногами.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Just try and keep both feet on the ground in future, huh?",
       "current_russian": "Смотри в будущем не теряй почву под ногами, ладно?"
     },
@@ -840,7 +840,7 @@
       "id": "kas03_shop_aafa6062",
       "proposed_russian": "Эй, [saga.cast.lily]... почему какая-то девушка возле моего кинотеатра жалуется, что ты пристаёшь к её парню?",
       "reason": "Zana обращается к Lily. В русском переводе «ты приставал» стоит мужской род, хотя Lily — женщина. Английское «molesting» относится к Lily, а не к Zana.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Hey, [saga.cast.lily]... why is there a girl outside my theater complaining about you molesting her boyfriend?",
       "current_russian": "Эй, [saga.cast.lily]... почему возле моего театра какая-то девчонка жалуется, что ты приставал к ее парню?"
     },
@@ -856,7 +856,7 @@
       "id": "kas03_shop_03bdbf06",
       "proposed_russian": "Да ладно, с твоими косплеями ты уже должна привыкнуть к коже другого цвета.",
       "reason": "«Having different color skin» здесь означает окрашенную/изменённую кожу для косплея. «Коже разного цвета» звучит неестественно; «к коже другого цвета» точнее и плавнее.",
-      "status": "approved",
+      "status": "proposed",
       "english": "C'mon, with all the cosplaying, you should be used to having different color skin by now.",
       "current_russian": "Да ладно, учитывая все твои косплеи, ты уже должна привыкнуть к коже разного цвета."
     },
@@ -864,7 +864,7 @@
       "id": "kas04_intro_a27a67f3",
       "proposed_russian": "Появились кое-какие новости.",
       "reason": "«There've been some developments» — появились новые обстоятельства/сдвиги в деле о призраке. «Кое-что произошло» звучит как отдельное событие и теряет оттенок развития ситуации.",
-      "status": "approved",
+      "status": "proposed",
       "english": "There's been some developments.",
       "current_russian": "Кое-что произошло."
     },
@@ -872,7 +872,7 @@
       "id": "kas04_shop1_79d0a66c",
       "proposed_russian": "Надеюсь, они того стоят...",
       "reason": "«They had better be» — Зана надеется, что покупки оправдают цену, поскольку он потратил все сбережения. «Ещё бы, блин...» передаёт раздражение, но теряет смысл «пусть уж они будут хорошими/стоят своих денег».",
-      "status": "approved",
+      "status": "proposed",
       "english": "Yeah, they had better be...",
       "current_russian": "Еще бы, блин..."
     },
@@ -880,7 +880,7 @@
       "id": "kas04_shop1_f2b8548a",
       "proposed_russian": "Да, четыре протонных ранца с нейтронными жезлами и одна {i}очень{/i} дорогая мюонная ловушка.",
       "reason": "«Neutrona wands» — фантастическое оборудование из отсылки к охоте за привидениями; «нейтронные палки» звучит слишком бытово и комично не по замыслу. «Жезлы» лучше подходит к специализированному устройству. Ren’Py-выделение сохранено.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Yeah, four proton packs fixed with neutrona wands and one {i}very{/i} expensive muon trap.",
       "current_russian": "Да, четыре протонных ранца с нейтронными палками и {i}очень{/i} дорогая мюонная ловушка."
     },
@@ -888,7 +888,7 @@
       "id": "kas04_stall1_judith1_7193ca4a",
       "proposed_russian": "Ну, я здесь ради [saga.cast.kassy].",
       "reason": "«You know, for [Kassy]» — обрывистое пояснение, что Judith пришла ради/по делу Кэсси. «Знаешь, для Кэсси» звучит как калька и неестественно в ответ на «Что ты тут делаешь?».",
-      "status": "approved",
+      "status": "proposed",
       "english": "You know, for [saga.cast.kassy].",
       "current_russian": "Знаешь, для [saga.cast.kassy]."
     },
@@ -896,7 +896,7 @@
       "id": "kas04_stall1_judith1_3fbe2654",
       "proposed_russian": "Заканчивай тут, а потом возьми бюстгальтер в отделе нижнего белья.",
       "reason": "«Go grab one from the bra section» — взять бюстгальтер в соответствующем отделе, а не «дуй ... за покупкой»: последняя формулировка добавляет факт покупки, которого в оригинале нет.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Finish up what you're doing here and then go grab one from the bra section.",
       "current_russian": "Заканчивай здесь и дуй в секцию бюстгальтеров за покупкой."
     },
@@ -904,7 +904,7 @@
       "id": "kas04_stall1_stall2a_058f2ffa",
       "proposed_russian": "...Он же не виноват, что призрак поцеловал его, воспользовавшись твоим телом.",
       "reason": "«Using your body» — «воспользовавшись твоим телом» звучит естественнее, чем инструментальное «твоим телом» в текущей фразе, и яснее подчёркивает, что призрак управлял Lily.",
-      "status": "approved",
+      "status": "proposed",
       "english": "... It's not his fault the ghost kissed him using your body.",
       "current_russian": "...Он же не виноват, что призрак поцеловал его твоим телом."
     },
@@ -912,7 +912,7 @@
       "id": "kas04_stall1_stall2a_21bdad44",
       "proposed_russian": "Ну, в первый раз мы поцеловались на спор...",
       "reason": "«Was on a dare» означает, что поцелуй произошёл на спор/по чьему-то вызову, а не что они сами «поспорили». Предлагается естественная формулировка с сохранением смысла.",
-      "status": "approved",
+      "status": "proposed",
       "english": "Well the first time was on a dare...",
       "current_russian": "Ну, в первый раз мы поспорили..."
     },
@@ -920,7 +920,7 @@
       "id": "kas04_stall1_stall2a_df4a6c25",
       "proposed_russian": "Это было... просто я тогда чувствовала себя паршиво из-за того, что тот мудак с Комикона не пришёл на свидание.",
       "reason": "«Stood me up» означает неявку на свидание, а не просто «кинул». Текущий вариант теряет конкретную ситуацию, которая объясняет, почему Lily была расстроена.",
-      "status": "approved",
+      "status": "proposed",
       "english": "That was... just me feeling down about myself because that asshole from Comicon stood me up.",
       "current_russian": "Это было... просто я загонялась из-за того, что тот мудак с Комикона меня кинул."
     },
@@ -928,7 +928,7 @@
       "id": "kas04_shop2_6f698ccb",
       "proposed_russian": "Да ничего... Уверен, они вполне настоящие и уж точно не подделка.",
       "reason": "«Legit» здесь означает настоящие/подлинные, а не «легальные» в смысле законности. Шутка в том, что Anon сомневается в подлинности сомнительного оборудования с eGay.",
-      "status": "approved",
+      "status": "proposed",
       "english": "No, nothing... I'm sure they're completely legit and definitely not a scam.",
       "current_russian": "Да ничего... Уверен, они полностью легальные и уж точно не разводняк."
     },
