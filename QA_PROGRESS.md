@@ -9,7 +9,7 @@
 ## Progress snapshot
 - Structural / placeholder precheck: **1683/1683** records were reported as passing earlier automated checks; this is not a linguistic review.
 - Sequential records inspected: **1683/1683** (source positions 1–1683).
-- Newly audited records counted: **1651/1683** (previously spot-discussed records excluded).
+- Newly audited records counted: **1646/1683** (1683 source positions covered; 37 previously spot-discussed IDs excluded).
 - Remaining records not yet sequentially inspected: **0**.
 - Sequential linguistic QA pass is complete. The source JSON remains read-only; no corrections have been applied to it or to any .rpy file.
 
@@ -2594,3 +2594,11 @@ These are a memory aid for earlier selective discussion, **not** a claim that th
 - zana_cinema_lobby_intro1_313aee36
 - zana_cinema_lobby_intro2_9ce38f7b
 - zana_cinema_lobby_intro2_2b34cb4e
+
+## Reconciliation performed in automation run 2
+- Recalculated the full-range accounting from the non-overlapping coverage batches 1–8: 116 + 298 + 295 + 297 + 287 + 100 + 95 + 158 = **1646 newly audited records**.
+- The previously spot-discussed list contains **37 unique IDs**. Therefore 1683 − 37 = 1646; the earlier snapshot value **1651** was an arithmetic/reporting error and has been corrected.
+- Detailed batches 7–15 are subdivisions/refinements of the later portions already covered by the coarse batches 1–8; they are not additional coverage and must not be summed again.
+- No source records were newly re-reviewed in this reconciliation run. The recorded first-pass coverage remains positions 1–1683, with the 37 spot-discussed IDs deliberately excluded from the new audit.
+- Reconciled QA_FIXES.json statuses against the approval evidence recorded in each entry's reason: **52 approved** (explicit user approval/confirmation documented), **67 proposed**, **14 needs_context_confirmation**, **0 needs_exact_text**. No entry was newly approved by this run. All 133 entries remain suggestions/records only; none were applied to the source JSON or game files.
+- CHATGPT_REVIEW_ALL.json remains read-only. No .rpy files, translator, or Gemini were touched.
