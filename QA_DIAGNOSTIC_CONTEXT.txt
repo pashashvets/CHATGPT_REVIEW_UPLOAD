@@ -1,0 +1,883 @@
+DIAGNOSTIC REPORT: Summertime Saga QA
+Source: CHATGPT_REVIEW_ALL.json
+Game files are read-only; no changes made.
+
+================================================================================
+ID: kas01_intro_ca2c80f0
+FILE: x-plot/x-kas01.rpy
+SPEAKER: anon
+ENGLISH: Nah, I was just here in the mall and I figured, "Why not pop in to see my favorite store owner?"
+RUSSIAN: Да так, просто был в торговом центре и подумал: «Почему бы не заглянуть к владелице моего любимого магазинчика?»
+TYPE: MISSING
+1: # TODO: Translation updated at 2026-12-04T21:38:23.691261
+2: 
+3: # x-src/x-plot/x-kas01.rpy:4
+4: translate russian kas01_intro_f7f1d04a:
+5: 
+6:     # kassy "Welcome to Cupid, how can I-"
+7:     kassy "Welcome to Cupid, how can I-"
+8: 
+9: # x-src/x-plot/x-kas01.rpy:6
+---
+6:     # kassy "Welcome to Cupid, how can I-"
+7:     kassy "Welcome to Cupid, how can I-"
+8: 
+9: # x-src/x-plot/x-kas01.rpy:6
+10: translate russian kas01_intro_9ed9522e:
+11: 
+12:     # kassy @ f_happy "Oh, [saga.cast.anon]!"
+13:     kassy "Oh, [saga.cast.anon]!"
+14: 
+15: # x-src/x-plot/x-kas01.rpy:7
+---
+12:     # kassy @ f_happy "Oh, [saga.cast.anon]!"
+13:     kassy "Oh, [saga.cast.anon]!"
+14: 
+15: # x-src/x-plot/x-kas01.rpy:7
+16: translate russian kas01_intro_82309b92:
+17: 
+18:     # anon "Hello."
+19:     anon "Hello."
+20: 
+21: # x-src/x-plot/x-kas01.rpy:8
+---
+18:     # anon "Hello."
+19:     anon "Hello."
+20: 
+21: # x-src/x-plot/x-kas01.rpy:8
+22: translate russian kas01_intro_c72b00a9:
+23: 
+24:     # kassy f_curious "You looking for something in particular?"
+25:     kassy "You looking for something in particular?"
+26: 
+27: # x-src/x-plot/x-kas01.rpy:9
+---
+24:     # kassy f_curious "You looking for something in particular?"
+25:     kassy "You looking for something in particular?"
+26: 
+27: # x-src/x-plot/x-kas01.rpy:9
+28: translate russian kas01_intro_ca2c80f0:
+29: 
+30:     # anon a_side "Nah, I was just here in the mall and I figured, \"Why not pop in to see my favorite store owner?\""
+31:     anon "Nah, I was just here in the mall and I figured, \"Why not pop in to see my favorite store owner?\""
+32: 
+33: # x-src/x-plot/x-kas01.rpy:10
+---
+================================================================================
+ID: kas01_intro_eb325196
+FILE: x-plot/x-kas01.rpy
+SPEAKER: kassy
+ENGLISH: Yeah.
+RUSSIAN: Ага.
+TYPE: AMBIGUOUS
+ACTIVE MATCHES: 2
+250: translate russian kas01_intro_eb325196:
+251: 
+252:     # kassy "Yeah."
+253:     kassy "Yeah."
+254: 
+255: # x-src/x-plot/x-kas01.rpy:88
+256: translate russian kas01_intro_be3cdee1:
+---
+1810: translate russian kas01_shop2_5c453ddb:
+1811: 
+1812:     # kassy a_book e_sw "Yeah."
+1813:     kassy "Yeah."
+1814: 
+1815: # x-src/x-plot/x-kas01.rpy:731
+1816: translate russian kas01_shop2_2555a5e7:
+---
+================================================================================
+ID: kas01_stall1_f5e14022
+FILE: x-plot/x-kas01.rpy
+SPEAKER: judith
+ENGLISH: O-okay.
+RUSSIAN: Х-хорошо...
+TYPE: AMBIGUOUS
+ACTIVE MATCHES: 2
+442: translate russian kas01_stall1_f5e14022:
+443: 
+444:     # judith a_clasp e_w "O-okay."
+445:     judith "O-okay."
+446: 
+447: # x-src/x-plot/x-kas01.rpy:212
+448: translate russian kas01_stall1_792218cb:
+---
+952: translate russian kas01_stall1_c706b69b:
+953: 
+954:     # judith "O-okay."
+955:     judith "O-okay."
+956: 
+957: # x-src/x-plot/x-kas01.rpy:380
+958: translate russian kas01_stall1_68e529a6:
+---
+================================================================================
+ID: kas01_stall1_525a2040
+FILE: x-plot/x-kas01.rpy
+SPEAKER: judith
+ENGLISH: I dunno.
+RUSSIAN: Я не знаю...
+TYPE: AMBIGUOUS
+ACTIVE MATCHES: 3
+658: translate russian kas01_stall1_c720c0a8:
+659: 
+660:     # judith "I dunno..."
+661:     judith "I dunno..."
+662: 
+663: # x-src/x-plot/x-kas01.rpy:272
+664: translate russian kas01_stall1_1958d558:
+---
+742: translate russian kas01_stall1_525a2040:
+743: 
+744:     # judith "I dunno."
+745:     judith "I dunno."
+746: 
+747: # x-src/x-plot/x-kas01.rpy:293
+748: translate russian kas01_stall1_4ac042fe:
+---
+976: translate russian kas01_stall1_525a2040_1:
+977: 
+978:     # judith "I dunno."
+979:     judith "I dunno."
+980: 
+981: # x-src/x-plot/x-kas01.rpy:388
+982: translate russian kas01_stall1_a08f03ab:
+---
+================================================================================
+ID: kas01_stall1_c706b69b
+FILE: x-plot/x-kas01.rpy
+SPEAKER: judith
+ENGLISH: O-okay.
+RUSSIAN: Х-хорошо...
+TYPE: AMBIGUOUS
+ACTIVE MATCHES: 2
+442: translate russian kas01_stall1_f5e14022:
+443: 
+444:     # judith a_clasp e_w "O-okay."
+445:     judith "O-okay."
+446: 
+447: # x-src/x-plot/x-kas01.rpy:212
+448: translate russian kas01_stall1_792218cb:
+---
+952: translate russian kas01_stall1_c706b69b:
+953: 
+954:     # judith "O-okay."
+955:     judith "O-okay."
+956: 
+957: # x-src/x-plot/x-kas01.rpy:380
+958: translate russian kas01_stall1_68e529a6:
+---
+================================================================================
+ID: kas01_stall1_525a2040_1
+FILE: x-plot/x-kas01.rpy
+SPEAKER: judith
+ENGLISH: I dunno.
+RUSSIAN: Я не знаю...
+TYPE: AMBIGUOUS
+ACTIVE MATCHES: 3
+658: translate russian kas01_stall1_c720c0a8:
+659: 
+660:     # judith "I dunno..."
+661:     judith "I dunno..."
+662: 
+663: # x-src/x-plot/x-kas01.rpy:272
+664: translate russian kas01_stall1_1958d558:
+---
+742: translate russian kas01_stall1_525a2040:
+743: 
+744:     # judith "I dunno."
+745:     judith "I dunno."
+746: 
+747: # x-src/x-plot/x-kas01.rpy:293
+748: translate russian kas01_stall1_4ac042fe:
+---
+976: translate russian kas01_stall1_525a2040_1:
+977: 
+978:     # judith "I dunno."
+979:     judith "I dunno."
+980: 
+981: # x-src/x-plot/x-kas01.rpy:388
+982: translate russian kas01_stall1_a08f03ab:
+---
+================================================================================
+ID: kas02_kassy_843a764e
+FILE: x-plot/x-kas02.rpy
+SPEAKER: kassy
+ENGLISH: No, you can't call it that... we have to say "spirit board."
+RUSSIAN: Нет, так называть нельзя... нужно говорить «доска духов».
+TYPE: MISSING
+1704:     # judith "D-Don't leave me!"
+1705:     judith "D-Don't leave me!"
+1706: 
+1707: # x-src/x-plot/x-kas02.rpy:654
+1708: translate russian kas02_kassy_26bef306:
+1709: 
+1710:     # kassy "No, we don't need the tripod."
+1711:     kassy "No, we don't need the tripod."
+1712: 
+1713: # x-src/x-plot/x-kas02.rpy:655
+---
+1710:     # kassy "No, we don't need the tripod."
+1711:     kassy "No, we don't need the tripod."
+1712: 
+1713: # x-src/x-plot/x-kas02.rpy:655
+1714: translate russian kas02_kassy_7d536998:
+1715: 
+1716:     # lily a_side e_w f_grumpy "I'm using it."
+1717:     lily "I'm using it."
+1718: 
+1719: # x-src/x-plot/x-kas02.rpy:656
+---
+1716:     # lily a_side e_w f_grumpy "I'm using it."
+1717:     lily "I'm using it."
+1718: 
+1719: # x-src/x-plot/x-kas02.rpy:656
+1720: translate russian kas02_kassy_20baa1ee:
+1721: 
+1722:     # kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1723:     kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1724: 
+1725: # x-src/x-plot/x-kas02.rpy:657
+---
+1722:     # kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1723:     kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1724: 
+1725: # x-src/x-plot/x-kas02.rpy:657
+1726: translate russian kas02_kassy_37efbbb5:
+1727: 
+1728:     # lily "Eww, no!"
+1729:     lily "Eww, no!"
+1730: 
+1731: # x-src/x-plot/x-kas02.rpy:658
+---
+1728:     # lily "Eww, no!"
+1729:     lily "Eww, no!"
+1730: 
+1731: # x-src/x-plot/x-kas02.rpy:658
+1732: translate russian kas02_kassy_d7479244:
+1733: 
+1734:     # lily "You know those films always give me motion sickness."
+1735:     lily "You know those films always give me motion sickness."
+1736: 
+1737: # x-src/x-plot/x-kas02.rpy:659
+---
+================================================================================
+ID: kas02_kassy_9b185bd7
+FILE: x-plot/x-kas02.rpy
+SPEAKER: kassy
+ENGLISH: Then say "spirit board."
+RUSSIAN: Тогда скажи "доска Уиджи".
+TYPE: MISSING
+1704:     # judith "D-Don't leave me!"
+1705:     judith "D-Don't leave me!"
+1706: 
+1707: # x-src/x-plot/x-kas02.rpy:654
+1708: translate russian kas02_kassy_26bef306:
+1709: 
+1710:     # kassy "No, we don't need the tripod."
+1711:     kassy "No, we don't need the tripod."
+1712: 
+1713: # x-src/x-plot/x-kas02.rpy:655
+---
+1710:     # kassy "No, we don't need the tripod."
+1711:     kassy "No, we don't need the tripod."
+1712: 
+1713: # x-src/x-plot/x-kas02.rpy:655
+1714: translate russian kas02_kassy_7d536998:
+1715: 
+1716:     # lily a_side e_w f_grumpy "I'm using it."
+1717:     lily "I'm using it."
+1718: 
+1719: # x-src/x-plot/x-kas02.rpy:656
+---
+1716:     # lily a_side e_w f_grumpy "I'm using it."
+1717:     lily "I'm using it."
+1718: 
+1719: # x-src/x-plot/x-kas02.rpy:656
+1720: translate russian kas02_kassy_20baa1ee:
+1721: 
+1722:     # kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1723:     kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1724: 
+1725: # x-src/x-plot/x-kas02.rpy:657
+---
+1722:     # kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1723:     kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1724: 
+1725: # x-src/x-plot/x-kas02.rpy:657
+1726: translate russian kas02_kassy_37efbbb5:
+1727: 
+1728:     # lily "Eww, no!"
+1729:     lily "Eww, no!"
+1730: 
+1731: # x-src/x-plot/x-kas02.rpy:658
+---
+1728:     # lily "Eww, no!"
+1729:     lily "Eww, no!"
+1730: 
+1731: # x-src/x-plot/x-kas02.rpy:658
+1732: translate russian kas02_kassy_d7479244:
+1733: 
+1734:     # lily "You know those films always give me motion sickness."
+1735:     lily "You know those films always give me motion sickness."
+1736: 
+1737: # x-src/x-plot/x-kas02.rpy:659
+---
+================================================================================
+ID: kas02_kassy_488e7571
+FILE: x-plot/x-kas02.rpy
+SPEAKER: kassy
+ENGLISH: It says, "kinda."
+RUSSIAN: Тут написано: «типа того».
+TYPE: MISSING
+1704:     # judith "D-Don't leave me!"
+1705:     judith "D-Don't leave me!"
+1706: 
+1707: # x-src/x-plot/x-kas02.rpy:654
+1708: translate russian kas02_kassy_26bef306:
+1709: 
+1710:     # kassy "No, we don't need the tripod."
+1711:     kassy "No, we don't need the tripod."
+1712: 
+1713: # x-src/x-plot/x-kas02.rpy:655
+---
+1710:     # kassy "No, we don't need the tripod."
+1711:     kassy "No, we don't need the tripod."
+1712: 
+1713: # x-src/x-plot/x-kas02.rpy:655
+1714: translate russian kas02_kassy_7d536998:
+1715: 
+1716:     # lily a_side e_w f_grumpy "I'm using it."
+1717:     lily "I'm using it."
+1718: 
+1719: # x-src/x-plot/x-kas02.rpy:656
+---
+1716:     # lily a_side e_w f_grumpy "I'm using it."
+1717:     lily "I'm using it."
+1718: 
+1719: # x-src/x-plot/x-kas02.rpy:656
+1720: translate russian kas02_kassy_20baa1ee:
+1721: 
+1722:     # kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1723:     kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1724: 
+1725: # x-src/x-plot/x-kas02.rpy:657
+---
+1722:     # kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1723:     kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1724: 
+1725: # x-src/x-plot/x-kas02.rpy:657
+1726: translate russian kas02_kassy_37efbbb5:
+1727: 
+1728:     # lily "Eww, no!"
+1729:     lily "Eww, no!"
+1730: 
+1731: # x-src/x-plot/x-kas02.rpy:658
+---
+1728:     # lily "Eww, no!"
+1729:     lily "Eww, no!"
+1730: 
+1731: # x-src/x-plot/x-kas02.rpy:658
+1732: translate russian kas02_kassy_d7479244:
+1733: 
+1734:     # lily "You know those films always give me motion sickness."
+1735:     lily "You know those films always give me motion sickness."
+1736: 
+1737: # x-src/x-plot/x-kas02.rpy:659
+---
+================================================================================
+ID: kas02_kassy_6ffa24c2
+FILE: x-plot/x-kas02.rpy
+SPEAKER: kassy
+ENGLISH: The ghost is a "she" remember?
+RUSSIAN: Призрак — это "она", помните?
+TYPE: MISSING
+1704:     # judith "D-Don't leave me!"
+1705:     judith "D-Don't leave me!"
+1706: 
+1707: # x-src/x-plot/x-kas02.rpy:654
+1708: translate russian kas02_kassy_26bef306:
+1709: 
+1710:     # kassy "No, we don't need the tripod."
+1711:     kassy "No, we don't need the tripod."
+1712: 
+1713: # x-src/x-plot/x-kas02.rpy:655
+---
+1710:     # kassy "No, we don't need the tripod."
+1711:     kassy "No, we don't need the tripod."
+1712: 
+1713: # x-src/x-plot/x-kas02.rpy:655
+1714: translate russian kas02_kassy_7d536998:
+1715: 
+1716:     # lily a_side e_w f_grumpy "I'm using it."
+1717:     lily "I'm using it."
+1718: 
+1719: # x-src/x-plot/x-kas02.rpy:656
+---
+1716:     # lily a_side e_w f_grumpy "I'm using it."
+1717:     lily "I'm using it."
+1718: 
+1719: # x-src/x-plot/x-kas02.rpy:656
+1720: translate russian kas02_kassy_20baa1ee:
+1721: 
+1722:     # kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1723:     kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1724: 
+1725: # x-src/x-plot/x-kas02.rpy:657
+---
+1722:     # kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1723:     kassy "[saga.cast.lily], I want you to record everything like those old found footage movies!"
+1724: 
+1725: # x-src/x-plot/x-kas02.rpy:657
+1726: translate russian kas02_kassy_37efbbb5:
+1727: 
+1728:     # lily "Eww, no!"
+1729:     lily "Eww, no!"
+1730: 
+1731: # x-src/x-plot/x-kas02.rpy:658
+---
+1728:     # lily "Eww, no!"
+1729:     lily "Eww, no!"
+1730: 
+1731: # x-src/x-plot/x-kas02.rpy:658
+1732: translate russian kas02_kassy_d7479244:
+1733: 
+1734:     # lily "You know those films always give me motion sickness."
+1735:     lily "You know those films always give me motion sickness."
+1736: 
+1737: # x-src/x-plot/x-kas02.rpy:659
+---
+================================================================================
+ID: kas02_task3_10817cda
+FILE: x-plot/x-kas02.rpy
+SPEAKER: kassy
+ENGLISH: Building her, "cosplay empire."
+RUSSIAN: Строит свою "империю косплея".
+TYPE: MISSING
+4542:     # kassy "What do you want me to say, she knew how to work the nape of the neck!"
+4543:     kassy "What do you want me to say, she knew how to work the nape of the neck!"
+4544: 
+4545: # x-src/x-plot/x-kas02.rpy:2232
+4546: translate russian kas02_task3_666babaa:
+4547: 
+4548:     # anon f_shy "It's a shame we didn't learn more."
+4549:     anon "It's a shame we didn't learn more."
+4550: 
+4551: # x-src/x-plot/x-kas02.rpy:2233
+---
+4548:     # anon f_shy "It's a shame we didn't learn more."
+4549:     anon "It's a shame we didn't learn more."
+4550: 
+4551: # x-src/x-plot/x-kas02.rpy:2233
+4552: translate russian kas02_task3_eb325196:
+4553: 
+4554:     # kassy "Yeah."
+4555:     kassy "Yeah."
+4556: 
+4557: # x-src/x-plot/x-kas02.rpy:2235
+---
+4554:     # kassy "Yeah."
+4555:     kassy "Yeah."
+4556: 
+4557: # x-src/x-plot/x-kas02.rpy:2235
+4558: translate russian kas02_task3_0bcb2f6a:
+4559: 
+4560:     # anon a_side "I get the feeling, a ghost wreaking havoc in the mall is going to be bad for business."
+4561:     anon "I get the feeling, a ghost wreaking havoc in the mall is going to be bad for business."
+4562: 
+4563: # x-src/x-plot/x-kas02.rpy:2237
+---
+4560:     # anon a_side "I get the feeling, a ghost wreaking havoc in the mall is going to be bad for business."
+4561:     anon "I get the feeling, a ghost wreaking havoc in the mall is going to be bad for business."
+4562: 
+4563: # x-src/x-plot/x-kas02.rpy:2237
+4564: translate russian kas02_task3_9d1f595b:
+4565: 
+4566:     # kassy e_r f_annoyed "Tsk, she's not wreaking havoc."
+4567:     kassy "Tsk, she's not wreaking havoc."
+4568: 
+4569: # x-src/x-plot/x-kas02.rpy:2239
+---
+4566:     # kassy e_r f_annoyed "Tsk, she's not wreaking havoc."
+4567:     kassy "Tsk, she's not wreaking havoc."
+4568: 
+4569: # x-src/x-plot/x-kas02.rpy:2239
+4570: translate russian kas02_task3_5502af91:
+4571: 
+4572:     # anon "Really?"
+4573:     anon "Really?"
+4574: 
+4575: # x-src/x-plot/x-kas02.rpy:2241
+---
+================================================================================
+ID: kas03_shop_7aa61e1d
+FILE: x-plot/x-kas03.rpy
+SPEAKER: kassy
+ENGLISH: It was supposed to be, "Exi ab hoc corpore et revertere ad ultra caeruleum."
+RUSSIAN: По идее должно было быть: "Exi ab hoc corpore et revertere ad ultra caeruleum."
+TYPE: MISSING
+1116:     # anon @ -m_talk "( I hope I get another chance to interact with her in the future. )"
+1117:     anon "( I hope I get another chance to interact with her in the future. )"
+1118: 
+1119: # x-src/x-plot/x-kas03.rpy:448
+1120: translate russian kas03_shop_deeb7f65:
+1121: 
+1122:     # olivia "What the hell kind of establishment are you running here anyway!"
+1123:     olivia "What the hell kind of establishment are you running here anyway!"
+1124: 
+1125: # x-src/x-plot/x-kas03.rpy:450
+---
+1122:     # olivia "What the hell kind of establishment are you running here anyway!"
+1123:     olivia "What the hell kind of establishment are you running here anyway!"
+1124: 
+1125: # x-src/x-plot/x-kas03.rpy:450
+1126: translate russian kas03_shop_0d856af4:
+1127: 
+1128:     # payton "Hold up, [saga.cast.olivia]... I wanted to get the new college football game."
+1129:     payton "Hold up, [saga.cast.olivia]... I wanted to get the new college football game."
+1130: 
+1131: # x-src/x-plot/x-kas03.rpy:455
+---
+1128:     # payton "Hold up, [saga.cast.olivia]... I wanted to get the new college football game."
+1129:     payton "Hold up, [saga.cast.olivia]... I wanted to get the new college football game."
+1130: 
+1131: # x-src/x-plot/x-kas03.rpy:455
+1132: translate russian kas03_shop_91574c69:
+1133: 
+1134:     # olivia "No, you just want old Slutty McSlutface over there to keep groping you!"
+1135:     olivia "No, you just want old Slutty McSlutface over there to keep groping you!"
+1136: 
+1137: # x-src/x-plot/x-kas03.rpy:460
+---
+1134:     # olivia "No, you just want old Slutty McSlutface over there to keep groping you!"
+1135:     olivia "No, you just want old Slutty McSlutface over there to keep groping you!"
+1136: 
+1137: # x-src/x-plot/x-kas03.rpy:460
+1138: translate russian kas03_shop_7cff25cf:
+1139: 
+1140:     # payton "Wha-"
+1141:     payton "Wha-"
+1142: 
+1143: # x-src/x-plot/x-kas03.rpy:465
+---
+1140:     # payton "Wha-"
+1141:     payton "Wha-"
+1142: 
+1143: # x-src/x-plot/x-kas03.rpy:465
+1144: translate russian kas03_shop_5d20ec55:
+1145: 
+1146:     # olivia "You're lucky I'm not scratching your eyes out, bitch!"
+1147:     olivia "You're lucky I'm not scratching your eyes out, bitch!"
+1148: 
+1149: # x-src/x-plot/x-kas03.rpy:470
+---
+================================================================================
+ID: kas04_shop2_2c2d0e66
+FILE: x-plot/x-kas04.rpy
+SPEAKER: kassy
+ENGLISH: You're supposed to say "over" when you're done talking, [saga.cast.anon].
+RUSSIAN: Вообще-то надо говорить "приём", когда заканчиваешь говорить, [saga.cast.anon].
+TYPE: MISSING
+1446:     # zana f_sad "I'm not joking!"
+1447:     zana "I'm not joking!"
+1448: 
+1449: # x-src/x-plot/x-kas04.rpy:609
+1450: translate russian kas04_shop2_69ea6692:
+1451: 
+1452:     # anon "Hey."
+1453:     anon "Hey."
+1454: 
+1455: # x-src/x-plot/x-kas04.rpy:611
+---
+1452:     # anon "Hey."
+1453:     anon "Hey."
+1454: 
+1455: # x-src/x-plot/x-kas04.rpy:611
+1456: translate russian kas04_shop2_745a2cb9:
+1457: 
+1458:     # zana e_w f_worried o_right "Oh, thank god... there he is!"
+1459:     zana "Oh, thank god... there he is!"
+1460: 
+1461: # x-src/x-plot/x-kas04.rpy:613
+---
+1458:     # zana e_w f_worried o_right "Oh, thank god... there he is!"
+1459:     zana "Oh, thank god... there he is!"
+1460: 
+1461: # x-src/x-plot/x-kas04.rpy:613
+1462: translate russian kas04_shop2_8b8729d3:
+1463: 
+1464:     # zana "You took forever, man!"
+1465:     zana "You took forever, man!"
+1466: 
+1467: # x-src/x-plot/x-kas04.rpy:618
+---
+1464:     # zana "You took forever, man!"
+1465:     zana "You took forever, man!"
+1466: 
+1467: # x-src/x-plot/x-kas04.rpy:618
+1468: translate russian kas04_shop2_2b576649:
+1469: 
+1470:     # anon f_shy o_right "Sorry."
+1471:     anon "Sorry."
+1472: 
+1473: # x-src/x-plot/x-kas04.rpy:621
+---
+1470:     # anon f_shy o_right "Sorry."
+1471:     anon "Sorry."
+1472: 
+1473: # x-src/x-plot/x-kas04.rpy:621
+1474: translate russian kas04_shop2_05203b28:
+1475: 
+1476:     # kassy e_w "Wow, look at you..."
+1477:     kassy "Wow, look at you..."
+1478: 
+1479: # x-src/x-plot/x-kas04.rpy:628
+---
+================================================================================
+ID: kas04_shop3_2bb436ae
+FILE: x-plot/x-kas04.rpy
+SPEAKER: kassy
+ENGLISH: You have to say "over", [saga.cast.anon], otherwise I don't know when to talk. Over.
+RUSSIAN: Ты должен говорить "приём", [saga.cast.anon], иначе я не знаю, когда говорить. Приём.
+TYPE: MISSING
+2274:     # anon @ -m_talk "( They're probably out front. )"
+2275:     anon "( They're probably out front. )"
+2276: 
+2277: # x-src/x-plot/x-kas04.rpy:928
+2278: translate russian kas04_shop3_064d5aa0:
+2279: 
+2280:     # anon "Umm, [saga.cast.kassy]?"
+2281:     anon "Umm, [saga.cast.kassy]?"
+2282: 
+2283: # x-src/x-plot/x-kas04.rpy:930
+---
+2280:     # anon "Umm, [saga.cast.kassy]?"
+2281:     anon "Umm, [saga.cast.kassy]?"
+2282: 
+2283: # x-src/x-plot/x-kas04.rpy:930
+2284: translate russian kas04_shop3_25951e93:
+2285: 
+2286:     # anon e_sw f_confused "Hello?"
+2287:     anon "Hello?"
+2288: 
+2289: # x-src/x-plot/x-kas04.rpy:932
+---
+2286:     # anon e_sw f_confused "Hello?"
+2287:     anon "Hello?"
+2288: 
+2289: # x-src/x-plot/x-kas04.rpy:932
+2290: translate russian kas04_shop3_f322e3ed:
+2291: 
+2292:     # kassy "{i}*Sigh*{/i}"
+2293:     kassy "{i}*Sigh*{/i}"
+2294: 
+2295: # x-src/x-plot/x-kas04.rpy:934
+---
+2292:     # kassy "{i}*Sigh*{/i}"
+2293:     kassy "{i}*Sigh*{/i}"
+2294: 
+2295: # x-src/x-plot/x-kas04.rpy:934
+2296: translate russian kas04_shop3_2bb436ae:
+2297: 
+2298:     # kassy "You have to say \"over\", [saga.cast.anon], otherwise I don't know when to talk. Over."
+2299:     kassy "You have to say \"over\", [saga.cast.anon], otherwise I don't know when to talk. Over."
+2300: 
+2301: # x-src/x-plot/x-kas04.rpy:935
+---
+2298:     # kassy "You have to say \"over\", [saga.cast.anon], otherwise I don't know when to talk. Over."
+2299:     kassy "You have to say \"over\", [saga.cast.anon], otherwise I don't know when to talk. Over."
+2300: 
+2301: # x-src/x-plot/x-kas04.rpy:935
+2302: translate russian kas04_shop3_fb475689:
+2303: 
+2304:     # anon e_w "Did you open the shutters for Cosmic Cumics? Over."
+2305:     anon "Did you open the shutters for Cosmic Cumics? Over."
+2306: 
+2307: # x-src/x-plot/x-kas04.rpy:936
+---
+================================================================================
+ID: kas04_rowan1_11280c62
+FILE: x-plot/x-kas04.rpy
+SPEAKER: more
+ENGLISH: "You are what you eat."
+RUSSIAN: "Ты то, что ты ешь."
+TYPE: MISSING
+4170:     # anon @ -m_talk "( No, focus. I should ask [saga.cast.lily] and [saga.cast.zana] if they saw [saga.cast.judith]. )"
+4171:     anon "( No, focus. I should ask [saga.cast.lily] and [saga.cast.zana] if they saw [saga.cast.judith]. )"
+4172: 
+4173: # x-src/x-plot/x-kas04.rpy:1827
+4174: translate russian kas04_rowan1_7445787b:
+4175: 
+4176:     # TODO "kas04_rowan1"
+4177:     TODO "kas04_rowan1"
+4178: 
+4179: # x-src/x-plot/x-kas04.rpy:1831
+---
+4172: 
+4173: # x-src/x-plot/x-kas04.rpy:1827
+4174: translate russian kas04_rowan1_7445787b:
+4175: 
+4176:     # TODO "kas04_rowan1"
+4177:     TODO "kas04_rowan1"
+4178: 
+4179: # x-src/x-plot/x-kas04.rpy:1831
+4180: translate russian kas04_rowan1_f67a51f1:
+4181: 
+---
+4173: # x-src/x-plot/x-kas04.rpy:1827
+4174: translate russian kas04_rowan1_7445787b:
+4175: 
+4176:     # TODO "kas04_rowan1"
+4177:     TODO "kas04_rowan1"
+4178: 
+4179: # x-src/x-plot/x-kas04.rpy:1831
+4180: translate russian kas04_rowan1_f67a51f1:
+4181: 
+4182:     # mono "Dimly aware of the building shaking beneath my feet, I impulsively raced up the stairs to the roof, my fear for [saga.cast.judith]'s safety overriding any sense of caution..." with fade
+---
+4176:     # TODO "kas04_rowan1"
+4177:     TODO "kas04_rowan1"
+4178: 
+4179: # x-src/x-plot/x-kas04.rpy:1831
+4180: translate russian kas04_rowan1_f67a51f1:
+4181: 
+4182:     # mono "Dimly aware of the building shaking beneath my feet, I impulsively raced up the stairs to the roof, my fear for [saga.cast.judith]'s safety overriding any sense of caution..." with fade
+4183:     mono "Dimly aware of the building shaking beneath my feet, I impulsively raced up the stairs to the roof, my fear for [saga.cast.judith]'s safety overriding any sense of caution..."
+4184: 
+4185: # x-src/x-plot/x-kas04.rpy:1834
+---
+4182:     # mono "Dimly aware of the building shaking beneath my feet, I impulsively raced up the stairs to the roof, my fear for [saga.cast.judith]'s safety overriding any sense of caution..." with fade
+4183:     mono "Dimly aware of the building shaking beneath my feet, I impulsively raced up the stairs to the roof, my fear for [saga.cast.judith]'s safety overriding any sense of caution..."
+4184: 
+4185: # x-src/x-plot/x-kas04.rpy:1834
+4186: translate russian kas04_rowan1_274f1ebf:
+4187: 
+4188:     # mono "... But as it turned out, [saga.cast.judith] wasn't the one in mortal peril." with fade
+4189:     mono "... But as it turned out, [saga.cast.judith] wasn't the one in mortal peril."
+4190: 
+4191: # x-src/x-plot/x-kas04.rpy:1835
+---
+================================================================================
+ID: kas05_stock_81d18d38
+FILE: x-plot/x-kas05.rpy
+SPEAKER: kassy
+ENGLISH: [saga.cast.judith], it said, "DO NOT TOUCH!" for a reason!
+RUSSIAN: [saga.cast.judith], it said, "DO NOT TOUCH!" for a reason!
+TYPE: MISSING
+354:     # anon a_facepalm e_b f_tired -m_teeth "Aww, geez... Now what?"
+355:     anon "Aww, geez... Now what?"
+356: 
+357: # x-src/x-plot/x-kas05.rpy:132
+358: translate russian kas05_stock_8fdfe2c4:
+359: 
+360:     # kassy "Did you see where it went?!"
+361:     kassy "Did you see where it went?!"
+362: 
+363: # x-src/x-plot/x-kas05.rpy:133
+---
+360:     # kassy "Did you see where it went?!"
+361:     kassy "Did you see where it went?!"
+362: 
+363: # x-src/x-plot/x-kas05.rpy:133
+364: translate russian kas05_stock_67c85e9d:
+365: 
+366:     # judith "N-no, I told you..."
+367:     judith "N-no, I told you..."
+368: 
+369: # x-src/x-plot/x-kas05.rpy:134
+---
+366:     # judith "N-no, I told you..."
+367:     judith "N-no, I told you..."
+368: 
+369: # x-src/x-plot/x-kas05.rpy:134
+370: translate russian kas05_stock_cf55ce45:
+371: 
+372:     # judith @ e_se "... It was empty."
+373:     judith "... It was empty."
+374: 
+375: # x-src/x-plot/x-kas05.rpy:136
+---
+372:     # judith @ e_se "... It was empty."
+373:     judith "... It was empty."
+374: 
+375: # x-src/x-plot/x-kas05.rpy:136
+376: translate russian kas05_stock_81d18d38:
+377: 
+378:     # kassy a_show f_sceptical "[saga.cast.judith], it said, \"DO NOT TOUCH!\" for a reason!"
+379:     kassy "[saga.cast.judith], it said, \"DO NOT TOUCH!\" for a reason!"
+380: 
+381: # x-src/x-plot/x-kas05.rpy:137
+---
+378:     # kassy a_show f_sceptical "[saga.cast.judith], it said, \"DO NOT TOUCH!\" for a reason!"
+379:     kassy "[saga.cast.judith], it said, \"DO NOT TOUCH!\" for a reason!"
+380: 
+381: # x-src/x-plot/x-kas05.rpy:137
+382: translate russian kas05_stock_ee62cb28:
+383: 
+384:     # judith a_clasp e_s "I thought it said, \"DONUT\"."
+385:     judith "I thought it said, \"DONUT\"."
+386: 
+387: # x-src/x-plot/x-kas05.rpy:138
+---
+================================================================================
+ID: kas05_stock_ee62cb28
+FILE: x-plot/x-kas05.rpy
+SPEAKER: judith
+ENGLISH: I thought it said, "DONUT".
+RUSSIAN: А я думала, там написано "ПОНЧИК".
+TYPE: MISSING
+354:     # anon a_facepalm e_b f_tired -m_teeth "Aww, geez... Now what?"
+355:     anon "Aww, geez... Now what?"
+356: 
+357: # x-src/x-plot/x-kas05.rpy:132
+358: translate russian kas05_stock_8fdfe2c4:
+359: 
+360:     # kassy "Did you see where it went?!"
+361:     kassy "Did you see where it went?!"
+362: 
+363: # x-src/x-plot/x-kas05.rpy:133
+---
+360:     # kassy "Did you see where it went?!"
+361:     kassy "Did you see where it went?!"
+362: 
+363: # x-src/x-plot/x-kas05.rpy:133
+364: translate russian kas05_stock_67c85e9d:
+365: 
+366:     # judith "N-no, I told you..."
+367:     judith "N-no, I told you..."
+368: 
+369: # x-src/x-plot/x-kas05.rpy:134
+---
+366:     # judith "N-no, I told you..."
+367:     judith "N-no, I told you..."
+368: 
+369: # x-src/x-plot/x-kas05.rpy:134
+370: translate russian kas05_stock_cf55ce45:
+371: 
+372:     # judith @ e_se "... It was empty."
+373:     judith "... It was empty."
+374: 
+375: # x-src/x-plot/x-kas05.rpy:136
+---
+372:     # judith @ e_se "... It was empty."
+373:     judith "... It was empty."
+374: 
+375: # x-src/x-plot/x-kas05.rpy:136
+376: translate russian kas05_stock_81d18d38:
+377: 
+378:     # kassy a_show f_sceptical "[saga.cast.judith], it said, \"DO NOT TOUCH!\" for a reason!"
+379:     kassy "[saga.cast.judith], it said, \"DO NOT TOUCH!\" for a reason!"
+380: 
+381: # x-src/x-plot/x-kas05.rpy:137
+---
+378:     # kassy a_show f_sceptical "[saga.cast.judith], it said, \"DO NOT TOUCH!\" for a reason!"
+379:     kassy "[saga.cast.judith], it said, \"DO NOT TOUCH!\" for a reason!"
+380: 
+381: # x-src/x-plot/x-kas05.rpy:137
+382: translate russian kas05_stock_ee62cb28:
+383: 
+384:     # judith a_clasp e_s "I thought it said, \"DONUT\"."
+385:     judith "I thought it said, \"DONUT\"."
+386: 
+387: # x-src/x-plot/x-kas05.rpy:138
+---
